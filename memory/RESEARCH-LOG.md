@@ -10275,3 +10275,41 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Risk sweep: no hard-cut breaches - HAS -3.54% ($109.09; cut $105.18, ~3.7% away), MTD -3.02% (cut $1,611.49, ~4.3% away). All 8 GTC trailing stops live, none moved down; no tightens (no winner >= +15%). No satellite positions/catalysts. Benzinga 6h: no held-name news.
 - Pattern for Friday review: holiday week flat-to-up (+0.36% day, equity $89,154); HAS still weakest - watch -7% cut Mon. Income 23.4% vs 15% cap remains the gating item for core redeployment.
 - Risky positions closed today: none.
+
+## 2026-11-28 — Pre-market Research (Saturday, market closed)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 11-27. No session today; next Mon 2026-11-30.
+
+### Account
+- Equity: $89,127 (last_equity $89,127) | Cash: $5,027 (5.64%; floor 5% = $4,456) - ~$571 above floor.
+- Core: $63,283 (71.0%, 6/8; weekly budget resets Mon) | Satellite: $0 (0%, 0/5) | Income: $20,817 (23.36% vs 15% cap, still above): SGOV $1,711 (+0.19%), SPHY $19,106 (-4.45%).
+- Core 11-27 close vs entry: CRL $337.39 (+0.97%), V $429.56 (-0.04%), ALLE $191.77 (-0.64%), TYL $422.47 (-1.45%), MTD $1,680.49 (-3.02%; cut $1,611.49, ~4.1% above), HAS $109.09 (-3.54%; cut $105.18, ~3.6% above). None breached.
+- Live GTC trailing stops (all 8 "new", none moved down): HAS 10% ($103.49), ALLE 10% ($174.34), CRL 10% ($311.21), MTD 10% ($1,584.00), TYL 10% ($388.58), V 10% ($388.81), SPHY 5% ($21.565; ~3.4% below price), SGOV 16 sh 5% ($95.703, exp 12-24). SGOV 0.99 sh unstopped (DRIP residue).
+
+### Data-quality notes
+- **Gemini FAILED (week 6)**: gemini-2.5-flash HTTP 404 (exit 4, "no longer available... use gemini-3.8-flash"). No Gemini output used. No retry (3.8-flash 429 quota per 11-27). Owner: update GEMINI_RESEARCH_MODEL/script default + quota.
+- **Fallback = Benzinga feed (30h) + Alpaca daily bars + WebSearch (labelled).** WebSearch found no 11-27 market wrap -> index levels from Alpaca SPY bars only; **VIX = DATA GAP** (VIXY proxy only). Futures: n/a (weekend).
+
+### Market Context
+- SPY (Alpaca bars, verified): 11-25 $716.70 -> **11-27 $728.32 (+1.62%, half day, vol 40.5M)**. Week: $689.81 (11-20) -> $728.32 = **+5.6%**. Still ~0.6% below 11-17 ($732.44).
+- VIXY (Alpaca): 11-20 $25.95 -> 11-27 $21.47 (-17% wk) = vol easing. VIX level unverified.
+- Week ahead (WebSearch, BLS schedule): **Nov jobs report Fri 12-04 8:30am ET** (confirmed). ISM dates unverified. FOMC 12-09 (following week, third-party calendar); CPI 12-10.
+
+### Overnight news - held / watchlist (Benzinga, 30h)
+- Held: V - Visa Fleet 2.0 (Rally partnership, Europe/UK) (neutral+). ALLE, CRL, HAS, MTD, TYL, SGOV, SPHY: no items. No thesis breaks.
+- Watchlist: REGN - UK approval for linvoseltamab (multiple myeloma) (positive). DLTR - Citi PT $125->$155 (positive). BBY - consumer shift to value/premium upgrades commentary (neutral). DIS - Disney+ viewership record, ByteDance cease-and-desist (neutral/+). ROP (Roche) + ADP (Adelphi Metals) hits = mis-tags, ignore.
+- VLTO, BDX, ACN, GILD, GEHC, LLY, MAS, RSG, LH, CTAS, PG, SWK, BRK.B: no items.
+
+### Core trade ideas
+- None for Mon open. 2 open slots (6/8), budget resets Mon, but cash ~$571 above floor; SGOV $1.7k too small; SPHY/EDGX not funding sources -> no full-size core entry until owner authorizes the Income trim to 15% (weekly-review owner action).
+- If funding frees up: REGN (rank 2, fresh UK approval), VLTO, BDX, GILD - re-check on fresh bars first.
+- Mon 9:30 priority: HAS (~3.6% above cut) and MTD (~4.1%) cut checks.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on the current watchlist. No satellite catalysts within 5 trading days.
+
+### Risk factors
+- VIX unverified; jobs report Fri 12-04 (gap risk into Fri); HAS 3.6% / MTD 4.1% from cut; Income 23.4% vs 15% cap (3rd week); SPHY ~3.4% above 5% trail; cash at floor; Gemini outage wk 6; SMTP blocked (push only).
+
+### Decision: HOLD
+- Weekend - no session. No email (no held position below hard cut; no satellite catalyst; no major geopolitical event found).
