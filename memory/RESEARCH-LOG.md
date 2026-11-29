@@ -10313,3 +10313,36 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Weekend - no session. No email (no held position below hard cut; no satellite catalyst; no major geopolitical event found).
+
+## 2026-11-29 — Pre-market Research (Sunday, market closed)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 11-27 - state unchanged vs 11-28 entry. No session today; next Mon 2026-11-30.
+
+### Account
+- Equity: $89,127 | Cash: $5,027 (5.64%; floor 5% = $4,456) - ~$571 above floor.
+- Core: $63,283 (71.0%, 6/8; weekly budget resets Mon) | Satellite: $0 (0%, 0/5) | Income: $20,817 (23.36% vs 15% cap): SGOV $1,711 (+0.19%), SPHY $19,106 (-4.45%).
+- Core vs entry (11-27 close): CRL +0.97%, V -0.04%, ALLE -0.64%, TYL -1.45%, MTD -3.02% (cut $1,611.49, ~4.1% above), HAS -3.54% (cut $105.18, ~3.6% above). None breached.
+- Live GTC trailing stops (8, all "new", none moved down): HAS $103.49, ALLE $174.34, CRL $311.21, MTD $1,584.00, TYL $388.58, V $388.81 (10%); SPHY $21.565, SGOV 16 sh $95.703 exp 12-24 (5%). SGOV 0.99 sh unstopped (DRIP residue).
+
+### Data-quality notes
+- **Gemini FAILED (week 6):** gemini-2.5-flash HTTP 404 (model retired); one retry on gemini-3.8-flash -> HTTP 429 quota exhausted (exit 4). No Gemini output used. Owner: set GEMINI_RESEARCH_MODEL / update script default + quota.
+- **Fallback = Benzinga feed (30h) + WebSearch (labelled).** WebSearch returned no 2026 weekend wrap (results 2025-dated, not used). **VIX = DATA GAP; futures = n/a (Sunday, pre-open).** No new index figures - last verified SPY 11-27 $728.32 (+5.6% wk, per 11-28 entry).
+- Week ahead: Nov jobs report Fri 12-04 (confirmed 11-28 via BLS schedule). ISM Mfg ~Tue 12-01 = typical timing, UNVERIFIED. FOMC 12-09, CPI 12-10 (third-party, carried).
+
+### Overnight news - held / watchlist (Benzinga, 30h)
+- Held (HAS, CRL, MTD, ALLE, TYL, V, SGOV, SPHY): no items. No thesis breaks.
+- Watchlist: DIS - Canva/Disney content partnership (neutral+). All others: no items.
+
+### Core trade ideas
+- None for Mon open. 2 open slots, budget resets Mon, but cash only ~$571 above floor; SGOV $1.7k too small; SPHY not a funding source -> no full-size core entry until owner authorizes Income trim to 15%.
+- If funded: REGN, VLTO, BDX, GILD (re-check on fresh Mon bars).
+- Mon 9:30 priority: HAS (~3.6% above cut) and MTD (~4.1%) cut checks.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days.
+
+### Risk factors
+- VIX unverified; ISM date unverified; jobs Fri 12-04 (gap risk); HAS/MTD near cut; Income 23.4% vs 15% cap (3rd week); SPHY ~3.4% above trail; cash at floor; Gemini outage wk 6.
+
+### Decision: HOLD
+- Weekend - no session. No email (no held position below hard cut; no satellite catalyst; no major geopolitical event found).
