@@ -10346,3 +10346,42 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Weekend - no session. No email (no held position below hard cut; no satellite catalyst; no major geopolitical event found).
+
+## 2026-11-30 — Pre-market Research (Monday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 11-27; marks include early indications on CRL/HAS/ALLE/TYL/V.
+
+### Account
+- Equity: $89,236 (last_equity $89,127, +0.12%) | Cash: $5,027 (5.63%; floor 5% = $4,462) - ~$565 above floor.
+- Core: $63,391 (71.04%, 6/8; weekly budget reset: 0/8) | Satellite: $0 (0%, 0/5; 0/5 trades) | Income: $20,817 (23.33% vs 15% cap, 4th week above): SGOV $1,711 (+0.20%), SPHY $19,106 (-4.45%).
+- Core marks vs entry: CRL $341.96 (+2.33%), V $428.30 (-0.33%), ALLE $192.01 (-0.51%), TYL $420.47 (-1.92%), MTD $1,680.49 (-3.02%; cut $1,611.49, ~4.1% above), HAS $109.41 (-3.26%; cut $105.18, ~4.0% above). None breached.
+- Live GTC trailing stops (8, all "new", none moved down): HAS $103.49, ALLE $174.34, CRL $311.21, MTD $1,584.00, TYL $388.58, V $388.81 (10%); SPHY $21.565 (5%; ~3.4% below price), SGOV 16 sh $95.703 (5%, exp 12-24). SGOV 0.99 sh unstopped (DRIP residue).
+
+### Data-quality notes
+- **Gemini FAILED (week 6):** gemini-2.5-flash HTTP 404 (model retired, exit 4); one retry on gemini-3.8-flash -> HTTP 429 quota exhausted (exit 4). No Gemini output used. Owner: set GEMINI_RESEARCH_MODEL / script default + fix quota.
+- **Fallback = Benzinga feed (72h held / 60h watchlist) + WebSearch (labelled) + Alpaca daily bars.** Futures/VIX this time sourced via WebSearch (Yahoo Finance live blog 11-30, NEXUS morning note) - labelled fallback data.
+
+### Market Context
+- **Futures (WebSearch fallback):** S&P 500 futures +~0.5% pre-market, Nasdaq-100 +~1%, Dow +~0.2% - building on holiday-week rally.
+- **VIX (WebSearch fallback):** ~23.3-23.4 early Mon; 11-27 close 23.81 (11-25 28.29). Easing but elevated.
+- SPY (Alpaca, verified): 11-27 close $728.32 (+5.6% wk from $689.81 11-20); ~0.6% below 11-17 $732.44. S&P 500 index 7,297.49 11-27 (WebSearch). November still tracking worst since 2008 (WebSearch).
+- Catalysts this week: ISM Mfg Tue 12-01 10am ET (expected date, ISM-unconfirmed, single aggregator source); Nov jobs report Fri 12-04 8:30am (BLS, confirmed 11-28); Nvidia hearing in focus (Yahoo; not held/not on list). FOMC 12-09, CPI 12-10 (carried).
+
+### Overnight news - held / watchlist (Benzinga)
+- Held: V - new Kampala/Uganda office, Visa Fleet 2.0 (Rally) (neutral+); a "Verdera/EnCore" item is a mis-tag (ignore). ALLE, CRL, HAS, MTD, TYL, SGOV, SPHY: no items. No thesis breaks.
+- Watchlist: PG - **TD Cowen upgrade to Buy** 11-30 (positive). GEHC - RSNA 2026 showcase + FDA 510(k) submissions for icobrain MRI AI (positive). DIS - "Hexed" disappointing box office (mild -), Canva partnership (neutral). ROP item = Roche mis-tag (ignore).
+- REGN, VLTO, BDX, BBY, ACN, DLTR, GILD, ADP, LLY, MAS, RSG, LH, CTAS, SWK, BRK.B: no items.
+
+### Core trade ideas
+- No full-size entry fundable: 2 open slots, budget 0/8, but cash only ~$565 above floor; SGOV $1.7k too small; SPHY/EDGX not funding sources -> blocked until owner authorizes Income trim to 15% (excess ~$7.4k).
+- If funded (re-check on fresh bars / 50-day first): REGN (rank 2), VLTO (3), BDX (7), GILD (20), GEHC (25, fresh positive news), PG (45, fresh upgrade).
+- 9:30 priority: HAS (~4.0% above cut) and MTD (~4.1%) cut checks.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) remains binary-watch only, not tradeable.
+
+### Risk factors
+- VIX ~23 (elevated); ISM Tue (date unconfirmed); jobs Fri 12-04 (gap risk); HAS/MTD ~4% from cut; Income 23.3% vs 15% cap (4th week) blocks core redeployment; SPHY ~3.4% above trail; cash at floor; Gemini outage wk 6.
+
+### Decision: HOLD
+- Default HOLD - no fundable, rule-compliant entry. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
