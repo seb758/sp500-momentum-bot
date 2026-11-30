@@ -10395,3 +10395,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no "### Approved Trades (verified)" list today -> no buys. Core 6/8, satellite 0/5. Equity $89,290 (+0.18%), cash $5,027 (5.63%).
 - No cuts: worst TYL -3.16% ($415.17, -1.73% today; cut $398.69, ~4.0% away), HAS -2.38%, MTD -2.33%, SPHY -4.28%. No tightens (best CRL +3.39%). All 8 GTC trailing stops live; CRL hwm -> $353 (stop $317.70), none moved down.
 - No thesis breaks; no sharp unexplained moves -> no Gemini call.
+
+### 3 PM Session Note
+- HELD - no "### Approved Trades (verified)" list today -> no buys. Core 6/8, satellite 0/5. Equity $89,436 (+0.32% vs 11-27 snapshot), cash $5,027 (5.62%).
+- Risk sweep: no cuts - worst TYL -3.47% ($413.84, -2.04% today; cut $398.69, ~3.7% away; only news = $1.3M insider sale, no thesis break), MTD -2.14%, HAS -1.57%; SPHY -4.22%. No tightens (best CRL +3.24%). All 8 GTC trailing stops live, none moved down. No satellite catalysts pending.
+- Pattern for Friday: TYL lagging (-2% on an up tape) - watch vs cut; Income 23.3% vs 15% cap (wk 4) + cash at floor still block core redeployment into 2 open slots.
+- Risky positions closed today: none.
