@@ -10390,3 +10390,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no planned trades. Core 6/8 (prompt gate <=6 after fill blocks new core); satellite pipeline empty (0 tradeable names). Cash $5,027 (5.62%) ~$555 above floor - no fundable entry anyway.
 - Live (9:31 ET): equity $89,444 (+0.36%). No cuts: worst HAS -3.89% ($108.70; cut $105.18, ~3.2% away), MTD -1.72%, SPHY -4.32%. CRL +3.21% leads. No tightens (no winner >= +15%). All 8 GTC trailing stops live, none moved down.
 - Flag for Friday review: Income 23.4% vs 15% cap (wk 4) still blocks core redeployment; Gemini outage wk 6. HAS ~3.2% from cut - watch at midday.
+
+### 11 AM Session Note
+- HELD - no "### Approved Trades (verified)" list today -> no buys. Core 6/8, satellite 0/5. Equity $89,290 (+0.18%), cash $5,027 (5.63%).
+- No cuts: worst TYL -3.16% ($415.17, -1.73% today; cut $398.69, ~4.0% away), HAS -2.38%, MTD -2.33%, SPHY -4.28%. No tightens (best CRL +3.39%). All 8 GTC trailing stops live; CRL hwm -> $353 (stop $317.70), none moved down.
+- No thesis breaks; no sharp unexplained moves -> no Gemini call.
