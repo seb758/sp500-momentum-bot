@@ -4103,3 +4103,20 @@ Core now 6/8 positions, 1 trade this week (prompt gate <=6 positions -> no furth
 | SPHY | income | 856 | $23.36 | $22.375 | +0.25% | -$843.16 (-4.22%) | 5% trailing ($21.565) |
 
 **Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 0/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst TYL -3.47% (cut $398.69, ~3.7% away; -2.0% today on an up tape, only news a $1.3M insider sale, no thesis break) and MTD -2.14%; no tightens (no winner >= +15%); all positions carry live GTC trailing stops (CRL hwm ratcheted to $353, stop $317.70), none moved down. No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.62% (near floor), Core 71.1% (below 85%), Income 23.33% vs 15% cap (wk 4); SPHY -4.22% (stop ~3.6% away); SGOV stop order expires 12-24; Gemini outage (wk 6). Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox network).
+
+## Dec 1 — 3pm Snapshot (Day 106, Tuesday)
+**Portfolio:** $89,403.59 | **Cash:** $5,027.42 (5.62%) | **Day P&L:** -$32.71 (-0.04%, vs Nov 30 3pm) | **Phase P&L:** -$10,596.41 (-10.60%)
+**Core exposure:** $63,671.25 (71.22% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,704.92 (23.16% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| HAS | core | 95 | $113.10 | $111.81 | -0.22% | -$122.29 (-1.14%) | 10% trailing ($103.49) |
+| CRL | core | 32 | $334.16 | $348.51 | +0.54% | +$459.20 (+4.29%) | 10% trailing ($321.30) |
+| MTD | core | 6 | $1,732.79 | $1,701.905 | -0.09% | -$185.31 (-1.78%) | 10% trailing ($1,584.00) |
+| ALLE | core | 56 | $193.00 | $191.05 | -0.04% | -$109.20 (-1.01%) | 10% trailing ($174.34) |
+| TYL | core | 25 | $428.70 | $412.685 | -0.60% | -$400.38 (-3.74%) | 10% trailing ($388.58) |
+| V | core | 25 | $429.72 | $426.785 | -0.46% | -$73.38 (-0.68%) | 10% trailing ($388.81) |
+| SGOV | income | 16.989473856 | $100.52 | $100.415 | -0.29% | -$1.78 (-0.10%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.195 | -0.69% | -$997.24 (-4.99%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 0/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst TYL -3.74% (cut $398.69, ~3.4% away; no news) and MTD -1.78%; no tightens (no winner >= +15%); all positions carry live GTC trailing stops (CRL hwm ratcheted to $357, stop $321.30), none moved down. V closed BioCatch acquisition (neutral+). No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.62% (near floor), Core 71.2% (below 85%), Income 23.16% vs 15% cap (wk 4); SPHY -4.99% (stop ~2.8% away); SGOV -0.29% (likely ex-div); SGOV stop order expires 12-24; Gemini outage (wk 6). Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 2nd day running).
