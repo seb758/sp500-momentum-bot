@@ -10454,3 +10454,41 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Risk sweep: no hard-cut breaches - worst TYL -3.74% ($412.69; cut $398.69, ~3.4% away), MTD -1.78%; SPHY -4.99% ($22.195; trail $21.565, ~2.8% away, slid -0.69% today). No tightens (best CRL +4.29%). All 8 GTC trailing stops live, none moved down. Benzinga 6h: V closed BioCatch acquisition (neutral+); no thesis breaks. SGOV -0.29% today = likely month-start ex-div, not a signal.
 - Pattern for Friday: Income 23.2% vs 15% cap (wk 4) still blocks core redeployment into 2 open slots; Gemini outage wk 6.
 - Risky positions closed today: none.
+
+## 2026-12-02 — Pre-market Research (Wednesday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-01; CRL/HAS/TYL/V/SGOV marks include early indications.
+
+### Account
+- Equity: $89,023 (last_equity $88,934, +0.10%) | Cash: $5,027 (5.65%; floor 5% = $4,451) - ~$576 above floor.
+- Core: $63,295 (71.10%, 6/8; 0/8 trades this week) | Satellite: $0 (0%, 0/5; 0/5 trades) | Income: $20,701 (23.25% vs 15% cap, 4th week above): SGOV $1,706 (-0.10%), SPHY $18,995 (-5.01%).
+- Core marks vs entry: CRL $342.56 (+2.51%), V $428.90 (-0.19%), ALLE $189.95 (-1.58%), HAS $110.50 (-2.30%; cut $105.18, ~4.8% above), MTD $1,686.39 (-2.68%; cut $1,611.49, ~4.4% above), TYL $414.30 (-3.36%; cut $398.69, ~3.8% above). None breached.
+- Live GTC trailing stops (8, all "new", none moved down): HAS $103.49, ALLE $174.34, CRL $321.30, MTD $1,584.00, TYL $388.58, V $388.81 (10%); SPHY $21.565 (5%; ~2.8% below price), SGOV 16 sh $95.703 (5%, exp 12-24). SGOV 0.99 sh unstopped (DRIP residue).
+
+### Data-quality notes
+- **Gemini FAILED (week 6):** gemini-2.5-flash HTTP 404 (model retired; API says use gemini-3.5-flash-lite). One retry with GEMINI_RESEARCH_MODEL=gemini-3.5-flash-lite -> HTTP 429 quota exhausted (exit 4). No Gemini output used. Owner: update script default model + check quota/billing.
+- **Fallback = Benzinga feed (20h) + Alpaca daily bars + WebSearch (labelled).** WebSearch returned no 12-02 futures/VIX quote -> **futures = DATA GAP; VIX = DATA GAP** (VIXY proxy only). Nov 2026 ISM Mfg result (released 12-01) not found via WebSearch -> DATA GAP (Oct 2026 = 55.5, carried).
+
+### Market Context
+- SPY (Alpaca, verified): 11-30 $732.92 -> **12-01 $739.05 (+0.84%, vol 42.2M)** - above 11-17 $732.44; 3rd straight up day.
+- VIXY (Alpaca): 11-30 $20.23 -> 12-01 $18.71 (-7.5%) = vol easing further. VIX level unverified.
+- Catalysts: Nov jobs report Fri 12-04 8:30am (BLS, confirmed 11-28); FOMC 12-09, CPI 12-10 (carried). Today's releases unverified (ADP/ISM Services typical Wed - not confirmed).
+
+### Overnight news - held / watchlist (Benzinga, 20h)
+- Held: CRL - $1.96M insider sale (neutral). TYL - Tyler AI adoption growing (neutral+). V - Arvest Bank picks Visa DPS Credit (neutral+). ALLE, HAS, MTD, SGOV, SPHY: no items. No thesis breaks.
+- Watchlist: **GILD - Wells Fargo downgrade to Equalweight 12-02 (negative; drop from if-funded list pending re-check).** CTAS - Burry reportedly short (negative sentiment). LLY - Japan unit warns Mounjaro supply limits (mixed); Foundayo approved in Canada (positive). DLTR - Oppenheimer "Black Friday winner" (positive). LH - acquiring Mako Medical assets (neutral+). REGN - insider sale (neutral). BDX - debt refinancing (neutral). PG, SWK, DIS: minor items. Others: no items.
+- Satellite watch: COGT - no items (12-30 PDUFA binary-watch only).
+
+### Core trade ideas
+- No full-size entry fundable: 2 open slots, budget 0/8, but cash only ~$576 above floor; SGOV $1.7k too small; SPHY/EDGX not funding sources -> blocked until owner authorizes Income trim to 15% (excess ~$7.3k).
+- If funded (re-check on fresh bars / 50-day first): REGN (rank 2), VLTO (3), BDX (7), ACN (13), GEHC (25). GILD removed from shortlist after WF downgrade.
+- 9:30 priority: TYL (~3.8% above cut) cut check; SPHY ~2.8% above trail.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) binary-watch only, not tradeable.
+
+### Risk factors
+- Futures/VIX/ISM unverified; jobs Fri 12-04 (gap risk); TYL ~3.8% from cut; Income 23.3% vs 15% cap (4th week) blocks core redeployment; SPHY ~2.8% above trail; cash at floor; Gemini outage wk 6 (model retired + quota).
+
+### Decision: HOLD
+- Default HOLD - no fundable, rule-compliant entry. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
