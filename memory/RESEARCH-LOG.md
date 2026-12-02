@@ -10502,3 +10502,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no "### Approved Trades (verified)" list today -> no buys. Core 6/8, 0/8 trades wk; satellite 0/5, 0 tradeable names. Cash $5,027 (5.56%) ~$505 above floor.
 - Live (~11:11 ET): equity $90,433 (+1.69%). No cuts: TYL -3.01% ($415.79; cut $398.69, ~4.1% away), MTD -1.08%, ALLE -0.95%; SPHY -4.88% ($22.22; trail $21.565, ~2.9% away). No tightens (best CRL +8.87%, hwm $367.20). All 8 GTC trailing stops live, none moved down.
 - Thesis check (Benzinga 4h): HAS - BNP PT $127->$147 (positive); V - barq Saudi expansion (neutral+). No thesis breaks; no Gemini call needed.
+
+### 3 PM Session Note
+- HELD - no "### Approved Trades (verified)" list today -> no buys. Core 6/8, 0/8 trades wk; satellite 0/5, 0 tradeable names. Cash $5,027 (5.56%) ~$508 above floor.
+- Risk sweep (~2pm ET): equity $90,376 (+1.09% day). No hard-cut breaches: TYL -2.02% ($420.06; cut $398.69, ~5.4% away), MTD -1.57%, ALLE -0.61%; SPHY -4.86% (trail $21.565, ~3.1% away). No tightens (best CRL +8.38%, hwm $367.20, stop $330.48). All 8 GTC trailing stops live, none moved down. No satellite positions/catalysts.
+- Pattern for Friday: broad up day (all 6 core green, CRL +5.0%) but Core stuck ~71.5% vs 85% target while Income ~22.9% vs 15% cap (wk 4) - owner decision on Income trim still the binding constraint; Gemini outage wk 6.
+- Risky positions closed today: none.
