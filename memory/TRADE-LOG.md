@@ -4137,3 +4137,20 @@ Core now 6/8 positions, 1 trade this week (prompt gate <=6 positions -> no furth
 | SPHY | income | 856 | $23.36 | $22.225 | +0.16% | -$971.56 (-4.86%) | 5% trailing ($21.565) |
 
 **Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 0/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - broad up day, all six core names green; worst TYL -2.02% (cut $398.69, ~5.4% away) and MTD -1.57%; no tightens (no winner >= +15%; best CRL +8.38%); all positions carry live GTC trailing stops (CRL hwm ratcheted to $367.20, stop $330.48; V hwm $432.77, stop $389.49), none moved down. HAS BNP PT raised to $147 (positive). No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.56% (near floor), Core 71.5% (below 85%), Income 22.94% vs 15% cap (wk 4); SPHY -4.86% (stop ~3.1% away); SGOV stop order expires 12-24; Gemini outage (wk 6); jobs report Fri 12-04. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 3rd day running).
+
+## Dec 3 — 3pm Snapshot (Day 108, Thursday)
+**Portfolio:** $89,775.94 | **Cash:** $5,027.42 (5.60%) | **Day P&L:** -$600.23 (-0.66%, vs Dec 2 3pm) | **Phase P&L:** -$10,224.06 (-10.22%)
+**Core exposure:** $64,013.30 (71.30% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,735.13 (23.10% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| HAS | core | 95 | $113.10 | $111.31 | -1.50% | -$169.79 (-1.58%) | 10% trailing ($103.49) |
+| CRL | core | 32 | $334.16 | $356.2119 | -1.75% | +$705.66 (+6.60%) | 10% trailing ($331.94) |
+| MTD | core | 6 | $1,732.79 | $1,689.05 | -0.23% | -$262.44 (-2.52%) | 10% trailing ($1,584.00) |
+| ALLE | core | 56 | $193.00 | $191.42 | -0.19% | -$88.48 (-0.82%) | 10% trailing ($174.34) |
+| TYL | core | 25 | $428.70 | $418.85 | -0.48% | -$246.25 (-2.30%) | 10% trailing ($388.58) |
+| V | core | 25 | $429.72 | $428.60 | -1.04% | -$28.00 (-0.26%) | 10% trailing ($390.39) |
+| SGOV | income | 16.989473856 | $100.52 | $100.43 | +0.01% | -$1.53 (-0.09%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.23 | +0.00% | -$967.28 (-4.84%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 0/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - mild down day; worst MTD -2.52% (cut $1,611.49, ~4.6% away) and TYL -2.30% (cut $398.69, ~4.8% away; recovered from -4.6% at the open, no news); no tightens (no winner >= +15%; best CRL +6.60%); all positions carry live GTC trailing stops (CRL hwm ratcheted to $368.82, stop $331.94), none moved down. HAS (Hero Forge asset deal) and V (Everli partnership) news neutral+. No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.60% (near floor), Core 71.3% (below 85%), Income 23.10% vs 15% cap (wk 4); SPHY -4.84% (stop ~3.0% away); SGOV stop order expires 12-24; Gemini outage (wk 6); jobs report Fri 12-04 (gap risk). Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 4th day running).
