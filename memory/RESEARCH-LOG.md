@@ -10508,3 +10508,41 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Risk sweep (~2pm ET): equity $90,376 (+1.09% day). No hard-cut breaches: TYL -2.02% ($420.06; cut $398.69, ~5.4% away), MTD -1.57%, ALLE -0.61%; SPHY -4.86% (trail $21.565, ~3.1% away). No tightens (best CRL +8.38%, hwm $367.20, stop $330.48). All 8 GTC trailing stops live, none moved down. No satellite positions/catalysts.
 - Pattern for Friday: broad up day (all 6 core green, CRL +5.0%) but Core stuck ~71.5% vs 85% target while Income ~22.9% vs 15% cap (wk 4) - owner decision on Income trim still the binding constraint; Gemini outage wk 6.
 - Risky positions closed today: none.
+
+## 2026-12-03 — Pre-market Research (Thursday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-02; CRL/V/SGOV marks include early indications.
+
+### Account
+- Equity: $90,198 (last_equity $90,346, -0.16%) | Cash: $5,027 (5.57%; floor 5% = $4,510) - ~$518 above floor.
+- Core: $64,436 (71.44%, 6/8; 0/8 trades this week) | Satellite: $0 (0%, 0/5; 0/5 trades) | Income: $20,735 (22.99% vs 15% cap, 4th week above): SGOV $1,706 (-0.09%), SPHY $19,029 (-4.84%).
+- Core marks vs entry: CRL $361.00 (+8.03%), V $429.20 (-0.12%), HAS $113.00 (-0.09%), ALLE $191.78 (-0.63%), TYL $420.85 (-1.83%; cut $398.69, ~5.3% above), MTD $1,692.98 (-2.30%; cut $1,611.49, ~4.8% above). None breached.
+- Live GTC trailing stops (8, all "new", none moved down): HAS $103.49, ALLE $174.34, CRL $330.48, MTD $1,584.00, TYL $388.58, V $390.39 (hwm $433.77) (10%); SPHY $21.565 (5%; ~3.0% below price), SGOV 16 sh $95.703 (5%, exp 12-24). SGOV 0.99 sh unstopped (DRIP residue).
+
+### Data-quality notes
+- **Gemini FAILED (week 6):** gemini-2.5-flash HTTP 404 (model retired; API says use gemini-3.5-flash-lite). One narrowed retry with GEMINI_RESEARCH_MODEL=gemini-3.5-flash-lite -> HTTP 429 quota exhausted (exit 4). No Gemini output used. Owner: update script default model + check quota/billing.
+- **Fallback = Benzinga feed (20h) + Alpaca daily bars + WebSearch (labelled).** WebSearch returned no 12-03 futures/VIX quote -> **futures = DATA GAP; VIX = DATA GAP** (VIXY proxy only). Today's release calendar not confirmed by WebSearch -> DATA GAP.
+
+### Market Context
+- SPY (Alpaca, verified): 12-01 $739.05 -> **12-02 $738.86 (-0.03%, vol 34.6M)** - flat after 3 up days; holding above 11-17 $732.44.
+- VIXY (Alpaca): 12-01 $18.71 -> 12-02 $18.24 (-2.5%) = vol still easing. VIX level unverified.
+- Catalysts: ADP Nov employment report released 12-02 (Benzinga; figure not captured). Thursday = weekly jobless claims 8:30am typical (unconfirmed); ISM Services timing unconfirmed. Nov jobs report Fri 12-04 8:30am (BLS, confirmed 11-28); FOMC 12-09, CPI 12-10 (carried).
+
+### Overnight news - held / watchlist (Benzinga, 20h)
+- Held: V - UK regulator orders Visa/Mastercard to submit audited financial statements (mild negative, regulatory noise); holiday fraud-prevention data (neutral+). ALLE - quarterly dividend $0.55 declared (neutral). HAS - "Hays Travel" item is a mis-tag (unrelated). CRL, MTD, TYL, SGOV, SPHY: no items. No thesis breaks.
+- Watchlist: **CTAS - FTC + states sue to block UniFirst acquisition 12-02; CTAS responded 12-03 (negative/deal risk; deprioritize).** REGN - Jefferies PT $1,065->$1,152 (positive). GILD - $2.6M insider sale (neutral; already off shortlist). GEHC - dividend declared (neutral). LH - Mako Medical assets deal (neutral+, carried). LLY - FDA approves Illumina companion Dx for Retevmo (neutral+). DIS - insider sale + minor items (neutral). ROP - "BofA downgrades Roche" = mis-tag (unrelated). PG, ADP: minor. Others: no items.
+- Satellite watch: COGT - no items (12-30 PDUFA binary-watch only).
+
+### Core trade ideas
+- No full-size entry fundable: 2 open slots, budget 0/8, but cash only ~$518 above floor; SGOV $1.7k too small; SPHY/EDGX not funding sources -> blocked until owner authorizes Income trim to 15% (excess ~$7.2k).
+- If funded (re-check on fresh bars / 50-day first): REGN (rank 2, fresh Jefferies PT raise), VLTO (3), BDX (7), ACN (13), GEHC (25). CTAS deprioritized (FTC suit).
+- 9:30 priority: none urgent - MTD ~4.8% / TYL ~5.3% above cut; SPHY ~3.0% above trail.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) binary-watch only, not tradeable.
+
+### Risk factors
+- Futures/VIX/today's calendar unverified; jobs Fri 12-04 (gap risk); Income 23.0% vs 15% cap (4th week) blocks core redeployment; SPHY ~3.0% above trail; cash at floor; Gemini outage wk 6 (model retired + quota).
+
+### Decision: HOLD
+- Default HOLD - no fundable, rule-compliant entry. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
