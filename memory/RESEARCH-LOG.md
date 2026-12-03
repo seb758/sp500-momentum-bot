@@ -10551,3 +10551,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no planned trades (pre-market HOLD). Core 6/8 (prompt gate <=6 after fill blocks new core); satellite 0 tradeable names. Cash $5,027 (5.61%) ~$548 above floor - no fundable entry anyway.
 - Live (9:32 ET): equity $89,592 (-0.83%). No cuts: TYL -4.60% ($408.99; cut $398.69, ~2.5% away), MTD -3.32% ($1,675.21; cut $1,611.49, ~3.8% away), SPHY -4.94% ($22.205; trail $21.565, ~2.9% away). No tightens (best CRL +8.62%). All 8 GTC trailing stops live, none moved down.
 - Flag: TYL weak open (-2.8% vs y'day mark) - priority cut check at midday. Friday review: Income ~23% vs 15% cap (wk 4) still blocks core redeployment; Gemini outage wk 6.
+
+### 11 AM Session Note
+- HELD - no "Approved Trades (verified)" list today (pre-market/9:30 HOLD) -> no buys. Core 6/8, satellite 0/5; cash $5,027 (5.59%) ~$530 above floor.
+- Live (~11:10 ET): equity $89,931 (-0.46%). No cuts: TYL -3.92% ($411.88; cut $398.69, ~3.2% away), MTD -1.98% ($1,698.51), ALLE -1.74%, HAS -1.11%, V +0.01%, CRL +9.38% (best; no tighten <+15%). SPHY -4.86% ($22.225; trail $21.565, ~3.0% away). All 8 GTC trailing stops live, none moved down.
+- Thesis check: no breaks. TYL -2.1% intraday with no Benzinga news (6h) - drift, not a thesis break; recheck at 3pm. No Gemini call (no sharp unexplained move; Gemini down wk 6).
