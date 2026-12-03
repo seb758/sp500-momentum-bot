@@ -10546,3 +10546,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Default HOLD - no fundable, rule-compliant entry. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+### 9:30 AM Session Note
+- HELD - no planned trades (pre-market HOLD). Core 6/8 (prompt gate <=6 after fill blocks new core); satellite 0 tradeable names. Cash $5,027 (5.61%) ~$548 above floor - no fundable entry anyway.
+- Live (9:32 ET): equity $89,592 (-0.83%). No cuts: TYL -4.60% ($408.99; cut $398.69, ~2.5% away), MTD -3.32% ($1,675.21; cut $1,611.49, ~3.8% away), SPHY -4.94% ($22.205; trail $21.565, ~2.9% away). No tightens (best CRL +8.62%). All 8 GTC trailing stops live, none moved down.
+- Flag: TYL weak open (-2.8% vs y'day mark) - priority cut check at midday. Friday review: Income ~23% vs 15% cap (wk 4) still blocks core redeployment; Gemini outage wk 6.
