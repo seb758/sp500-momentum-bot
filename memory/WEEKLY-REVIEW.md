@@ -2999,3 +2999,110 @@ income $20,690 (23.2%), cash $5,027 (5.65%).
 Positive week, no realized losses, deployment flag cleared - but trailed a
 +3.9% S&P by 1.6pp and two config gaps (routine caps, Income over cap) kept
 2 core slots and 23% of equity idle.
+
+## Week ending 2026-12-04
+
+### Stats
+| Metric | Value |
+|---|---|
+| Starting portfolio | $89,048.00 (per 11-27 review) |
+| Ending portfolio | $90,570.99 (Alpaca equity, 12-04 post-close) |
+| Week return | +$1,522.99 (+1.71%) |
+| S&P 500 week | +1.49% (SPY close 11-27 $728.32 -> 12-03 $739.18, Alpaca; Fri 12-04 bar 403 on recent window, Gemini 404, WebSearch found no 12-04 wrap - Fri = DATA GAP) |
+| Bot vs S&P | +0.22pp (bot includes Fri post-jobs-report up day, SPY through Thu) |
+| Core trades | 0 entries; 0 closed (W:0/L:0), 6 open |
+| Satellite trades | 0 (no closes, no entries) |
+| Win rate | n/a (no closed trades) |
+| Best trade | n/a (no closes); best open CRL +8.78% (core) |
+| Worst trade | n/a (no closes); worst open MTD -1.25% (core); SPHY -4.80% (income) |
+| Profit factor | n/a (no closes) |
+
+Phase P&L: -9.43% vs $100k start. Realized this week: $0.
+
+### Closed Trades
+| Ticker | Sleeve | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|---|
+| — | — | — | — | — | No closes this week |
+
+### Open Positions at Week End
+| Ticker | Sleeve | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|---|
+| CRL | core | $334.16 | $363.49 | +$938.56 (+8.78%) | 10% trailing ($331.94) |
+| V | core | $429.72 | $430.97 | +$31.25 (+0.29%) | 10% trailing ($392.74) |
+| ALLE | core | $193.00 | $192.37 | -$35.28 (-0.33%) | 10% trailing ($175.89) |
+| HAS | core | $113.10 | $112.62 | -$45.34 (-0.42%) | 10% trailing ($103.49) |
+| TYL | core | $428.70 | $426.19 | -$62.75 (-0.59%) | 10% trailing ($393.62) |
+| MTD | core | $1,732.79 | $1,711.17 | -$129.72 (-1.25%) | 10% trailing ($1,584.00); -7% cut $1,611.49 (~5.8% away) |
+| SPHY | income | $23.36 | $22.24 | -$958.72 (-4.80%) | 5% trailing ($21.565, ~3.0% away) |
+| SGOV | income | $100.52 | $100.46 | -$0.97 (-0.06%) | 5% trailing ($95.703, 16 sh covered; order exp 12-24) |
+
+Exposure (equity $90,570.99): core $64,799 (71.5%), satellite $0 (0%),
+income $20,744 (22.9%), cash $5,027 (5.55%).
+
+### Watchlist Refresh
+- Core: 1 added (PANW - rank 2, FQ1'27 adj FCF $1.9B vs $1.7B, BTIG Buy
+  PT $517), 3 dropped (RSG rank 83, CTAS 82, BRK.B 69 - out of the top-60
+  shortlist). 23 names (was 25). Full re-screen on the live S&P 500 CSV
+  (503 symbols); 500 ranked on Alpaca bars through 12-03. Fundamentals: FMP
+  0/8 (all 402) -> WebSearch or carried. Not added: MSI (FCF declining),
+  EL (FCF negative), CBOE (FCF unverified), MA (OCF -6.2% carried). Failed
+  FCF (carried): BIIB, A, MCK, CDW, CAH, TSCO. Held by corporate-action
+  guard: MRNA, OKTA, CRWD (new, 20.5% 08-27), PTC, IDXX. All 6 held core
+  names stay on the list.
+- Satellite: 0 added, 0 dropped. **0 tradeable names (2nd week).** Rejected
+  on momentum: ANAB, VNDA, MLYS, DYN, FSTR, VVX, OSS. COGT (PDUFA 12-30)
+  and PRAX (12-27) binary watch only (pre-/launch-revenue, >$3B). See
+  WATCHLIST.md.
+- **Core sector mix (23):** Health Care 8 (CRL, MTD, REGN, BDX, LH, GEHC,
+  GILD, LLY = 34.8%), Industrials 5 (ALLE, VLTO, SWK, MAS, ADP = 21.7%), IT
+  4 (PANW, ACN, ROP, TYL = 17.4%), Cons. Disc. 2 (BBY, HAS = 8.7%), Cons.
+  Staples 2 (DLTR, PG = 8.7%), Financials 1 (V = 4.3%), Comm. Services 1
+  (DIS = 4.3%) - 7 sectors. Semis/AI-hw 0/23. No sector over the 40% cap.
+
+### What Worked
+- Beat the S&P for the first time in 4 weeks (+1.71% vs +1.49% thru Thu):
+  low-beta HC/Industrials book kept pace in a grinding up tape.
+- Holding again paid: HAS (-3.5% -> -0.4%), TYL (-3.7% -> -0.6%) and MTD
+  (-3.0% -> -1.3%) all recovered from near the -7% cut zone with no action;
+  CRL ran to +8.8%. Every trailing stop ratcheted up, none moved down.
+- Jobs-report gap risk (Fri) handled by stops already in place - no
+  pre-event selling needed.
+- Patience Rule: Core+Satellite 71.5% (> 60%) - flag stays clear, wk 2.
+
+### What Didn't Work
+- **Zero trades for the week** - not by choice: core stuck at 6/8 because
+  the routine prompt still gates <=6 positions, and cash sat at the 5% floor
+  with no permitted funding source (SGOV only $1.7k; SPHY/EDGX barred).
+- **Income 22.9% vs 15% cap, 4th week running.** SPHY -4.8% remains the
+  account's biggest loser (-$959); its 5% trail is ~3.0% away.
+- Satellite pipeline empty 2 weeks running; December biotech catalysts are
+  pre-revenue or broken charts.
+- Infra: Gemini outage wk 7 (default model now retired - 404 says use
+  `gemini-3.5-flash-lite`); Gmail SMTP blocked from the cloud env all week
+  (curl 7, 5 days); FMP 402 on every new name; Alpaca 403 on same-day bars.
+
+### Key Lessons
+- Two straight weeks of recoveries from -3%/-4% without intervention:
+  the 10% trail + -7% cut combo is giving names room, as designed.
+- The binding constraint on returns is config, not market or signal: 2 core
+  slots + ~$7k of over-cap Income are idle while the watchlist has 17
+  un-held names.
+
+### Adjustments for Next Week
+- No TRADING-STRATEGY.md change (no rule proved/failed newly; core risk
+  caps untouched).
+- Owner action (repeat, high): authorize the Income trim to the 15% cap
+  (sell ~$7.2k SPHY -> SGOV/cash) to fund core slots 7-8 (candidates on
+  fresh bars: REGN, VLTO, ACN, BDX; PANW on a pullback).
+- Owner action (repeat, high): sync routine prompts to core 8 / 8 / 25%,
+  satellite 5 / 5 / 10% (7.5% binary).
+- Owner action (repeat): update `scripts/gemini_research.sh` model to a
+  live one (`gemini-3.5-flash-lite` per the 404 message); fix Gmail SMTP
+  egress (port 465 blocked) or switch notification channel.
+- Watch: SPHY trail ~3.0% away; SGOV stop order expires 12-24; GILD
+  anito-cel PDUFA 12-23 (watchlist name, not held).
+
+### Overall Grade: B-
+Positive week, beat the S&P by ~0.2pp, every near-cut name recovered, no
+rule breaches - but zero trades with 2 core slots and 23% of equity in an
+over-cap Income sleeve idle for a 4th week.
