@@ -10562,3 +10562,42 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Live (~2:02pm ET): equity $89,776 (-0.66% vs 12-02 3pm). Risk sweep: no cuts - MTD -2.52% ($1,689.05; cut $1,611.49, ~4.6% away), TYL -2.30% ($418.85; cut ~4.8% away; recovered from -4.6% at open), HAS -1.58%, ALLE -0.82%, V -0.26%, CRL +6.60% (no tighten <+15%; hwm $368.82 -> stop $331.94). SPHY -4.84% (trail $21.565, ~3.0% away). All 8 GTC trailing stops live, none moved down.
 - Thesis check (Benzinga 6h): HAS - Wizards of the Coast buying Hero Forge assets (neutral+); V - Everli partnership (neutral+). No breaks. No satellite positions/catalysts. Pattern for Friday: TYL intraday weakness faded again; Income ~23% vs 15% cap (wk 4) + cash at floor still block core redeployment.
 - Risky positions closed today: none.
+
+## 2026-12-04 — Pre-market Research (Friday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-03; CRL/V/ALLE/SGOV marks include early indications.
+
+### Account
+- Equity: $90,181 (last_equity $90,083, +0.11%) | Cash: $5,027 (5.57%; floor 5% = $4,509) - ~$518 above floor.
+- Core: $64,418 (71.43%, 6/8; 0/8 trades this week) | Satellite: $0 (0%, 0/5; 0/5 trades) | Income: $20,736 (22.99% vs 15% cap, 4th week above): SGOV $1,707 (-0.06%), SPHY $19,029 (-4.84%).
+- Core marks vs entry: CRL $357.00 (+6.84%), V $436.76 (+1.64%; early +1.5%), ALLE $193.08 (+0.04%), HAS $111.86 (-1.09%), MTD $1,697.70 (-2.03%; cut $1,611.49, ~5.3% above), TYL $418.00 (-2.50%; cut $398.69, ~4.8% above). None breached.
+- Live GTC trailing stops (8, all "new", none moved down): HAS $103.49, ALLE $174.34, CRL $331.94 (hwm $368.82), MTD $1,584.00, TYL $388.58, V $390.39 (hwm $433.77; will ratchet if V holds >$433.77) (10%); SPHY $21.565 (5%; ~3.0% below price), SGOV 16 sh $95.703 (5%, exp 12-24). SGOV 0.99 sh unstopped (DRIP residue).
+
+### Data-quality notes
+- **Gemini FAILED (week 7):** gemini-2.5-flash HTTP 404 (model retired). One narrowed retry with GEMINI_RESEARCH_MODEL=gemini-3.5-flash-lite -> HTTP 429 quota exhausted (exit 4). No Gemini output used. Owner: update script default model + check quota/billing.
+- **Fallback = Benzinga feed (20h) + Alpaca daily bars + WebSearch (labelled).** WebSearch returned no 12-04 futures coverage -> **futures = DATA GAP; VIX = DATA GAP** (VIXY proxy only). Nov jobs figure not yet released at run time.
+- `alpaca.sh bars SYM 1Day N` (count arg) returns HTTP 400 - script takes start/end dates, not a count; use `bars SYM 1Day YYYY-MM-DD YYYY-MM-DD`.
+
+### Market Context
+- SPY (Alpaca, verified): 12-02 $738.86 -> **12-03 $739.18 (+0.04%, vol 36.8M)** - second flat day, holding near highs above 11-30 $732.92.
+- VIXY (Alpaca): 12-02 $18.24 -> 12-03 $18.29 (+0.3%) = vol flat/low. VIX level unverified.
+- Catalysts: **Nov jobs report today 8:30am ET** (BLS, confirmed 11-28; gap risk at open). FOMC 12-09, CPI 12-10 (carried). Other releases today unverified.
+
+### Overnight news - held / watchlist (Benzinga, 20h)
+- Held: V - Bruno Mars tour cardholder perks; Everli partnership (neutral+). HAS - Hero Forge asset deal (neutral+, carried). ALLE, CRL, MTD, TYL, SGOV, SPHY: no items. No thesis breaks.
+- Watchlist: **REGN - FDA approves Alvotech JYELEI, interchangeable Eylea biosimilar, Q4 2026 launch (negative for Eylea franchise; deprioritize pending price reaction)**; $400k insider sale (neutral). **BDX - BTIG initiates Buy, PT $250 (positive)**; Serve Robotics pharmacy collab (neutral). CTAS - FQ2 earnings set 12-17 (gap date; FTC/UniFirst suit carried). DIS - McMillon to board; Character.AI licensing (neutral+). GILD - scholarship (neutral; still off shortlist). ADP - Canada pay report (neutral). ROP - "Roche cyberattack" = mis-tag (unrelated). Others: no items.
+- Satellite watch: COGT - no items (12-30 PDUFA binary-watch only).
+
+### Core trade ideas
+- No full-size entry fundable: 2 open slots, budget 0/8, but cash only ~$518 above floor; SGOV $1.7k too small; SPHY/EDGX not funding sources -> blocked until owner authorizes Income trim to 15% (excess ~$7.2k).
+- If funded (re-check on fresh bars / 50-day first): BDX (rank 7, fresh BTIG Buy), VLTO (3), ACN (13), GEHC (25). REGN deprioritized (Eylea biosimilar approval). CTAS deprioritized (FTC suit; earnings 12-17). Today's watchlist refresh (Friday review) supersedes.
+- 9:30 priority: none urgent - TYL ~4.8% / MTD ~5.3% above cut; SPHY ~3.0% above trail; watch jobs-report gap.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) binary-watch only, not tradeable.
+
+### Risk factors
+- Jobs report 8:30am (gap risk); futures/VIX unverified; Income 23.0% vs 15% cap (4th week) blocks core redeployment; SPHY ~3.0% above trail; cash at floor; Gemini outage wk 7 (model retired + quota); SGOV stop expires 12-24.
+
+### Decision: HOLD
+- Default HOLD - no fundable, rule-compliant entry. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
