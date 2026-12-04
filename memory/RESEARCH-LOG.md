@@ -10606,3 +10606,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no planned trades (pre-market HOLD). Core 6/8 (prompt gate <=6 after fill blocks new core); satellite 0 tradeable names. Cash $5,027 (5.55%) ~$499 above floor - no fundable entry anyway.
 - Live (9:31 ET, post-jobs-report open): equity $90,567 (+0.54%). No cuts: MTD -2.47% ($1,690.05; cut $1,611.49, ~4.6% away), HAS -0.23%, SGOV -0.06%; TYL +0.28% (recovered to $429.90), ALLE +0.74%, V +1.45%, CRL +6.62% (no tighten <+15%). SPHY -4.79% ($22.24; trail $21.565, ~3.0% away). All 8 GTC trailing stops live, none moved down (ALLE ratcheted to $175.50, V to $392.39).
 - Friday review flags: Income ~23% vs 15% cap (wk 4) + cash at floor still block core redeployment (deployment ~71%); Gemini outage wk 7.
+
+### 11 AM Session Note
+- HELD - no "Approved Trades (verified)" list today (pre-market/9:30 HOLD) -> no buys. Core 6/8, satellite 0/5; cash $5,027 (5.54%) ~$490 above floor.
+- Live (~11:10 ET, post-jobs-report): equity $90,747 (+0.74%). No cuts: MTD -1.59% ($1,705.24; cut $1,611.49, ~5.5% away), SPHY -4.76% ($22.249; trail $21.565, ~3.1% away), ALLE -0.48%, HAS -0.21%, SGOV -0.06%; V +0.84%, TYL +1.16% ($433.67; recovered), CRL +8.33% (best; no tighten <+15%). All 8 GTC trailing stops live, none moved down (ratchets: TYL $393.62, V $392.74, ALLE $175.89).
+- Thesis check (Benzinga 4h): V - VEEI data tool (neutral). No breaks; no sharp unexplained moves -> no Gemini call (outage wk 7). No satellite positions/catalysts.
