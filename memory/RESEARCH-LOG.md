@@ -10601,3 +10601,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Default HOLD - no fundable, rule-compliant entry. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+### 9:30 AM Session Note
+- HELD - no planned trades (pre-market HOLD). Core 6/8 (prompt gate <=6 after fill blocks new core); satellite 0 tradeable names. Cash $5,027 (5.55%) ~$499 above floor - no fundable entry anyway.
+- Live (9:31 ET, post-jobs-report open): equity $90,567 (+0.54%). No cuts: MTD -2.47% ($1,690.05; cut $1,611.49, ~4.6% away), HAS -0.23%, SGOV -0.06%; TYL +0.28% (recovered to $429.90), ALLE +0.74%, V +1.45%, CRL +6.62% (no tighten <+15%). SPHY -4.79% ($22.24; trail $21.565, ~3.0% away). All 8 GTC trailing stops live, none moved down (ALLE ratcheted to $175.50, V to $392.39).
+- Friday review flags: Income ~23% vs 15% cap (wk 4) + cash at floor still block core redeployment (deployment ~71%); Gemini outage wk 7.
