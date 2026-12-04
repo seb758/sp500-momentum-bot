@@ -169,7 +169,96 @@ CRDO/VICR/SEZL/DAVE/PACS/STRL not re-checked this week (already confirmed
 core-ineligible and satellite-sector-mismatched eight refreshes running; no
 new information would change that).
 
-## Current — Week of 2026-11-27
+## Current — Week of 2026-12-04
+
+Twentieth weekly screen refresh (weekly-review workflow, run 2026-12-04).
+**Full re-screen (fallback-sourced):** Gemini still down (404 - default
+`gemini-2.5-flash` retired, API says use `gemini-3.5-flash-lite`); no Gemini
+output used. Constituent universe = **live S&P 500 table (503 symbols)**
+parsed raw from the GitHub `datasets/s-and-p-500-companies` CSV
+(AAPL/MSFT/NVDA/HON/OKTA/BRK.B spot-checked present). 500 ranked on fresh
+Alpaca bars (through 12-03 close; 12-04 bar 403 on recent window): avg rank
+of 3M and 6M return vs SPY (SPY 3M -4.4%, 6M -2.4%), 50/200-day MA. Skipped
+(short history): FDXF, HONA, VYLR. FMP: 0/8 new names (all 402 on rating +
+cashflow) -> fundamentals via WebSearch (documented fallback) or carried
+from the 11-27/11-20 verified lists (labelled).
+
+**Corporate-action guard (HELD off, unverified):** MRNA (177% one-day move
+08-19; 6M +379% - implausible), PTC 33%, OKTA 29%, IDXX 22%, CRWD 20.5%
+(08-27; same-day OKTA gap suggests a real sector/earnings move - verify
+before any add).
+
+### Core (S&P 500 momentum + FCF)
+
+| Ticker | Momentum Rank | 3M Rel. Return vs SPY | FCF Trend | Analyst Rating | Notes |
+|---|---|---|---|---|---|
+| PANW | 2 | +43.6% (6M +67.8%) | FQ1'27 adj FCF $1.9B vs $1.7B; OCF $1.9B vs $1.8B (WebSearch, press release 11-18) | BTIG Buy, PT $442->$517 (12-04, Benzinga) | **New.** IT (cybersecurity). +25.1% above 50-day; +14.2% on 12-03 (sector move on CRWD print) - extended, prefer pullback entry |
+| CRL | 6 | +27.0% (6M +95.9%) | Improving (carried) | Buy (carried) | Health Care. **Held (core)** |
+| ALLE | 8 | +28.3% (6M +50.2%) | Improving (carried) | n/a, no Sell (carried) | Industrials. **Held (core)** |
+| ACN | 9 | +33.7% (6M +42.0%) | Stable: FY26 FCF $11.6B +7% (carried 11-27) | n/a, no Sell found; reverify before entry | IT |
+| MTD | 11 | +29.6% (6M +46.2%) | Stable (carried) | Mixed/Hold (carried) | Health Care. **Held (core)**; +3.0% above 50-day |
+| REGN | 13 | +23.1% (6M +61.6%) | Stable (carried) | Buy/OW majority (carried) | Health Care. +16.4% above 50-day |
+| VLTO | 14 | +26.7% (6M +43.7%) | Q3 FCF $304M +18% YoY (carried) | n/a, no Sell (carried) | Industrials |
+| BBY | 15 | +23.8% (6M +49.5%) | Improving (carried) | Hold (carried) | Cons. Disc. |
+| ROP | 17 | +19.3% (6M +48.7%) | Improving (carried) | Hold consensus (carried) | IT (software) |
+| BDX | 18 | +19.1% (6M +46.2%) | FY26 FCF $2.9B +42.5% (carried) | n/a, no Sell (carried) | Health Care (medtech) |
+| HAS | 19 | +24.7% (6M +34.8%) | 9M OCF $907M +85% (carried) | Mixed; BNP PT $147 (12-02); no Sell | Cons. Disc. **Held (core)** |
+| DIS | 23 | +25.7% (6M +33.2%) | FY26 FCF $10.6B vs $10.1B (FMP, carried) | FMP B; no Sell (carried) | Comm. Services |
+| LH | 25 | +18.0% (6M +46.7%) | Q3 FCF $412M vs $281M (carried) | n/a, no Sell (carried) | Health Care |
+| GEHC | 29 | +23.0% (6M +32.0%) | Q3 FCF $793M (+$310M YoY) (carried 11-27) | n/a, no Sell found | Health Care (medtech) |
+| SWK | 32 | +17.7% (6M +40.3%) | FY26 guide $1.0-1.2B, tariff-refund aided (carried) | n/a, no Sell (carried) | Industrials. FCF quality = watch |
+| MAS | 33 | +26.2% (6M +26.8%) | 9M OCF $788M +30.5% (carried) | n/a, no Sell (carried) | Industrials |
+| V | 36 | +18.0% (6M +36.8%) | FY26 FCF $22.1B vs $21.6B (FMP, carried) | FMP B (carried) | Financials. **Held (core)** |
+| DLTR | 37 | +17.6% (6M +38.2%) | Q2 FCF $675M vs ~$170M PY (carried) | Unverified - reverify before entry | Cons. Staples. +13.7% above 50-day (Q3 print week) - check results before entry |
+| GILD | 38 | +18.0% (6M +35.4%) | Q3 FCF $4.80B vs $3.96B (carried 11-27) | No Sell found (reverify) | Health Care (biopharma). Anito-cel PDUFA 12-23 |
+| LLY | 39 | +24.3% (6M +26.0%) | Positive/improving (carried) | Strong Buy (carried) | Health Care |
+| PG | 40 | +23.6% (6M +26.8%) | Stable (carried) | n/a, no Sell (carried) | Cons. Staples. Defensive |
+| ADP | 43 | +15.6% (6M +38.6%) | ~+10% FY26 (carried) | Hold (carried) | Industrials |
+| TYL | 47 | +14.6% (6M +38.0%) | Record Q3 FCF $277M +11.9% (carried) | Buy (carried) | IT (gov software). **Held (core)** |
+
+**Sector mix (23 names):** Health Care 8 (CRL, MTD, REGN, BDX, LH, GEHC,
+GILD, LLY = 34.8%), Industrials 5 (ALLE, VLTO, SWK, MAS, ADP = 21.7%), IT 4
+(PANW, ACN, ROP, TYL = 17.4%), Cons. Disc. 2 (BBY, HAS), Cons. Staples 2
+(DLTR, PG), Financials 1 (V), Comm. Services 1 (DIS) - 7 sectors. Semis/
+AI-hardware 0/23 (NVDA rank 484, MU 462, AVGO 385, AMD 259 - NVDA/MU/AMD
+below 50-day). No sector over the 40% cap.
+
+**Dropped (3):** RSG (rank 83), CTAS (82), BRK.B (69) - fell out of the
+top-60 shortlist. List trimmed 25 -> 23 rather than backfilled with
+unverified names.
+**Fundamentals not added:** MSI (rank 16; Q3 FCF $589M vs $733M, 9M $1.39B
+vs $1.43B - declining, though FY OCF guide raised to $3.05B), EL (21;
+FQ1'27 FCF -$235M - negative, improving from -$436M), CBOE (24; record EPS,
+rev +18%, but cash-flow line not found - FCF unverified), MA (27; 9M OCF
+-6.2% carried). **Failed FCF gate (carried):** BIIB (rank 4; +18.7% 12-03;
+RBC downgrade to Sector Perform 12-04), A (20), MCK (26), CDW (30), CAH,
+TSCO. **Not checked (list full / verification budget):** ULTA, TMO (+1.4%
+above 50-day), WAT, CLX, VTRS, MRSH, IR, DGX. **Below 50-day:** P (rank 10),
+HCA (46). **Guard:** MRNA, OKTA, CRWD, PTC, IDXX (see above).
+
+### Satellite (small-cap biotech / industrials)
+
+| Ticker | Sub-sector | YoY Growth | Analyst Rating | Catalyst | Catalyst Date | Max Loss If Catalyst Fails | Notes |
+|---|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — | No tradeable satellite names this week |
+
+**Sourcing:** WebSearch (Gemini down) - Dec/Jan PDUFA calendars
+(biopharmawatch, assyro, finviz roundup) + small-cap industrial
+contract-award search; momentum on fresh Alpaca bars (12-03).
+**Rejected (momentum gate):** ANAB (PDUFA 12-12 per last week; 3M -8.8%
+abs / ~-4.4% rel, 6M +1.4%), VNDA (3M -20.8%, 6M -32.3%), MLYS (PDUFA
+12-22; -21.5% below 50-day, 3M -47%), DYN (BLA 01-21; 3M -24.8%,
+pre-revenue), FSTR (no catalyst; 6M -5.9%, $1.9M/day), VVX (6M -3.0%; cap
+likely >$2.5B, no dated catalyst), OSS (6M -70.7%).
+**Binary watch only (NOT tradeable):** COGT (EKITNA approved 11-24; next
+PDUFA 12-30; launch-stage revenue fails growth gate; cap likely >$3B), PRAX
+(PDUFA 12-27 / 01-29; pre-revenue; cap well >$3B at $387).
+**2-strike sub-sector status:** biotech 0 strikes; industrials 0 strikes.
+
+
+## History
+
+### Week of 2026-11-27
 
 Nineteenth weekly screen refresh (weekly-review workflow, run 2026-11-27,
 post-Thanksgiving half day). **Full re-screen (fallback-sourced):** Gemini
@@ -259,9 +348,6 @@ catalyst ($40.94 11-18 -> $37.78 11-25; 3M flat, 6M -6.5%), illiquid
 PRAX (PDUFA 12-27) pre-revenue, likely >$3B.
 **2-strike sub-sector status:** biotech 0 strikes (cooldown ended 11-20);
 industrials 0 strikes.
-
-
-## History
 
 ### Week of 2026-11-20
 
