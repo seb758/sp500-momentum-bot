@@ -10655,3 +10655,40 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+## 2026-12-06 — Pre-market Research (Sunday, market closed)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-04 - state unchanged vs 12-05 entry. No session today; next Mon 2026-12-07.
+
+### Account
+- Equity: $90,571 | Cash: $5,027 (5.55%; floor 5% = $4,529) - ~$499 above floor.
+- Core: $64,799 (71.55%, 6/8; weekly budget resets Mon) | Satellite: $0 (0%, 0/5) | Income: $20,744 (22.90% vs 15% cap, 5th week above): SGOV $1,707 (-0.05%), SPHY $19,037 (-4.80%).
+- Core 12-04 close vs entry: CRL +8.78%, V +0.29%, ALLE -0.33%, HAS -0.42%, TYL -0.59%, MTD -1.25% (cut $1,611.49, ~5.8% above). None breached.
+- Live GTC trailing stops (8, all "new", none moved down): HAS $103.49, ALLE $175.89, CRL $331.94, MTD $1,584.00, TYL $393.62, V $392.74 (10%); SPHY $21.565 (5%; ~3.0% below price), SGOV 16 sh $95.703 (5%, **exp 12-24**). SGOV 0.99 sh unstopped (DRIP residue).
+
+### Data-quality notes
+- **Gemini FAILED (week 7):** gemini-2.5-flash HTTP 404 (model retired); one narrowed retry with GEMINI_RESEARCH_MODEL=gemini-3.5-flash-lite -> HTTP 429 quota exhausted (exit 4). No Gemini output used. Owner: update script default model + check quota/billing.
+- **Fallback = Benzinga feed (48h) + WebSearch (labelled).** **VIX = DATA GAP** (last proxy VIXY 12-04 $19.60, +7.2%). Futures: n/a (Sunday, pre-open).
+
+### Market Context
+- **Nov payrolls (WebSearch fallback, BLS 12-04 via Fox Business/stockanalysis/investinglive): -6K vs ~+90K exp; unemployment 4.0% (from 4.1%); AHE +0.2% m/m, 3.0% y/y; Sep+Oct revised -78K.** Explains Fri SPY -1.5% (12-04 $728.08, verified Alpaca). Softer labor = supports Fed cut case into FOMC 12-09.
+- Week ahead (carried, third-party): **FOMC 12-09, CPI 12-10** - event-gap risk mid-week.
+
+### Overnight news - held / watchlist (Benzinga, 48h)
+- Held: no new items since 12-05 entry (HAS "Hays" items = mis-tags; V items carried). No thesis breaks.
+- Watchlist: DIS - US State Dept objects to UK streaming licence-fee proposal (neutral). BDX FY27 guide + $19B US investment (carried; watch FCF). ACN/VLTO Jefferies PT raises, PANW BTIG PT $517 (carried). Others: no new items.
+- Satellite watch: COGT - no items (12-30 PDUFA binary-watch only).
+
+### Core trade ideas
+- None for Mon open. 2 open slots (6/8), budget resets Mon, but cash ~$499 above floor; SGOV too small; SPHY/EDGX not funding sources -> blocked until owner authorizes Income trim to 15% (excess ~$7.2k).
+- If funded (re-check Mon bars/50-day first): ACN (9), VLTO (14), BDX (18; capex vs FCF), PANW (2; extended - pullback only). REGN deprioritized (biosimilar).
+- Mon 9:30 priority: none urgent - MTD ~5.8% above cut; SPHY ~3.0% above trail; watch Mon gap after weak payrolls.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days.
+
+### Risk factors
+- Payrolls miss (-6K) + Fri SPY -1.5% / VIXY +7% into weekend; FOMC 12-09 / CPI 12-10 gap risk; VIX unverified; Income 22.9% vs 15% cap (5th week) blocks core redeployment; SPHY ~3.0% above trail; cash at floor; Gemini outage wk 7; SGOV stop expires 12-24.
+
+### Decision: HOLD
+- Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
