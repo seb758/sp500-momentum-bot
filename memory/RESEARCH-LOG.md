@@ -10741,3 +10741,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no buys (no "### Approved Trades (verified)" list today), no cuts, no tightens. Equity $90,204 (-0.41% d/d), cash $5,027 (5.57%). Core 6/8, 0/8 wk; satellite 0/5.
 - Marks: worst MTD -1.05% (cut $1,611.49 ~6% away), TYL -0.69%, ALLE -0.35%; best CRL +3.70% (off ~4.7% from pre-mkt $363 on proposed $1B 2032 convertible notes offering - cause known, dilution risk only, FCF thesis intact; trail $331.94 ~4.2% away). ALLE: JPM PT $183->$200 (positive). All 8 GTC trailing stops live, none moved down.
 - SPHY -4.99% (trail $21.565 ~2.8% away) - Income 23% vs 15% cap still the binding constraint; SGOV stop exp 12-24.
+
+### 3 PM Session Note
+- HELD - no buys (no "### Approved Trades (verified)" list today), no cuts, no tightens. Equity $89,943 (-0.51% d/d vs 12-04 3pm), cash $5,027 (5.59%). Core 6/8, 0/6 wk; satellite 0/5, 0/4.
+- Risk sweep: worst CRL -5.4% on the day (now +2.95% vs entry; $1B convertible notes offering = dilution, FCF thesis intact; trail $331.94 ~3.5% away) - held; MTD -1.77% (cut $1,611.49 ~5.3% away). All 8 GTC trailing stops live (V hwm ratcheted to $438.12, stop $394.31), none moved down. No satellite positions/catalysts.
+- Pattern for Friday: Income 23.0% vs 15% cap (5th week) still blocks core funding; SPHY -5.03% (trail ~2.8% away) into FOMC 12-09 / CPI 12-10; CRL convert-driven drawdown worth watching vs trail.
+- Risky positions closed today: none.
