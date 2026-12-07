@@ -10731,3 +10731,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Default HOLD - no fundable, rule-compliant entry; Fed week. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+### 9:30 AM Session Note
+- HELD - no trades. Live: equity $90,622, cash $5,027 (5.55%; ~$496 above 5% floor); SGOV $1,707 = max ~$2.2k fundable -> no full-size core entry possible; SPHY/EDGX not funding sources. Core 6/8, 0/8 wk; satellite 0/5, 0 tradeable names.
+- Open marks: all six core names within -1.9%..+4.9% (MTD -1.9% worst, cut $1,611.49 ~5.2% away); SPHY -4.86% (trail $21.565 ~3.0% away). No breaches, stops live.
+- Pattern for Friday: Income 23% vs 15% cap (5th week) is the binding constraint on core redeployment - weekly Part C must trim SPHY toward cap (or owner sign-off) so ACN/VLTO/LLY can be funded.
