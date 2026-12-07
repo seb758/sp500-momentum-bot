@@ -10692,3 +10692,42 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+## 2026-12-07 — Pre-market Research (Monday, ~6:35am ET)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-04; live pre-market marks on HAS/MTD/V/SGOV.
+
+### Account
+- Equity: $90,748 (last_equity $90,571) | Cash: $5,027 (5.54%; floor 5% = $4,537) - ~$490 above floor.
+- Core: $64,976 (71.60%, 6/8; weekly budget 0/8, resets today) | Satellite: $0 (0%, 0/5) | Income: $20,745 (22.86% vs 15% cap, 5th week above): SGOV $1,707 (-0.04%), SPHY $19,037 (-4.80%).
+- Core vs entry (pre-mkt/last): CRL $363.49 (+8.78%), V $433.93 (+0.98%), HAS $113.00 (-0.09%), ALLE $192.37 (-0.33%), TYL $426.19 (-0.59%; cut $398.69, ~6.5% above), MTD $1,722.24 (-0.61%; cut $1,611.49, ~6.4% above). None breached.
+- Live GTC trailing stops (8, all "new", none moved down): HAS $103.49, ALLE $175.89, CRL $331.94 (hwm $368.82), MTD $1,584.00, TYL $393.62, V $392.74 (10%); SPHY $21.565 (5%; ~3.0% below price), SGOV 16 sh $95.703 (5%, **exp 12-24**). SGOV 0.99 sh unstopped (DRIP residue).
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** gemini-2.5-flash HTTP 404 (model retired; API says use gemini-3.5-flash-lite). One narrowed retry with GEMINI_RESEARCH_MODEL=gemini-3.5-flash-lite -> HTTP 429 quota exhausted (exit 4). No Gemini output used. Owner: update script default model + check quota/billing.
+- **Fallback = Benzinga feed (72h) + Alpaca daily bars + WebSearch (labelled).** Futures figures from WebSearch snapshots at different times (conflicting); VIX 12-04 close = DATA GAP.
+
+### Market Context
+- SPY (Alpaca, verified): 12-04 $728.08 (-1.50%, vol 54.2M). WebSearch: SPX 12-04 7,297.07 (-1.47%), Nasdaq -2.37% (coverage ties selloff to NVDA CEO Senate testimony + weak payrolls).
+- **Futures (WebSearch fallback, CNBC/Yahoo/TipRanks 12-07): mixed/flat** - one snapshot ES +0.01%, NQ -0.23%; earlier snapshot ES -0.43% (7,273). Treat as flat-to-slightly-lower.
+- VIX (WebSearch fallback): 12-03 close 18.46 (single source); 12-04 close = DATA GAP. VIXY (Alpaca) 12-04 $19.60 (+7.2%) = vol up into weekend.
+- Catalysts: **FOMC 12-08/09, decision Wed 12-09; CPI Thu 12-10** (date per TipRanks; prior logs had 12-10). One source reports FedWatch ~95% for a 25bp *hike* - direction conflicts with soft payrolls/cut narrative; UNVERIFIED, do not rely. US exchanges began 23-hour trading this week (structural, neutral). NVDA scrutiny/cyberattack headlines (not held, semis 0/23 on watchlist).
+
+### Overnight news - held / watchlist (Benzinga, 72h)
+- Held: HAS - CCXP Brazil product lineup (neutral); "Hays" items = mis-tags. V - Thredd agentic-commerce, AI agent pay pilot (carried, neutral+). ALLE, CRL, MTD, TYL, SGOV, SPHY: no items. No thesis breaks.
+- Watchlist: **LLY - William Blair initiates Outperform (12-07, positive)**; orforglipron China launch (carried). BDX FY27 guide + $19B investment (carried; watch FCF). ACN/VLTO Jefferies PT raises, PANW BTIG PT $517 (carried). DIS UK licence-fee item (neutral). MAS insider notice, PG 11-K, BBY CFO (neutral). ROP "Roche" item = mis-tag. Others: no items.
+- Satellite watch: COGT - no items (12-30 PDUFA binary-watch only; not tradeable).
+
+### Core trade ideas
+- None fundable at open. 2 open slots (6/8), budget 0/8, but cash only ~$490 above floor; SGOV $1.7k too small; SPHY/EDGX not funding sources -> blocked until owner authorizes Income trim to 15% (excess ~$7.0k).
+- If funded (re-check fresh bars/50-day first; avoid pre-FOMC entries): ACN (9), VLTO (14), LLY (39, new Outperform init), BDX (18; capex vs FCF), PANW (2; extended - pullback only). REGN deprioritized (Eylea biosimilar).
+- 9:30 priority: none urgent - MTD ~6.4% / TYL ~6.5% above cut; SPHY ~3.0% above trail; watch Fed-week gaps.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days.
+
+### Risk factors
+- Fri SPY -1.5% / Nasdaq -2.4% + VIXY +7%; FOMC 12-09 (direction of move unverified) + CPI 12-10 gap risk; futures mixed; Income 22.9% vs 15% cap (5th week) blocks core redeployment; SPHY ~3.0% above trail; cash at floor; Gemini outage wk 8; SGOV stop expires 12-24; EOD email failing (SMTP unreachable, 5+ days).
+
+### Decision: HOLD
+- Default HOLD - no fundable, rule-compliant entry; Fed week. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
