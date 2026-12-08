@@ -10747,3 +10747,40 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Risk sweep: worst CRL -5.4% on the day (now +2.95% vs entry; $1B convertible notes offering = dilution, FCF thesis intact; trail $331.94 ~3.5% away) - held; MTD -1.77% (cut $1,611.49 ~5.3% away). All 8 GTC trailing stops live (V hwm ratcheted to $438.12, stop $394.31), none moved down. No satellite positions/catalysts.
 - Pattern for Friday: Income 23.0% vs 15% cap (5th week) still blocks core funding; SPHY -5.03% (trail ~2.8% away) into FOMC 12-09 / CPI 12-10; CRL convert-driven drawdown worth watching vs trail.
 - Risky positions closed today: none.
+
+## 2026-12-08 — Pre-market Research (Tuesday, ~6am ET)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-07; marks = 12-07 close (HAS/V/SGOV small after-hours ticks).
+
+### Account
+- Equity: $89,868 (last_equity $89,915) | Cash: $5,027 (5.59%; floor 5% = $4,493) - ~$534 above floor.
+- Core: $64,156 (71.39%, 6/8; weekly 0/6) | Satellite: $0 (0%, 0/5) | Income: $20,685 (23.02% vs 15% cap, 5th week above): SGOV $1,707 (-0.03%), SPHY $18,978 (-5.09%).
+- Core vs entry: CRL $344.00 (+2.95%), V $433.80 (+0.95%), HAS $113.48 (+0.34%), TYL $425.26 (-0.80%; cut $398.69, ~6.2% above), ALLE $190.48 (-1.31%; cut $179.49, ~5.8% above), MTD $1,703.96 (-1.66%; cut $1,611.49, ~5.4% above). None breached.
+- Live GTC trailing stops (8, all "new", none moved down): HAS $103.49, ALLE $175.89, CRL $331.94 (hwm $368.82; ~3.5% below), MTD $1,584.00, TYL $393.62, V $394.31 (10%); SPHY $21.565 (5%; **~2.7% below price**), SGOV 16 sh $95.703 (5%, **exp 12-24**). SGOV 0.99 sh unstopped (DRIP residue).
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** gemini-2.5-flash HTTP 404 (model retired; API says use gemini-3.5-flash-lite). One narrowed retry with GEMINI_RESEARCH_MODEL=gemini-3.5-flash-lite -> HTTP 429 quota exhausted (exit 4). No Gemini output used. Owner: update script default model + check quota/billing.
+- **Fallback = Benzinga feed (20h) + Alpaca daily bars + WebSearch (labelled).** WebSearch found no 12-07 wrap or 12-08 futures coverage. **Futures = DATA GAP; VIX 12-07 = DATA GAP.**
+
+### Market Context
+- SPY (Alpaca, verified): 12-04 $728.08 -> **12-07 $721.14 (-0.95%, vol 40.1M)**; 2-day -2.4% from 12-03 $739.18.
+- VIXY (Alpaca): 12-04 $19.60 -> 12-07 $20.64 (+5.3%) = vol rising 2nd day. VIX 12-04 close 21.67 (+17.4%) per WebSearch single source (journalarta) - fallback, unconfirmed.
+- Catalysts: **FOMC decision Wed 12-09; CPI Thu 12-10** (carried). Rate-direction pricing still UNVERIFIED (conflicting reports of cut vs hike) - do not rely. Today's releases: not found.
+
+### Overnight news - held / watchlist (Benzinga, 20h)
+- Held: TYL - Santa Clara County Superior Court migrated Enterprise Justice to SaaS (positive, minor). HAS, CRL, MTD, ALLE, V, SGOV, SPHY: no items. No thesis breaks. CRL convert offering (12-07) carried - dilution only.
+- Watchlist: **LLY - dividend increase + expanded buyback authorization (12-07, positive)**. SWK - completed Excel Industries sale (neutral+, FCF/deleveraging). REGN - PTAB oral arguments in patent case (watch), CSO award (neutral). BDX - exec departure (Rian Seger to Silnexa CEO; neutral). DIS - community event (neutral). ROP "Roche" item = mis-tag. Others: no items.
+- Satellite watch: none tradeable; COGT 12-30 PDUFA binary-watch only.
+
+### Core trade ideas
+- None fundable at open. 2 open slots (6/8), weekly 0/6, but cash ~$534 above floor; SGOV $1.7k too small; SPHY/EDGX not funding sources -> blocked until owner authorizes Income trim to 15% (excess ~$7.2k).
+- If funded (re-check bars/50-day; avoid pre-FOMC entries): ACN (9), VLTO (14), LLY (39; Outperform init + div/buyback), BDX (18; capex vs FCF), PANW (2; extended - pullback only). REGN deprioritized (biosimilar + patent case).
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days.
+
+### Risk factors
+- SPY -2.4% over 2 sessions, VIXY up 2 days; FOMC 12-09 / CPI 12-10 gap risk (direction unverified); futures unknown; SPHY trail ~2.7% away (closest stop); CRL trail ~3.5% away post-convert; Income 23.0% vs 15% cap (5th week) blocks core redeployment; cash at floor; Gemini outage wk 8; SGOV stop expires 12-24; EOD email failing (SMTP unreachable, 6+ days).
+
+### Decision: HOLD
+- Default HOLD - no fundable, rule-compliant entry; FOMC eve. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
