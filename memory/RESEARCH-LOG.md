@@ -10837,3 +10837,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Default HOLD - no fundable, rule-compliant entry; FOMC day. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+### 9:30 AM Session Note
+- HELD - no trades. Research decision HOLD (no "### Approved Trades (verified)" list); FOMC 2pm today. Live: equity $89,960 (-0.20% d/d), cash $5,027 (5.59%; ~$529 above 5% floor) - no full-size core entry fundable (SGOV $1.7k; SPHY/EDGX not funding sources). Core 6/8, 0/6 wk; satellite 0/5, 0 tradeable names.
+- Marks: worst ALLE -2.58% (cut $179.49 ~4.5% away), SPHY -4.92% (trail $21.565 ~2.9% away), TYL -1.65%, MTD -1.19%; best HAS +3.45%, CRL +1.40% (trail $331.94 ~2.0% away - closest core stop). All 8 GTC trailing stops live, none moved down.
+- Pattern for Friday: Income 23% vs 15% cap (5th week) still blocks core redeployment; CRL continuing to drift toward trail post-convert.
