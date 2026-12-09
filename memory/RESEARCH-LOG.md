@@ -10847,3 +10847,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no buys (no "### Approved Trades (verified)" list today), no cuts, no tightens. Equity $90,423 (+0.31% d/d), cash $5,027 (5.56%). Core 6/8, 0/6 wk; satellite 0/5, 0/4.
 - Marks: worst ALLE -2.98% (cut $179.49 ~4.1% away; drifting lower, no news), SPHY -4.86% (trail $21.565 ~3.0% away), MTD -1.00%; best HAS +5.10% (hwm ratcheted $120.83, stop $108.75), CRL +2.44% (trail $331.94 ~3.0% away), V +2.37% (hwm $441.49, stop $397.34). No winner near +15%. All 8 GTC trailing stops live, none moved down. No unexplained sharp moves - no Gemini call.
 - Pre-FOMC (2pm) quiet tape; CPI 12-10 gap risk. Income 23% vs 15% cap (5th week) still blocks core redeployment.
+
+### 3 PM Session Note
+- HELD - no buys (no "### Approved Trades (verified)" list), no cuts, no tightens. Equity $90,208 (+0.30% d/d), cash $5,027 (5.57%). Core 6/8, 0/6 wk; satellite 0/5, 0/4. Run ~2pm ET = FOMC statement time; marks pre-reaction.
+- Marks: worst ALLE -3.34% (cut $179.49 ~3.8% away; 3rd straight down day, no news), SPHY -5.03% (trail $21.565 ~2.8% away), MTD -1.35%; best HAS +5.40% (stop $108.75; small insider sale, minor), V +2.03%, CRL +1.68% (trail $331.94 ~2.3% away - closest core stop; Wells Fargo initiated Overweight PT $420, positive). No winner near +15%. All 8 GTC trailing stops live, none moved down.
+- Pattern for Friday: ALLE grinding toward hard cut (-3.3%) and CRL toward trail - watch both into CPI 12-10; Income 23% vs 15% cap (5th week) still blocks core redeployment.
+- Risky positions closed today: none.
