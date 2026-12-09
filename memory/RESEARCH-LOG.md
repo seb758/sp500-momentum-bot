@@ -10842,3 +10842,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no trades. Research decision HOLD (no "### Approved Trades (verified)" list); FOMC 2pm today. Live: equity $89,960 (-0.20% d/d), cash $5,027 (5.59%; ~$529 above 5% floor) - no full-size core entry fundable (SGOV $1.7k; SPHY/EDGX not funding sources). Core 6/8, 0/6 wk; satellite 0/5, 0 tradeable names.
 - Marks: worst ALLE -2.58% (cut $179.49 ~4.5% away), SPHY -4.92% (trail $21.565 ~2.9% away), TYL -1.65%, MTD -1.19%; best HAS +3.45%, CRL +1.40% (trail $331.94 ~2.0% away - closest core stop). All 8 GTC trailing stops live, none moved down.
 - Pattern for Friday: Income 23% vs 15% cap (5th week) still blocks core redeployment; CRL continuing to drift toward trail post-convert.
+
+### 11 AM Session Note
+- HELD - no buys (no "### Approved Trades (verified)" list today), no cuts, no tightens. Equity $90,423 (+0.31% d/d), cash $5,027 (5.56%). Core 6/8, 0/6 wk; satellite 0/5, 0/4.
+- Marks: worst ALLE -2.98% (cut $179.49 ~4.1% away; drifting lower, no news), SPHY -4.86% (trail $21.565 ~3.0% away), MTD -1.00%; best HAS +5.10% (hwm ratcheted $120.83, stop $108.75), CRL +2.44% (trail $331.94 ~3.0% away), V +2.37% (hwm $441.49, stop $397.34). No winner near +15%. All 8 GTC trailing stops live, none moved down. No unexplained sharp moves - no Gemini call.
+- Pre-FOMC (2pm) quiet tape; CPI 12-10 gap risk. Income 23% vs 15% cap (5th week) still blocks core redeployment.
