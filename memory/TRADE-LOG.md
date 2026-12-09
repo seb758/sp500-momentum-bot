@@ -4205,3 +4205,20 @@ Core now 6/8 positions, 1 trade this week (prompt gate <=6 positions -> no furth
 | SPHY | income | 856 | $23.36 | $22.189 | +0.09% | -$1,002.38 (-5.01%) | 5% trailing ($21.565) |
 
 **Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 0/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - flat FOMC-eve tape; worst ALLE -2.28% (cut $179.49, ~4.8% away; only news a board appointment) and MTD -1.09%; CRL +2.38% with trail ~3.0% away (closest core stop); no tightens (no winner >= +15%); all positions carry live GTC trailing stops, none moved down. V Lithic/Visa Intelligent Commerce news neutral+. No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.59% (near floor), Core 71.4% (below 85%), Income 23.02% vs 15% cap (wk 5); SPHY -5.01% (stop ~2.8% away); SGOV stop order expires 12-24; Gemini outage (wk 8); FOMC 12-09 + CPI 12-10 gap risk. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 7th day running).
+
+## Dec 9 — 3pm Snapshot (Day 112, Wednesday)
+**Portfolio:** $90,207.95 | **Cash:** $5,027.42 (5.57%) | **Day P&L:** +$270.94 (+0.30%, vs Dec 8 3pm) | **Phase P&L:** -$9,792.05 (-9.79%)
+**Core exposure:** $64,482.67 (71.48% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,697.72 (22.94% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| HAS | core | 95 | $113.10 | $119.20 | +1.81% | +$579.76 (+5.40%) | 10% trailing ($108.75) |
+| CRL | core | 32 | $334.16 | $339.76 | -0.56% | +$179.20 (+1.68%) | 10% trailing ($331.94) |
+| MTD | core | 6 | $1,732.79 | $1,709.43 | -0.55% | -$140.16 (-1.35%) | 10% trailing ($1,584.00) |
+| ALLE | core | 56 | $193.00 | $186.565 | -0.82% | -$360.36 (-3.34%) | 10% trailing ($175.89) |
+| TYL | core | 25 | $428.70 | $424.845 | +0.37% | -$96.38 (-0.90%) | 10% trailing ($393.62) |
+| V | core | 25 | $429.72 | $438.44 | +0.22% | +$218.00 (+2.03%) | 10% trailing ($397.34) |
+| SGOV | income | 16.989473856 | $100.52 | $100.49 | +0.00% | -$0.51 (-0.03%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.1851 | +0.02% | -$1,005.71 (-5.03%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 0/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst ALLE -3.34% (cut $179.49, ~3.8% away; 3rd straight down day, no news) and MTD -1.35%; CRL trail ~2.3% away (closest core stop; Wells Fargo initiated Overweight PT $420, positive); no tightens (no winner >= +15%; best HAS +5.40%); all positions carry live GTC trailing stops (today's ratchets: HAS $108.75, V $397.34), none moved down. HAS small insider sale ($326k) minor. No satellite catalysts pending. Snapshot ~2pm ET, at FOMC statement release (marks pre-reaction). Flags: Cash 5.57% (near floor), Core 71.5% (below 85%), Income 22.94% vs 15% cap (wk 5); SPHY -5.03% (stop ~2.8% away); SGOV stop order expires 12-24; Gemini outage (wk 8); CPI 12-10 gap risk. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 8th day running).
