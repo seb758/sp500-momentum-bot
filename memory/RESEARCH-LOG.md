@@ -10893,3 +10893,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 ### Decision: HOLD (no new entries) + CRL EXIT AT OPEN
 - No buys. CRL: let GTC 10% trail execute at the open (already triggered by price); if it hasn't filled by the 9:30 run and price is still below $310.77 hard cut, market-sell 32 sh (core). Do not cancel/lower the stop.
 - Email + push sent: held position below hard-cut threshold pre-market.
+
+### 9:30 AM Session Note
+- **CRL false alarm:** live at 9:32 ET CRL is $339.19 (-0.63% on day, +1.50% vs entry $334.16). Pre-market $290.14 was a bad print, single source. GTC 10% trail still "new" (stop $331.94, hwm $368.82), not triggered. No exit; hard cut $310.77 is ~8% below. Quote 314.45/355.95 = opening-auction feed artifact.
+- **HELD, no buys (core 6/8, 0/8 wk; satellite 0/5, 0/5).** Equity $90,053; cash $5,027 (5.58%, ~$525 above 5% floor). No room to fund an entry: SGOV only $1.7k, SPHY may not fund buys, and the Income trim (23% vs 15% cap) is still waiting on the owner. Also CPI-day open.
+- Lesson for Friday: don't treat one-source pre-market prints (Benzinga movers roundup / extended-hours position mark) as a hard-cut breach. Confirm against the 9:30 live mark before alerting or selling.
