@@ -3388,7 +3388,7 @@ this week; satellite 0/4. Risk sweep: no closes, no tightens; all positions
 clear of hard-cuts, all carry live GTC trailing stops (SGOV 0.989-sh dust
 unstopped, immaterial), none moved down. RIGL: no catalyst within 1-2
 trading days. Income sleeve 44.08% vs new 15% cap - flagged for Friday
-rebalance. Trades today: none. Risky positions closed: none.
+rebalance. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 
 ## Sep 30 — 3pm Snapshot (Day 63, Wednesday)
@@ -3414,7 +3414,7 @@ RIGL +15.94% vs +25%). All positions carry live GTC trailing stops (SGOV
 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst
 within 1-2 trading days (earnings ~Nov 3). Flags: Income 43.68% vs 15% cap,
 Core+Sat deployment ~44% (<60%) - Friday rebalance. Trades today: none.
-Risky positions closed: none.
+Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 
 ## Oct 1 — 3pm Snapshot (Day 64, Thursday)
@@ -3432,7 +3432,7 @@ Risky positions closed: none.
 | SGOV | income | 16.989473856 | $100.52 | $100.40 | -0.28% | -$2.02 (-0.12%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.465 | -0.55% | -$766.12 (-3.83%) | 5% trailing ($22.23) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 429 outage), so 3pm held. Core 4/8 positions, 1/6 trades this week; satellite 0/4 (RIGL held). Risk sweep: no closes, no tightens. All positions clear of hard-cuts and below tighten thresholds. All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY stop ~1.0% below price - watch. Flags: Income 43.64% vs 15% cap, Core+Sat deployment ~44% - Friday rebalance. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 429 outage), so 3pm held. Core 4/8 positions, 1/6 trades this week; satellite 0/4 (RIGL held). Risk sweep: no closes, no tightens. All positions clear of hard-cuts and below tighten thresholds. All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY stop ~1.0% below price - watch. Flags: Income 43.64% vs 15% cap, Core+Sat deployment ~44% - Friday rebalance. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 
 ## Oct 2 — 3pm Snapshot (Day 65, Friday)
@@ -3450,7 +3450,7 @@ Risky positions closed: none.
 | SGOV | income | 16.989473856 | $100.52 | $100.435 | +0.02% | -$1.44 (-0.09%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.46 | -0.04% | -$770.40 (-3.85%) | 5% trailing ($22.23) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 429 outage day 6), so 3pm held. Core 4/8 positions, 1/6 trades this week; satellite 0/4 (RIGL held). Risk sweep: no closes, no tightens. All positions clear of hard-cuts and below tighten thresholds (HPE +11.64% vs +15%, RIGL +11.14% vs +25%). All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY stop ~1.0% below price - watch; EDGX/SPHY stop orders expire 2026-10-13, renew. Flags: Income 43.18% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 429 outage day 6), so 3pm held. Core 4/8 positions, 1/6 trades this week; satellite 0/4 (RIGL held). Risk sweep: no closes, no tightens. All positions clear of hard-cuts and below tighten thresholds (HPE +11.64% vs +15%, RIGL +11.14% vs +25%). All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY stop ~1.0% below price - watch; EDGX/SPHY stop orders expire 2026-10-13, renew. Flags: Income 43.18% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 
 ## Oct 5 — 3pm Snapshot (Day 66, Monday)
@@ -3468,7 +3468,7 @@ Risky positions closed: none.
 | SGOV | income | 16.989473856 | $100.52 | $100.445 | +0.00% | -$1.27 (-0.08%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.48 | 0.00% | -$753.28 (-3.77%) | 5% trailing ($22.23) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 429 outage day 9), so 3pm held. Core 4/8 positions, 0/8 trades this week; satellite 0/5 (RIGL held). Risk sweep: no closes, no tightens; all positions clear of hard-cuts and below tighten thresholds. All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY stop ~1.1% below price - watch; EDGX/SPHY stop orders expire 2026-10-13, renew. Flags: Income 43.18% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 429 outage day 9), so 3pm held. Core 4/8 positions, 0/8 trades this week; satellite 0/5 (RIGL held). Risk sweep: no closes, no tightens; all positions clear of hard-cuts and below tighten thresholds. All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY stop ~1.1% below price - watch; EDGX/SPHY stop orders expire 2026-10-13, renew. Flags: Income 43.18% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 
 ## Oct 6 — 3pm Snapshot (Day 67, Tuesday)
@@ -3486,7 +3486,7 @@ Risky positions closed: none.
 | SGOV | income | 16.989473856 | $100.52 | $100.46 | +0.01% | -$1.02 (-0.06%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.575 | +0.33% | -$671.96 (-3.36%) | 5% trailing ($22.23) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 404, model retired), so 3pm held. Core 4/8 positions, 0/8 trades this week; satellite 1/5 positions, 0/5 trades. Risk sweep: no closes, no tightens; all positions clear of hard-cuts and below tighten thresholds (HPE +13.00% vs +15%, RIGL +11.31% vs +25%). All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY stop ~1.5% below price - watch; EDGX/SPHY stop orders expire 2026-10-13, renew. Flags: Income 42.83% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 404, model retired), so 3pm held. Core 4/8 positions, 0/8 trades this week; satellite 1/5 positions, 0/5 trades. Risk sweep: no closes, no tightens; all positions clear of hard-cuts and below tighten thresholds (HPE +13.00% vs +15%, RIGL +11.31% vs +25%). All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY stop ~1.5% below price - watch; EDGX/SPHY stop orders expire 2026-10-13, renew. Flags: Income 42.83% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 7 — 3pm Snapshot (Day 68, Wednesday)
 **Portfolio:** $95,819.45 | **Cash:** $11,246.89 (11.74%) | **Day P&L:** -$716.80 (-0.74%) | **Phase P&L:** -$4,180.55 (-4.18%)
@@ -3503,7 +3503,7 @@ Risky positions closed: none.
 | SGOV | income | 16.989473856 | $100.52 | $100.465 | +0.00% | -$0.93 (-0.06%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.535 | -0.16% | -$706.20 (-3.53%) | 5% trailing ($22.23) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 4/8 positions, 0 trades this week; satellite 1/5 positions, 0 trades. Risk sweep: no closes; no hard-cut breaches; every position has a live GTC trailing stop (SGOV 0.989-sh dust unstopped, immaterial). HPE crossed +15% and its trail was already tightened to 7% (stop $68.048, ~6.2% below price, no downward moves). RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY ~1.4% above stop - watch; EDGX/SPHY stops expire 2026-10-13, renew. Flags: Income 43.03% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 4/8 positions, 0 trades this week; satellite 1/5 positions, 0 trades. Risk sweep: no closes; no hard-cut breaches; every position has a live GTC trailing stop (SGOV 0.989-sh dust unstopped, immaterial). HPE crossed +15% and its trail was already tightened to 7% (stop $68.048, ~6.2% below price, no downward moves). RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY ~1.4% above stop - watch; EDGX/SPHY stops expire 2026-10-13, renew. Flags: Income 43.03% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 8 — 3pm Snapshot (Day 69, Thursday)
 **Portfolio:** $94,863.27 | **Cash:** $11,246.89 (11.86%) | **Day P&L:** -$956.18 (-1.00%) | **Phase P&L:** -$5,136.73 (-5.14%)
@@ -3520,7 +3520,7 @@ Risky positions closed: none.
 | SGOV | income | 16.989473856 | $100.52 | $100.47 | 0.00% | -$0.85 (-0.05%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.535 | -0.07% | -$706.20 (-3.53%) | 5% trailing ($22.23) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 4/8 positions, 0/8 trades this week; satellite 1/5 positions, 0/5 trades. Risk sweep: no closes, no tightens; all positions clear of hard-cuts and below tighten thresholds (HPE already 7% trail; RIGL +15.79% vs +25%). All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). CRWD ~1.8% and SPHY ~1.4% above stops - watch; EDGX/SPHY stop orders expire 2026-10-13, renew. Flags: Income 43.35% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 4/8 positions, 0/8 trades this week; satellite 1/5 positions, 0/5 trades. Risk sweep: no closes, no tightens; all positions clear of hard-cuts and below tighten thresholds (HPE already 7% trail; RIGL +15.79% vs +25%). All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). CRWD ~1.8% and SPHY ~1.4% above stops - watch; EDGX/SPHY stop orders expire 2026-10-13, renew. Flags: Income 43.35% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 9 — 3pm Snapshot (Day 70, Friday)
 **Portfolio:** $96,237.19 | **Cash:** $11,246.89 (11.69%) | **Day P&L:** +$1,373.92 (+1.45%) | **Phase P&L:** -$3,762.81 (-3.76%)
@@ -3537,7 +3537,7 @@ Risky positions closed: none.
 | SGOV | income | 16.989473856 | $100.52 | $100.51 | +0.04% | -$0.17 (-0.01%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.5546 | +0.07% | -$689.42 (-3.45%) | 5% trailing ($22.23) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 4/8 positions, 0/8 trades this week; satellite 1/5 positions, 0/5 trades. Risk sweep: no closes, no tightens; no hard-cut breaches. HPE +16.47% already on 7% trail (stop ~6.8% below price); none moved down. All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial). RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY ~1.4% above stop - watch; EDGX/SPHY stop orders expire 2026-10-13, renew. Flags: Income 42.92% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 4/8 positions, 0/8 trades this week; satellite 1/5 positions, 0/5 trades. Risk sweep: no closes, no tightens; no hard-cut breaches. HPE +16.47% already on 7% trail (stop ~6.8% below price); none moved down. All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial). RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). SPHY ~1.4% above stop - watch; EDGX/SPHY stop orders expire 2026-10-13, renew. Flags: Income 42.92% vs 15% cap, Core+Sat deployment ~45% - weekly-review rebalance. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ### 2026-10-12 — SELL AMD (core)
 Shares: 15 | Exit: $593.63 | Realized P&L: -$414.75 (-4.45%) | Reason: stop hit (10% trailing GTC filled 13:33Z at open gap). Core now 3/8 positions; 0 new trades this week.
@@ -3556,7 +3556,7 @@ Shares: 15 | Exit: $593.63 | Realized P&L: -$414.75 (-4.45%) | Reason: stop hit 
 | SGOV | income | 16.989473856 | $100.52 | $100.515 | +0.00% | -$0.08 (-0.00%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.575 | +0.07% | -$671.96 (-3.36%) | 5% trailing ($22.23) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 3/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no closes by me (AMD stopped out at the open, -$414.75); no hard-cut breaches, no tightens needed (HPE already 7% trail). All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial). RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). CRWD ~1.8% above stop - watch. EDGX/SPHY stop orders expire 2026-10-13 20:00Z; trail-reset vs never-move-down conflict still unresolved, needs owner call. Flags: Cash 21.3%, Core+Sat ~35% deployed, Income 43.6% vs 15% cap. Trades today: none (AMD stop fill). Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 3/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no closes by me (AMD stopped out at the open, -$414.75); no hard-cut breaches, no tightens needed (HPE already 7% trail). All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial). RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). CRWD ~1.8% above stop - watch. EDGX/SPHY stop orders expire 2026-10-13 20:00Z; trail-reset vs never-move-down conflict still unresolved, needs owner call. Flags: Cash 21.3%, Core+Sat ~35% deployed, Income 43.6% vs 15% cap. Trades today: none (AMD stop fill). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ### 2026-10-13 — SELL HPE (core)
 Shares: 150 | Exit: $67.59 | Realized P&L: +$721.50 (+7.66%) | Reason: stop hit (7% trailing GTC filled 13:31Z at open gap). Core now 3/8 positions (CRWD, PANW + none new); 0 new trades this week.
@@ -3574,7 +3574,7 @@ Shares: 150 | Exit: $67.59 | Realized P&L: +$721.50 (+7.66%) | Reason: stop hit 
 | SGOV | income | 16.989473856 | $100.52 | $100.5201 | 0.00% | +$0.00 (0.00%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.525 | -0.29% | -$714.76 (-3.57%) | 5% trailing ($22.23) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 2/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no closes (HPE stopped out at open earlier, +$721.50); no hard-cut breaches, no tightens. All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). CRWD ~1.4% above stop - gap risk. URGENT: EDGX/SPHY stop orders expire today 20:00Z - ~$39.4k unprotected overnight pending owner call. Flags: Cash 32.2%, Core+Sat ~24% deployed, Income 43.75% vs 15% cap. Trades today: none (HPE stop fill). Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 2/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no closes (HPE stopped out at open earlier, +$721.50); no hard-cut breaches, no tightens. All carry live GTC trailing stops (SGOV 0.989-sh dust unstopped, immaterial); none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). CRWD ~1.4% above stop - gap risk. URGENT: EDGX/SPHY stop orders expire today 20:00Z - ~$39.4k unprotected overnight pending owner call. Flags: Cash 32.2%, Core+Sat ~24% deployed, Income 43.75% vs 15% cap. Trades today: none (HPE stop fill). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ### 2026-10-14 — SELL PANW (core)
 Shares: 20 | Exit: $373.36 | Realized P&L: -$137.40 (-1.81%) | Reason: stop hit (10% trailing GTC filled 13:31Z at open gap, CPI day). Core now 1/8 positions (CRWD); 0 new trades this week.
@@ -3593,7 +3593,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.535 | 0.00% | +$0.25 (+0.00%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.455 | -0.33% | -$774.68 (-3.87%) | 5% trailing ($21.33225, NEW) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 (PANW, CRWD stopped out at open gap on CPI), 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches; RIGL no catalyst within 1-2 days (earnings ~Nov 3). EDGX/SPHY had NO stop (expired 10-13): per the no-stop-overnight rule, placed fresh 5% trailing GTC stops on both (new orders, no existing stop moved down; expire 2027-01-12). Flags: Cash 50.2%, Core 0%, Income 44.07% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none (2 stop fills + 2 new Income stops). Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 (PANW, CRWD stopped out at open gap on CPI), 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches; RIGL no catalyst within 1-2 days (earnings ~Nov 3). EDGX/SPHY had NO stop (expired 10-13): per the no-stop-overnight rule, placed fresh 5% trailing GTC stops on both (new orders, no existing stop moved down; expire 2027-01-12). Flags: Cash 50.2%, Core 0%, Income 44.07% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none (2 stop fills + 2 new Income stops). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 15 — 3pm Snapshot (Day 74, Thursday)
 **Portfolio:** $92,871.55 | **Cash:** $46,532.94 (50.11%) | **Day P&L:** +$215.80 (+0.23%, vs Oct 14 3pm) | **Phase P&L:** -$7,128.45 (-7.13%)
@@ -3606,7 +3606,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.545 | +0.01% | +$0.42 (+0.03%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.53 | +0.36% | -$710.48 (-3.55%) | 5% trailing ($21.413) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +13.15% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.1%, Core 0%, Income 44.09% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +13.15% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.1%, Core 0%, Income 44.09% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 16 — 3pm Snapshot (Day 75, Friday)
 **Portfolio:** $92,427.27 | **Cash:** $46,532.94 (50.35%) | **Day P&L:** -$444.28 (-0.48%, vs Oct 15 3pm) | **Phase P&L:** -$7,572.73 (-7.57%)
@@ -3619,7 +3619,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.59 | +0.04% | +$1.19 (+0.07%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.4412 | -0.39% | -$786.49 (-3.93%) | 5% trailing ($21.413) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +9.94% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.4%, Core 0%, Income 43.98% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +9.94% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.4%, Core 0%, Income 43.98% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 19 — 3pm Snapshot (Day 76, Monday)
 **Portfolio:** $92,620.92 | **Cash:** $46,532.94 (50.24%) | **Day P&L:** +$193.65 (+0.21%, vs Oct 16 3pm) | **Phase P&L:** -$7,379.08 (-7.38%)
@@ -3632,7 +3632,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.595 | +0.01% | +$1.27 (+0.07%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.4401 | -0.04% | -$787.43 (-3.94%) | 5% trailing ($21.413) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +11.83% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.2%, Core 0%, Income 44.0% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +11.83% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.2%, Core 0%, Income 44.0% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 20 — 3pm Snapshot (Day 77, Tuesday)
 **Portfolio:** $92,776.93 | **Cash:** $46,532.94 (50.15%) | **Day P&L:** +$156.01 (+0.17%, vs Oct 19 3pm) | **Phase P&L:** -$7,223.07 (-7.22%)
@@ -3645,7 +3645,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.605 | +0.01% | +$1.44 (+0.09%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.435 | -0.02% | -$791.80 (-3.96%) | 5% trailing ($21.413) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +13.31% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.2%, Core 0%, Income 44.02% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +13.31% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.2%, Core 0%, Income 44.02% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 21 — 3pm Snapshot (Day 78, Wednesday)
 **Portfolio:** $92,987.13 | **Cash:** $46,532.94 (50.04%) | **Day P&L:** +$210.20 (+0.23%, vs Oct 20 3pm) | **Phase P&L:** -$7,012.87 (-7.01%)
@@ -3658,7 +3658,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.6163 | +0.01% | +$1.64 (+0.10%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.44 | +0.05% | -$787.52 (-3.94%) | 5% trailing ($21.413) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +15.89% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.0%, Core 0%, Income 44.01% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +15.89% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.0%, Core 0%, Income 44.01% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 22 — 3pm Snapshot (Day 79, Thursday)
 **Portfolio:** $92,761.13 | **Cash:** $46,532.94 (50.16%) | **Day P&L:** -$226.00 (-0.24%, vs Oct 21 3pm) | **Phase P&L:** -$7,238.87 (-7.24%)
@@ -3671,7 +3671,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.625 | +0.01% | +$1.78 (+0.10%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.495 | +0.11% | -$740.44 (-3.70%) | 5% trailing ($21.413) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +16.43% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.2%, Core 0%, Income 43.85% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +16.43% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.2%, Core 0%, Income 43.85% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 23 — 3pm Snapshot (Day 80, Friday)
 **Portfolio:** $92,682.04 | **Cash:** $46,567.11 (50.24%) | **Day P&L:** -$79.09 (-0.09%, vs Oct 22 3pm) | **Phase P&L:** -$7,317.96 (-7.32%)
@@ -3684,7 +3684,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.6599 | +0.04% | +$2.38 (+0.14%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.49 | -0.04% | -$744.72 (-3.72%) | 5% trailing ($21.413) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/6 trades this week; satellite 1/5, 0/4. Risk sweep: no hard-cut breaches, no tightens (RIGL +14.29% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.2%, Core 0%, Income 43.87% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/6 trades this week; satellite 1/5, 0/4. Risk sweep: no hard-cut breaches, no tightens (RIGL +14.29% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.2%, Core 0%, Income 43.87% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 26 — 3pm Snapshot (Day 81, Monday)
 **Portfolio:** $93,007.48 | **Cash:** $46,567.11 (50.07%) | **Day P&L:** +$325.44 (+0.35%, vs Oct 23 3pm) | **Phase P&L:** -$6,992.52 (-6.99%)
@@ -3697,7 +3697,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.67 | +0.01% | +$2.55 (+0.15%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.535 | +0.20% | -$706.20 (-3.53%) | 5% trailing ($21.451) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/6 trades this week; satellite 1/5, 0/4. Risk sweep: no hard-cut breaches, no tightens (RIGL +18.43% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.1%, Core 0%, Income 43.86% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/6 trades this week; satellite 1/5, 0/4. Risk sweep: no hard-cut breaches, no tightens (RIGL +18.43% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.1%, Core 0%, Income 43.86% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 
 ## Oct 27 — 3pm Snapshot (Day 82, Tuesday)
@@ -3711,7 +3711,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.6808 | +0.01% | +$2.73 (+0.16%) | 5% trailing ($95.6555, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.635 | +0.47% | -$620.60 (-3.10%) | 5% trailing ($21.508) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +19.40% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.0%, Core 0%, Income 43.93% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +19.40% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 50.0%, Core 0%, Income 43.93% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 28 — 3pm Snapshot (Day 83, Wednesday)
 **Portfolio:** $93,422.19 | **Cash:** $46,567.11 (49.84%) | **Day P&L:** +$215.54 (+0.23%, vs Oct 27 3pm) | **Phase P&L:** -$6,577.81 (-6.58%)
@@ -3724,7 +3724,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.695 | +0.01% | +$2.97 (+0.17%) | 5% trailing ($95.665, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.655 | -0.07% | -$603.48 (-3.02%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +22.37% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 49.8%, Core 0%, Income 43.90% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +22.37% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: no catalyst within 1-2 trading days (earnings ~Nov 3). Flags: Cash 49.8%, Core 0%, Income 43.90% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 29 — 3pm Snapshot (Day 84, Thursday)
 **Portfolio:** $93,270.81 | **Cash:** $46,567.11 (49.93%) | **Day P&L:** -$151.38 (-0.16%, vs Oct 28 3pm) | **Phase P&L:** -$6,729.19 (-6.73%)
@@ -3737,7 +3737,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.705 | +0.01% | +$3.14 (+0.18%) | 5% trailing ($95.6745, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.6199 | -0.22% | -$633.53 (-3.17%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +21.63% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: earnings ~Nov 3 (3 trading days), outside 1-2 day window; held. Flags: Cash 49.9%, Core 0%, Income 43.85% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +21.63% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: earnings ~Nov 3 (3 trading days), outside 1-2 day window; held. Flags: Cash 49.9%, Core 0%, Income 43.85% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Oct 30 — 3pm Snapshot (Day 85, Friday)
 **Portfolio:** $92,857.61 | **Cash:** $46,601.13 (50.19%) | **Day P&L:** -$413.20 (-0.44%, vs Oct 29 3pm) | **Phase P&L:** -$7,142.39 (-7.14%)
@@ -3750,7 +3750,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.7385 | +0.03% | +$3.71 (+0.22%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.57 | -0.31% | -$676.24 (-3.38%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +21.19% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: earnings ~Nov 3 (2 trading days) - routine earnings, 6.2% of equity within 7.5% cap, stop-based max loss ~15% from HWM; held through deliberately. Flags: Cash 50.2%, Core 0%, Income 43.59% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +21.19% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: earnings ~Nov 3 (2 trading days) - routine earnings, 6.2% of equity within 7.5% cap, stop-based max loss ~15% from HWM; held through deliberately. Flags: Cash 50.2%, Core 0%, Income 43.59% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 2 — 3pm Snapshot (Day 86, Monday)
 **Portfolio:** $92,922.93 | **Cash:** $46,601.13 (50.15%) | **Day P&L:** +$65.32 (+0.07%, vs Oct 30 3pm) | **Phase P&L:** -$7,077.07 (-7.08%)
@@ -3763,7 +3763,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.425 | -0.30% | -$1.61 (-0.10%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.45 | -0.66% | -$778.96 (-3.90%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +20.60% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: earnings Nov 5 (3 trading days), outside 1-2 day window; held. RIGL stop order expires 2026-11-09 - renew. Flags: Cash 50.2%, Core 0%, Income 43.66% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +20.60% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: earnings Nov 5 (3 trading days), outside 1-2 day window; held. RIGL stop order expires 2026-11-09 - renew. Flags: Cash 50.2%, Core 0%, Income 43.66% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 3 — 3pm Snapshot (Day 87, Tuesday)
 **Portfolio:** $92,571.34 | **Cash:** $46,601.13 (50.34%) | **Day P&L:** -$351.59 (-0.38%, vs Nov 2 3pm) | **Phase P&L:** -$7,428.66 (-7.43%)
@@ -3776,7 +3776,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.43 | 0.00% | -$1.53 (-0.09%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.4397 | +0.04% | -$787.78 (-3.94%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +16.71% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: earnings after close Nov 5 (gap Nov 6, 3 trading days) - outside 1-2 day window; 6.0% of equity within 7.5% cap, max loss ~15% from HWM documented; held. RIGL stop order expires 2026-11-09 - renew. Flags: Cash 50.3%, Core 0%, Income 43.65% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +16.71% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: earnings after close Nov 5 (gap Nov 6, 3 trading days) - outside 1-2 day window; 6.0% of equity within 7.5% cap, max loss ~15% from HWM documented; held. RIGL stop order expires 2026-11-09 - renew. Flags: Cash 50.3%, Core 0%, Income 43.65% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 4 — 3pm Snapshot (Day 88, Wednesday)
 **Portfolio:** $93,247.15 | **Cash:** $46,601.13 (49.98%) | **Day P&L:** +$675.81 (+0.73%, vs Nov 3 3pm) | **Phase P&L:** -$6,752.85 (-6.75%)
@@ -3789,7 +3789,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.45 | +0.01% | -$1.19 (-0.07%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.585 | +0.65% | -$663.40 (-3.32%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +21.45% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: earnings after close Nov 5 (gap Nov 6, 2 trading days) - within window but 6.2% of equity within 7.5% cap, max loss ~15% from HWM documented; held through deliberately. RIGL stop order expires 2026-11-09 - renew. Flags: Cash 50.0%, Core 0%, Income 43.81% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. Risk sweep: no hard-cut breaches, no tightens (RIGL +21.45% vs +25%); all positions carry live GTC trailing stops, none moved down. RIGL: earnings after close Nov 5 (gap Nov 6, 2 trading days) - within window but 6.2% of equity within 7.5% cap, max loss ~15% from HWM documented; held through deliberately. RIGL stop order expires 2026-11-09 - renew. Flags: Cash 50.0%, Core 0%, Income 43.81% vs 15% cap - weekly-review rebalance; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 5 — EDGX stop fill (income)
 **SELL EDGX** | income | 746 sh @ $25.45 | 5% trailing stop triggered (~1:49pm ET) | P&L ~-$992 (-4.96%) vs $26.78 entry | Roster stays fixed; no re-buy without owner/rebalance decision.
@@ -3804,7 +3804,7 @@ Shares: 35 | Exit: $250.762 | Realized P&L: -$382.92 (-4.18%) | Reason: stop hit
 | SGOV | income | 16.989473856 | $100.52 | $100.455 | +0.00% | -$1.10 (-0.07%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.4901 | -0.49% | -$744.63 (-3.72%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. EDGX (income) stopped out @ $25.45 (~-$992). Risk sweep: no hard-cut breaches, no tightens; all remaining positions carry live GTC trailing stops, none moved down. RIGL: earnings after close today (gap Nov 6, 1 trading day) - 5.9% of equity within 7.5% cap, max loss ~15% from HWM documented; held through deliberately. RIGL stop order expires 2026-11-09 - renew. Flags: Cash 71.3%, Core 0%, Income 22.79% vs 15% cap; Gemini outage. Trades today: EDGX stop fill (income). Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 1/5, 0/5. EDGX (income) stopped out @ $25.45 (~-$992). Risk sweep: no hard-cut breaches, no tightens; all remaining positions carry live GTC trailing stops, none moved down. RIGL: earnings after close today (gap Nov 6, 1 trading day) - 5.9% of equity within 7.5% cap, max loss ~15% from HWM documented; held through deliberately. RIGL stop order expires 2026-11-09 - renew. Flags: Cash 71.3%, Core 0%, Income 22.79% vs 15% cap; Gemini outage. Trades today: EDGX stop fill (income). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ### 2026-11-06 — SELL RIGL (satellite) — trailing stop (post-earnings gap)
 Shares: 114 | Exit: $40.20 | Realized P&L: -$186.96 (-3.92%) vs $41.84 entry | Reason: 15% GTC trailing stop (trigger $44.714, HWM $52.605) filled at open 2026-11-06T14:32Z after Q3 earnings (EPS miss, guidance below consensus) gapped it through the stop; gap fill ~$4.5 below trigger. Catalyst resolved negatively.
@@ -3833,7 +3833,7 @@ No buys (no Approved Trades list - Gemini outage). RIGL stop-out logged above. S
 | SGOV | income | 16.989473856 | $100.52 | $100.4989 | +0.01% | -$0.36 (-0.02%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.5895 | +0.26% | -$659.55 (-3.30%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage/quota), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 0/5, 0/5. Risk sweep: no hard-cut breaches, no tightens; both positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 77.0%, Core 0%, Income 23.03% vs 15% cap; Gemini outage blocks screen refresh/deployment. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini outage/quota), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 0/5, 0/5. Risk sweep: no hard-cut breaches, no tightens; both positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 77.0%, Core 0%, Income 23.03% vs 15% cap; Gemini outage blocks screen refresh/deployment. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 10 — 3pm Snapshot (Day 92, Tuesday)
 **Portfolio:** $91,306.53 | **Cash:** $70,330.29 (77.03%) | **Day P&L:** -$67.80 (-0.07%, vs Nov 9 3pm) | **Phase P&L:** -$8,693.47 (-8.69%)
@@ -3844,7 +3844,7 @@ No buys (no Approved Trades list - Gemini outage). RIGL stop-out logged above. S
 | SGOV | income | 16.989473856 | $100.52 | $100.5141 | +0.01% | -$0.10 (-0.01%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.51 | -0.35% | -$727.60 (-3.64%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini quota outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 0/5, 0/5. Risk sweep: no hard-cut breaches, no tightens; both positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 77.0%, Core 0%, Income 22.97% vs 15% cap; Gemini outage blocks screen refresh/deployment. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini quota outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 0/5, 0/5. Risk sweep: no hard-cut breaches, no tightens; both positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 77.0%, Core 0%, Income 22.97% vs 15% cap; Gemini outage blocks screen refresh/deployment. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 11 — 3pm Snapshot (Day 93, Wednesday)
 **Portfolio:** $91,345.15 | **Cash:** $70,330.29 (76.99%) | **Day P&L:** +$38.62 (+0.04%, vs Nov 10 3pm) | **Phase P&L:** -$8,654.85 (-8.65%)
@@ -3855,7 +3855,7 @@ No buys (no Approved Trades list - Gemini outage). RIGL stop-out logged above. S
 | SGOV | income | 16.989473856 | $100.52 | $100.52 | -0.01% | $0.00 (0.00%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.555 | +0.24% | -$689.08 (-3.45%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 404/429 outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 0/5, 0/5. Risk sweep: no hard-cut breaches, no tightens; both positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 77.0%, Core 0%, Income 23.01% vs 15% cap; Gemini outage blocks screen refresh/deployment. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 404/429 outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 0/5, 0/5. Risk sweep: no hard-cut breaches, no tightens; both positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 77.0%, Core 0%, Income 23.01% vs 15% cap; Gemini outage blocks screen refresh/deployment. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 12 — 3pm Snapshot (Day 94, Thursday)
 **Portfolio:** $91,263.92 | **Cash:** $70,330.29 (77.06%) | **Day P&L:** -$81.23 (-0.09%, vs Nov 11 3pm) | **Phase P&L:** -$8,736.08 (-8.74%)
@@ -3866,7 +3866,7 @@ No buys (no Approved Trades list - Gemini outage). RIGL stop-out logged above. S
 | SGOV | income | 16.989473856 | $100.52 | $100.525 | +0.01% | +$0.08 (+0.00%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.46 | -0.40% | -$770.40 (-3.85%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 404/429 outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 0/5, 0/5. Risk sweep: no hard-cut breaches, no tightens; both positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 77.1%, Core 0%, Income 22.94% vs 15% cap; Gemini outage blocks screen refresh/deployment. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 404/429 outage), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 0/5, 0/5. Risk sweep: no hard-cut breaches, no tightens; both positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 77.1%, Core 0%, Income 22.94% vs 15% cap; Gemini outage blocks screen refresh/deployment. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 13 — 3pm Snapshot (Day 95, Friday)
 **Portfolio:** $91,261.09 | **Cash:** $70,330.29 (77.06%) | **Day P&L:** -$2.83 (-0.00%, vs Nov 12 3pm) | **Phase P&L:** -$8,738.91 (-8.74%)
@@ -3877,7 +3877,7 @@ No buys (no Approved Trades list - Gemini outage). RIGL stop-out logged above. S
 | SGOV | income | 16.989473856 | $100.52 | $100.559 | +0.03% | +$0.66 (+0.04%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.4561 | +0.03% | -$773.74 (-3.87%) | 5% trailing ($21.565) |
 
-**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 404/429 outage, week 3), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 0/5, 0/5. Risk sweep: no hard-cut breaches, no tightens; both positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 77.1%, Core 0%, Income 22.94% vs 15% cap; Gemini outage blocks screen refresh/deployment. Trades today: none. Risky positions closed: none.
+**Notes:** No buys - no "### Approved Trades (verified)" list today (Gemini 404/429 outage, week 3), so 3pm held. Core 0/8 positions, 0/8 trades this week; satellite 0/5, 0/5. Risk sweep: no hard-cut breaches, no tightens; both positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 77.1%, Core 0%, Income 22.94% vs 15% cap; Gemini outage blocks screen refresh/deployment. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ### 2026-11-16 — BUY V (core)
 Shares: 25 | Entry: $429.72 (limit $430.64, midpoint) | Stop: 10% trailing GTC ($386.60, hwm $429.56) | Target: $515.66 (+20%) | R:R: 2:1 (vs 10% trail)
@@ -3917,7 +3917,7 @@ Core now 5/8 positions, 5 trades this week (gate <=6). Cash $16,972 (18.6%) > 5%
 | SGOV | income | 16.989473856 | $100.52 | $100.5758 | +0.02% | +$0.95 (+0.06%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.405 | -0.16% | -$817.48 (-4.09%) | 5% trailing ($21.565) |
 
-**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today, so 3pm held. Today's core entries (V, CRL, TYL at 9:30; MTD, ALLE limit fills, stops attached 11am) came via the research-outage rule. Core 5/8 positions, 5 trades this week (gate 6); satellite 0/5, 0/4. Risk sweep: no hard-cut breaches, no tightens; all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 18.6%, Core 58.4% (below 85% target), Income 22.93% vs 15% cap; SPHY -4.09% (stop ~3.7% away); Gemini outage (wk 4). Trades today: BUY V, CRL, TYL, MTD, ALLE (core). Risky positions closed: none.
+**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today, so 3pm held. Today's core entries (V, CRL, TYL at 9:30; MTD, ALLE limit fills, stops attached 11am) came via the research-outage rule. Core 5/8 positions, 5 trades this week (gate 6); satellite 0/5, 0/4. Risk sweep: no hard-cut breaches, no tightens; all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 18.6%, Core 58.4% (below 85% target), Income 22.93% vs 15% cap; SPHY -4.09% (stop ~3.7% away); Gemini outage (wk 4). Trades today: BUY V, CRL, TYL, MTD, ALLE (core). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ### 2026-11-17 — PENDING BUY ACN (core) — unfilled day limit
 ACN 50 sh limit $244.43 (order 33a30739, day TIF, ~$12.2k = 13.5% of equity), unfilled as of 14:38 UTC (bid $245.76, above limit; not chased per midpoint-limit rule). **11am run: if filled, place 10% trailing GTC immediately and log the BUY (target +20%, R:R 2:1); else let expire.** Research-outage rule entry: on 11-13 core list (rank 6, 3M rel +43.8%, 6M +51.2%; FY26 FCF $11.6B +7%); above 50-day ($247.70 11-16 close vs SMA50 $217.91, +13.7%); Benzinga: Atos-Accenture CNAM DMP selection (positive), no thesis break. IT (3rd IT-ish name w/ TYL). Would be core trade 6/6 this week, position 6/8. Cash after fill ~$4.75k > 5% floor ($4.54k).
@@ -3942,7 +3942,7 @@ Core now 6/8 positions, 6 trades this week (gate <=6 - core weekly budget exhaus
 | SGOV | income | 16.989473856 | $100.52 | $100.58 | 0.00% | +$1.02 (+0.06%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.3481 | -0.05% | -$866.19 (-4.33%) | 5% trailing ($21.565) |
 
-**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; ACN (9:30 limit, stop attached 11am) was today's only entry. Core 6/8 positions, 6/6 trades this week (budget exhausted to Mon 11-23); satellite 0/5, 0/4. Risk sweep: no hard-cut breaches (worst TYL -2.83% vs -7%), no tightens; all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 5.29% (at floor), Core 71.6% (below 85%), Income 23.15% vs 15% cap; SPHY -4.33% (stop ~3.5% away); Gemini outage (wk 4). Trades today: BUY ACN (core). Risky positions closed: none.
+**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; ACN (9:30 limit, stop attached 11am) was today's only entry. Core 6/8 positions, 6/6 trades this week (budget exhausted to Mon 11-23); satellite 0/5, 0/4. Risk sweep: no hard-cut breaches (worst TYL -2.83% vs -7%), no tightens; all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Flags: Cash 5.29% (at floor), Core 71.6% (below 85%), Income 23.15% vs 15% cap; SPHY -4.33% (stop ~3.5% away); Gemini outage (wk 4). Trades today: BUY ACN (core). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 18 — 3pm Snapshot (Day 98, Wednesday)
 **Portfolio:** $89,452.15 | **Cash:** $4,762.91 (5.32%) | **Day P&L:** -$580.81 (-0.65%, vs Nov 17 3pm) | **Phase P&L:** -$10,547.85 (-10.55%)
@@ -3959,7 +3959,7 @@ Core now 6/8 positions, 6 trades this week (gate <=6 - core weekly budget exhaus
 | SGOV | income | 16.989473856 | $100.52 | $100.5916 | 0.00% | +$1.22 (+0.07%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.345 | +0.02% | -$868.84 (-4.34%) | 5% trailing ($21.565) |
 
-**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 6/6 trades this week (budget exhausted to Mon 11-23); satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst ACN -5.54% (cut $227.09, ~1.5% away; no ACN news, held, flagged for pre-market gap check since its trail $218.01 is below the cut); no tightens; all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Snapshot taken ~2pm ET (run fired at FOMC-minutes release). Flags: Cash 5.32% (at floor), Core 71.4% (below 85%), Income 23.29% vs 15% cap; SPHY -4.34% (stop ~3.5% away); Gemini outage (wk 4). Trades today: none. Risky positions closed: none.
+**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 6/6 trades this week (budget exhausted to Mon 11-23); satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst ACN -5.54% (cut $227.09, ~1.5% away; no ACN news, held, flagged for pre-market gap check since its trail $218.01 is below the cut); no tightens; all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech satellite entries blocked to 2026-11-20 (2-strike). Snapshot taken ~2pm ET (run fired at FOMC-minutes release). Flags: Cash 5.32% (at floor), Core 71.4% (below 85%), Income 23.29% vs 15% cap; SPHY -4.34% (stop ~3.5% away); Gemini outage (wk 4). Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ### 2026-11-19 — SELL ACN (core) — -7% hard cut (11am run)
 Shares: 50 | Exit: $220.18 (market, filled 16:12:56 UTC) | Realized P&L: -$1,200.00 (-9.83%) vs $244.18 entry | Reason: core -7% hard cut ($227.09) breached - mark $220.43 (-9.73%) at 11am run (was -6.25% at 9:32 ET; slid ~3.7% on day with no ticker news - only Coupa partnership, positive). 10% GTC trail (9a243201, trigger $218.01) cancelled first; it sat below the cut so nothing covered the -7% to -10.7% band between runs. Overshoot vs cut ~$347.
@@ -3995,7 +3995,7 @@ Core now 5/8 positions; weekly trades still 6/6 (exits don't refund budget). Cas
 | SGOV | income | 16.989473856 | $100.52 | $100.635 | +0.02% | +$1.95 (+0.11%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.29 | -0.22% | -$915.92 (-4.58%) | 5% trailing ($21.565) |
 
-**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 5/8 positions, 6/6 trades this week (budget resets Mon 11-23); satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst CRL -5.49% (cut $310.77, ~1.6% away; -3.7% on day, no ticker news, held; trail $309.21 sits below the cut - pre-market gap check on CRL Mon), V -5.30% (vendor cyberattack headline, not a thesis break); no tightens; all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech 2-strike block ended 2026-11-20. Snapshot ~2pm ET. Flags: Cash 18.0% (idle until 11-23), Core 58.3% (below 85%), Income 23.74% vs 15% cap; SPHY -4.58% (stop ~3.3% away); Gemini outage (wk 4). Trades today: none. Risky positions closed: none.
+**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 5/8 positions, 6/6 trades this week (budget resets Mon 11-23); satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst CRL -5.49% (cut $310.77, ~1.6% away; -3.7% on day, no ticker news, held; trail $309.21 sits below the cut - pre-market gap check on CRL Mon), V -5.30% (vendor cyberattack headline, not a thesis break); no tightens; all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Biotech 2-strike block ended 2026-11-20. Snapshot ~2pm ET. Flags: Cash 18.0% (idle until 11-23), Core 58.3% (below 85%), Income 23.74% vs 15% cap; SPHY -4.58% (stop ~3.3% away); Gemini outage (wk 4). Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ### 2026-11-23 — BUY HAS (core)
 Shares: 95 | Entry: $113.10 (limit $115.00, filled 14:35-14:39 UTC in 6 partials, avg $113.097) | Stop: 10% trailing GTC ($101.67, hwm $112.97; order fc350e68, placed on fill) | Target: $135.72 (+20%) | R:R: 2:1 (vs 10% trail)
@@ -4017,7 +4017,7 @@ Core now 6/8 positions, 1 trade this week (prompt gate <=6 positions -> no furth
 | SGOV | income | 16.989473856 | $100.52 | $100.645 | +0.00% | +$2.12 (+0.12%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.315 | +0.29% | -$894.52 (-4.47%) | 5% trailing ($21.565) |
 
-**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HAS (9:30, research-outage rule, stop attached on fill) was today's only entry. Core 6/8 positions, 1/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst TYL -4.91% (cut $398.69, ~2.2% away; lagging the relief rally, no news), V -4.46% (Klarna/ACI partnership news, positive); no tightens; all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.65% (near floor), Core 71.0% (below 85%), Income 23.39% vs 15% cap; SPHY -4.47% (stop ~3.4% away); Gemini outage (wk 5, model 404). Holiday week: Thu closed, Fri early close. Trades today: BUY HAS (core). Risky positions closed: none.
+**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HAS (9:30, research-outage rule, stop attached on fill) was today's only entry. Core 6/8 positions, 1/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst TYL -4.91% (cut $398.69, ~2.2% away; lagging the relief rally, no news), V -4.46% (Klarna/ACI partnership news, positive); no tightens; all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.65% (near floor), Core 71.0% (below 85%), Income 23.39% vs 15% cap; SPHY -4.47% (stop ~3.4% away); Gemini outage (wk 5, model 404). Holiday week: Thu closed, Fri early close. Trades today: BUY HAS (core). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 24 — 3pm Snapshot (Day 102, Tuesday)
 **Portfolio:** $89,092.52 | **Cash:** $5,027.42 (5.64%) | **Day P&L:** +$131.83 (+0.15%, vs Nov 23 3pm) | **Phase P&L:** -$10,907.48 (-10.91%)
@@ -4034,7 +4034,7 @@ Core now 6/8 positions, 1 trade this week (prompt gate <=6 positions -> no furth
 | SGOV | income | 16.989473856 | $100.52 | $100.66 | +0.02% | +$2.38 (+0.14%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.275 | -0.11% | -$928.76 (-4.64%) | 5% trailing ($21.565) |
 
-**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 1/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - V -3.43% and TYL -3.35% both ~3.7-3.8% above their -7% cuts after bouncing on the day; no tightens (no winner >= +15%); all positions carry live GTC trailing stops (MTD/CRL hwm ratcheted up today), none moved down. No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.64% (near floor), Core 71.0% (below 85%), Income 23.32% vs 15% cap; SPHY -4.64% (stop ~3.2% away); Gemini outage (wk 5, model 404). Holiday week: Thu closed, Fri early close. Trades today: none. Risky positions closed: none.
+**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 1/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - V -3.43% and TYL -3.35% both ~3.7-3.8% above their -7% cuts after bouncing on the day; no tightens (no winner >= +15%); all positions carry live GTC trailing stops (MTD/CRL hwm ratcheted up today), none moved down. No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.64% (near floor), Core 71.0% (below 85%), Income 23.32% vs 15% cap; SPHY -4.64% (stop ~3.2% away); Gemini outage (wk 5, model 404). Holiday week: Thu closed, Fri early close. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 25 — 3pm Snapshot (Day 103, Wednesday)
 **Portfolio:** $88,862.77 | **Cash:** $5,027.42 (5.66%) | **Day P&L:** -$229.75 (-0.26%, vs Nov 24 3pm) | **Phase P&L:** -$11,137.23 (-11.14%)
@@ -4051,7 +4051,7 @@ Core now 6/8 positions, 1 trade this week (prompt gate <=6 positions -> no furth
 | SGOV | income | 16.989473856 | $100.52 | $100.68 | +0.02% | +$2.72 (+0.16%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.325 | +0.25% | -$885.96 (-4.43%) | 5% trailing ($21.565) |
 
-**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 1/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - 11am broad selloff (SPY -2.9%) retraced by 2pm; worst MTD -3.81% (cut $1,611.49, ~3.3% away) and HAS -3.35% (cut $105.18, ~3.8% away; small insider sale only, no thesis break); no tightens (no winner >= +15%); all positions carry live GTC trailing stops (ALLE hwm ratcheted up), none moved down. Holding all through the 4-day holiday gap (Thu closed, Fri early close) with stops live. No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.66% (near floor), Core 70.9% (below 85%), Income 23.43% vs 15% cap; SPHY -4.43% (stop ~3.4% away); Gemini outage (wk 5, model 404). Trades today: none. Risky positions closed: none.
+**Notes:** No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 1/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - 11am broad selloff (SPY -2.9%) retraced by 2pm; worst MTD -3.81% (cut $1,611.49, ~3.3% away) and HAS -3.35% (cut $105.18, ~3.8% away; small insider sale only, no thesis break); no tightens (no winner >= +15%); all positions carry live GTC trailing stops (ALLE hwm ratcheted up), none moved down. Holding all through the 4-day holiday gap (Thu closed, Fri early close) with stops live. No satellite catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.66% (near floor), Core 70.9% (below 85%), Income 23.43% vs 15% cap; SPHY -4.43% (stop ~3.4% away); Gemini outage (wk 5, model 404). Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 26 — 3pm Snapshot (Thanksgiving, Thursday - market closed)
 **Portfolio:** $88,834.19 | **Cash:** $5,027.42 (5.66%) | **Day P&L:** -$28.58 (-0.03%, vs Nov 25 3pm; 11-25 close vs 2pm mark, no session today) | **Phase P&L:** -$11,165.81 (-11.17%)
@@ -4068,7 +4068,7 @@ Core now 6/8 positions, 1 trade this week (prompt gate <=6 positions -> no furth
 | SGOV | income | 16.989473856 | $100.52 | $100.68 | +0.00% | +$2.72 (+0.16%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.31 | +0.00% | -$898.80 (-4.49%) | 5% trailing ($21.565) |
 
-**Notes:** Market closed (Thanksgiving); marks are the 11-25 close. No 3pm buys - no "### Approved Trades (verified)" list today; HELD. Core 6/8 positions, 1/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst MTD -3.94% (cut $1,611.49, ~3.2% away) and HAS -2.23% (cut $105.18, ~4.9% away); no tightens (no winner >= +15%); all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Fri 11-27 half day (1pm ET close). Flags: Cash 5.66% (near floor), Core 70.9% (below 85%), Income 23.42% vs 15% cap; SPHY -4.49% (stop ~3.3% away); Gemini outage (wk 5, model 404). Trades today: none. Risky positions closed: none.
+**Notes:** Market closed (Thanksgiving); marks are the 11-25 close. No 3pm buys - no "### Approved Trades (verified)" list today; HELD. Core 6/8 positions, 1/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst MTD -3.94% (cut $1,611.49, ~3.2% away) and HAS -2.23% (cut $105.18, ~4.9% away); no tightens (no winner >= +15%); all positions carry live GTC trailing stops, none moved down. No satellite catalysts pending. Fri 11-27 half day (1pm ET close). Flags: Cash 5.66% (near floor), Core 70.9% (below 85%), Income 23.42% vs 15% cap; SPHY -4.49% (stop ~3.3% away); Gemini outage (wk 5, model 404). Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 27 — 3pm Snapshot (Day 104, Friday - half day, 1pm ET close)
 **Portfolio:** $89,154.27 | **Cash:** $5,027.42 (5.64%) | **Day P&L:** +$320.08 (+0.36%, vs Nov 26 3pm) | **Phase P&L:** -$10,845.73 (-10.85%)
@@ -4085,7 +4085,7 @@ Core now 6/8 positions, 1 trade this week (prompt gate <=6 positions -> no furth
 | SGOV | income | 16.989473856 | $100.52 | $100.7109 | +0.03% | +$3.24 (+0.19%) | 5% trailing ($95.703, 16 sh covered) |
 | SPHY | income | 856 | $23.36 | $22.327 | +0.08% | -$884.25 (-4.42%) | 5% trailing ($21.565) |
 
-**Notes:** Run at 2:01pm ET after the 1pm half-day close; marks are the official close. No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 1/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst HAS -3.54% (cut $105.18, ~3.7% away; no news) and MTD -3.02% (cut $1,611.49, ~4.3% away); no tightens (no winner >= +15%); all positions carry live GTC trailing stops (V hwm ratcheted to $432.01 today), none moved down. No satellite catalysts pending. Flags: Cash 5.64% (near floor), Core 71.0% (below 85%), Income 23.36% vs 15% cap; SPHY -4.42% (stop ~3.5% away); SGOV stop order expires 12-24; Gemini outage (wk 5). Trades today: none. Risky positions closed: none.
+**Notes:** Run at 2:01pm ET after the 1pm half-day close; marks are the official close. No 3pm buys - no "### Approved Trades (verified)" list today; HELD all day. Core 6/8 positions, 1/6 trades this week; satellite 0/5, 0/4. Risk sweep: no hard-cut breaches - worst HAS -3.54% (cut $105.18, ~3.7% away; no news) and MTD -3.02% (cut $1,611.49, ~4.3% away); no tightens (no winner >= +15%); all positions carry live GTC trailing stops (V hwm ratcheted to $432.01 today), none moved down. No satellite catalysts pending. Flags: Cash 5.64% (near floor), Core 71.0% (below 85%), Income 23.36% vs 15% cap; SPHY -4.42% (stop ~3.5% away); SGOV stop order expires 12-24; Gemini outage (wk 5). Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
 
 ## Nov 30 — 3pm Snapshot (Day 105, Monday)
 **Portfolio:** $89,436.30 | **Cash:** $5,027.42 (5.62%) | **Day P&L:** +$282.03 (+0.32%, vs Nov 27 3pm) | **Phase P&L:** -$10,563.70 (-10.56%)
@@ -4225,3 +4225,19 @@ Core now 6/8 positions, 1 trade this week (prompt gate <=6 positions -> no furth
 
 ### 2026-12-10 — SELL CRL (core) — trailing stop (CPI-day selloff)
 Shares: 32 | Exit: $331.007 (10% GTC trail, trigger $331.94, HWM $368.82, filled 15:05:11 UTC) | Realized P&L: -$100.90 (-0.94%) vs $334.16 entry | Reason: stop hit intraday on CPI-day broad selloff (SPY ~-1.7% at 11am, $712 vs $724.75); no CRL-specific news in Benzinga feed. Pre-market $290 print was bad data (see 9:30 note); stop worked as designed, ~$0.93 slippage. Core now 5/8 positions; 0/6 trades this week; cash ~$15.6k (17.5%).
+
+## Dec 10 — 3pm Snapshot (Day 113, Thursday)
+**Portfolio:** $88,983.04 | **Cash:** $15,619.65 (17.55%) | **Day P&L:** -$1,224.91 (-1.36%, vs Dec 9 3pm) | **Phase P&L:** -$11,016.96 (-11.02%)
+**Core exposure:** $52,697.61 (59.22% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,665.87 (23.22% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| HAS | core | 95 | $113.10 | $118.23 | -1.64% | +$487.61 (+4.54%) | 10% trailing ($108.75) |
+| MTD | core | 6 | $1,732.79 | $1,671.13 | -2.43% | -$369.96 (-3.56%) | 10% trailing ($1,584.00) |
+| ALLE | core | 56 | $193.00 | $183.33 | -2.81% | -$541.52 (-5.01%) | 10% trailing ($175.89) |
+| TYL | core | 25 | $428.70 | $416.945 | -1.29% | -$293.88 (-2.74%) | 10% trailing ($393.62) |
+| V | core | 25 | $429.72 | $429.955 | -2.22% | +$5.88 (+0.05%) | 10% trailing ($397.34) |
+| SGOV | income | 16.989473856 | $100.52 | $100.5099 | +0.02% | -$0.17 (-0.01%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.1475 | -0.37% | -$1,037.90 (-5.19%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today. Core 5/8 positions, 0/6 trades this week; satellite 0/5, 0/4. CRL (core) stopped out at 10:05 ET @ $331.01 (-$100.90, -0.94%) in the CPI-day selloff. The trail worked as designed, and the pre-market $290 print was bad data. Risk sweep found no hard-cut breaches. All core names were red on CPI day. Worst is ALLE -5.01% (cut $179.49, ~2.1% away, the closest cut; 4th straight down day, no news). Next are MTD -3.56% and TYL -2.74% (BTIG PT $430->$470, positive). No tightens (no winner >= +15%; best HAS +4.54%). All positions carry live GTC trailing stops, none moved down. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: cash 17.55% idle after the CRL exit (Income is at 23.22% vs its 15% cap, so no sweep; needs an approved entry); Core 59.2% (below 85%; combined deployment <60%, Patience-rule malfunction threshold); SPHY -5.19% (stop ~2.6% away); SGOV stop order expires 12-24; Gemini outage (wk 8). Trades today: CRL sell (stop). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
