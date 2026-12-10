@@ -10904,3 +10904,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - **No buys:** no "### Approved Trades (verified)" list today. Core 5/8, 0/6 wk; satellite 0/5, 0/4. Cash now $15.6k (17.5%), idle until an approved entry - flag for 3pm/next pre-market.
 - **No cuts/tightens:** worst ALLE -4.46% (cut $179.49, ~2.7% below $184.39), MTD -3.15%, TYL -2.91%; best HAS +5.33%. All remaining positions have live GTC trails, none moved down. Thesis: broad macro selloff, no position-specific breaks.
 - Lesson: the 9:30 "false alarm" call was right on data quality, but the stop still fired 30 min later on the macro move - $290 print was noise, the risk was real. ALLE now closest to hard cut; watch at 3pm.
+
+### 3 PM Session Note
+- **HELD, no buys:** no "### Approved Trades (verified)" list today. Core 5/8, 0/6 wk; satellite 0/5, 0/4. Cash $15.6k (17.55%) sits idle after the CRL stop. No sweep into Income because that sleeve is already at 23.2% vs its 15% cap. Next pre-market should build an approved list (ACN/VLTO/LLY/BDX/GEHC, re-check 50-day) to redeploy.
+- **Risk sweep, no closes:** worst ALLE -5.01% ($183.33; cut $179.49, ~2.1% away, closest to its cut; 4th straight down day, no news). MTD -3.56%, TYL -2.74% (BTIG PT $430->$470, positive). All 7 positions carry live GTC trails (SGOV 0.99 sh fractional remainder uncovered, as before). Nothing moved down. No tightens: best is HAS +4.54%, nobody is at +15%.
+- Pattern for Friday: CPI-day broad selloff (all core red, -1.3% to -2.8%). Day P&L -1.36%, of which CRL realized only -$101. ALLE is drifting toward its cut with no news, so watch the 9:30 open.
+- Risky positions closed today: none (CRL closed earlier by its trailing stop, not by the sweep).

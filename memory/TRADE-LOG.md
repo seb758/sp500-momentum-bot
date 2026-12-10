@@ -4225,3 +4225,19 @@ Core now 6/8 positions, 1 trade this week (prompt gate <=6 positions -> no furth
 
 ### 2026-12-10 — SELL CRL (core) — trailing stop (CPI-day selloff)
 Shares: 32 | Exit: $331.007 (10% GTC trail, trigger $331.94, HWM $368.82, filled 15:05:11 UTC) | Realized P&L: -$100.90 (-0.94%) vs $334.16 entry | Reason: stop hit intraday on CPI-day broad selloff (SPY ~-1.7% at 11am, $712 vs $724.75); no CRL-specific news in Benzinga feed. Pre-market $290 print was bad data (see 9:30 note); stop worked as designed, ~$0.93 slippage. Core now 5/8 positions; 0/6 trades this week; cash ~$15.6k (17.5%).
+
+## Dec 10 — 3pm Snapshot (Day 113, Thursday)
+**Portfolio:** $88,983.04 | **Cash:** $15,619.65 (17.55%) | **Day P&L:** -$1,224.91 (-1.36%, vs Dec 9 3pm) | **Phase P&L:** -$11,016.96 (-11.02%)
+**Core exposure:** $52,697.61 (59.22% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,665.87 (23.22% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| HAS | core | 95 | $113.10 | $118.23 | -1.64% | +$487.61 (+4.54%) | 10% trailing ($108.75) |
+| MTD | core | 6 | $1,732.79 | $1,671.13 | -2.43% | -$369.96 (-3.56%) | 10% trailing ($1,584.00) |
+| ALLE | core | 56 | $193.00 | $183.33 | -2.81% | -$541.52 (-5.01%) | 10% trailing ($175.89) |
+| TYL | core | 25 | $428.70 | $416.945 | -1.29% | -$293.88 (-2.74%) | 10% trailing ($393.62) |
+| V | core | 25 | $429.72 | $429.955 | -2.22% | +$5.88 (+0.05%) | 10% trailing ($397.34) |
+| SGOV | income | 16.989473856 | $100.52 | $100.5099 | +0.02% | -$0.17 (-0.01%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.1475 | -0.37% | -$1,037.90 (-5.19%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today. Core 5/8 positions, 0/6 trades this week; satellite 0/5, 0/4. CRL (core) stopped out at 10:05 ET @ $331.01 (-$100.90, -0.94%) in the CPI-day selloff. The trail worked as designed, and the pre-market $290 print was bad data. Risk sweep found no hard-cut breaches. All core names were red on CPI day. Worst is ALLE -5.01% (cut $179.49, ~2.1% away, the closest cut; 4th straight down day, no news). Next are MTD -3.56% and TYL -2.74% (BTIG PT $430->$470, positive). No tightens (no winner >= +15%; best HAS +4.54%). All positions carry live GTC trailing stops, none moved down. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: cash 17.55% idle after the CRL exit (Income is at 23.22% vs its 15% cap, so no sweep; needs an approved entry); Core 59.2% (below 85%; combined deployment <60%, Patience-rule malfunction threshold); SPHY -5.19% (stop ~2.6% away); SGOV stop order expires 12-24; Gemini outage (wk 8). Trades today: CRL sell (stop). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 9th day running).
