@@ -10853,3 +10853,43 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Marks: worst ALLE -3.34% (cut $179.49 ~3.8% away; 3rd straight down day, no news), SPHY -5.03% (trail $21.565 ~2.8% away), MTD -1.35%; best HAS +5.40% (stop $108.75; small insider sale, minor), V +2.03%, CRL +1.68% (trail $331.94 ~2.3% away - closest core stop; Wells Fargo initiated Overweight PT $420, positive). No winner near +15%. All 8 GTC trailing stops live, none moved down.
 - Pattern for Friday: ALLE grinding toward hard cut (-3.3%) and CRL toward trail - watch both into CPI 12-10; Income 23% vs 15% cap (5th week) still blocks core redeployment.
 - Risky positions closed today: none.
+
+## 2026-12-10 — Pre-market Research (Thursday, ~6:30am ET, CPI day)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-09; marks = 12-09 close except CRL/TYL/V/SGOV (extended-hours ticks).
+
+### Account
+- Equity: $88,731 (last_equity $90,497; -1.95%, almost all from CRL's pre-market print) | Cash: $5,027 (5.67%; floor 5% = $4,437) - ~$591 above floor.
+- Core: $62,967 (70.96%, 6/8; weekly 0/6) | Satellite: $0 (0%, 0/5) | Income: $20,736 (23.37% vs 15% cap, 5th week above): SGOV $1,708 (-0.01%), SPHY $19,029 (-4.84%).
+- Core vs entry: HAS $120.20 (+6.28%), V $437.96 (+1.92%), MTD $1,712.70 (-1.16%; cut $1,611.49, ~5.9% above), ALLE $188.63 (-2.26%; cut $179.49, ~4.8% above), TYL $419.00 (-2.26%, -0.8% AH; cut $398.69, ~4.8% above), **CRL $290.14 pre-market (-13.17% vs entry, -15.0% vs 12-09 close $341.34) = BELOW -7% HARD CUT ($310.77) AND BELOW 10% TRAIL ($331.94).**
+- Live GTC trailing stops (8, all "new", none moved down): HAS $108.75, ALLE $175.89, CRL $331.94, MTD $1,584.00, TYL $393.62, V $397.34 (10%); SPHY $21.565 (5%; ~3.0% below), SGOV 16 sh $95.703 (5%, **exp 12-24**). SGOV 0.99 sh unstopped.
+- **CRL gap: trailing stop is regular-hours only -> it triggers at the 9:30 open as a market sell, fill ~gap price, not $331.94.** At $290.14: realized ~-$1,409 (-13.2%), ~1.6% of equity. Exactly the gap risk the strategy flags for trailing stops.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired). Narrowed retry on gemini-3.5-flash-lite -> HTTP 429 quota exhausted (exit 4). No Gemini output used. Owner: update script default model + check quota/billing.
+- **Fallback = Alpaca positions/news + daily bars + WebSearch (labelled).** Recent-window bars and live quotes 403/stale (SIP feed restriction) - CRL $290.14 comes from Alpaca position mark and a Benzinga premarket-movers roundup (WebSearch, single source). **Cause of CRL drop = UNKNOWN** - Benzinga feed (72h) shows no new CRL item after Wells Fargo Overweight init (12-09). **Futures = DATA GAP; VIX = DATA GAP; FOMC 12-09 outcome = DATA GAP (not found).**
+
+### Market Context
+- SPY (Alpaca, verified): 12-08 $724.36 -> **12-09 $724.75 (+0.05%, vol 46.6M)**; FOMC whipsaw range $714.55-$727.64 (-1.4% intraday low, recovered).
+- VIXY (Alpaca): 12-08 $19.77 -> 12-09 $19.26 (-2.6%) = vol easing 2nd day post-FOMC.
+- Catalysts: **CPI today 12-10 (8:30am ET)** - gap risk. FOMC decision direction unverified.
+
+### Overnight news - held / watchlist (Benzinga, 20h)
+- Held: **CRL - -15% pre-market, no catalyst found (see above). Thesis status: UNKNOWN; price rule breached regardless.** HAS (Monopoly regional edition), V (Karta Visa Infinite card) - neutral+. MTD, ALLE, TYL, SGOV, SPHY: no items.
+- Watchlist: VLTO insider sale $766k (minor -). LH ChatGPT integration (neutral+). ACN ServiceNow/Workday partnerships (neutral+). PG NAD win vs Church & Dwight (neutral+). DIS show cancelled (neutral). BBY "Balfour Beatty" = mis-tag. Others: no items.
+- Satellite watch: none tradeable; COGT 12-30 PDUFA binary-watch only.
+
+### Core trade ideas
+- None at open. CRL exit (trail fires at open) would free ~$9.3k + 1 slot (-> 5/8) but CPI-day open + unexplained CRL drop -> no same-morning redeploy; market-open run to re-evaluate after CRL fill. Income trim (23.4% vs 15% cap, excess ~$7.4k) still awaiting owner.
+- If funded later (re-check bars/50-day): ACN (9), VLTO (14), LLY (39), BDX (18), GEHC (29). PANW (2) deprioritized (extended + Burry short). REGN deprioritized.
+- **Health Care read-across:** if CRL drop is sector/CRO-wide (e.g. drug-development demand or policy news), LH/GEHC/BDX/MTD may gap too - check at open before any HC entry.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days.
+
+### Risk factors
+- **CRL hard-cut breach pre-market (cause unknown)**; CPI 8:30am gap risk; futures/VIX unknown; MTD (HC) possible read-across; SPHY trail ~3.0% away; Income 23.4% vs 15% cap (5th week) blocks redeployment; cash near floor; Gemini outage wk 8; SGOV stop expires 12-24; EOD email failing (SMTP unreachable).
+
+### Decision: HOLD (no new entries) + CRL EXIT AT OPEN
+- No buys. CRL: let GTC 10% trail execute at the open (already triggered by price); if it hasn't filled by the 9:30 run and price is still below $310.77 hard cut, market-sell 32 sh (core). Do not cancel/lower the stop.
+- Email + push sent: held position below hard-cut threshold pre-market.
