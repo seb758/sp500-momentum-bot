@@ -10898,3 +10898,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - **CRL false alarm:** live at 9:32 ET CRL is $339.19 (-0.63% on day, +1.50% vs entry $334.16). Pre-market $290.14 was a bad print, single source. GTC 10% trail still "new" (stop $331.94, hwm $368.82), not triggered. No exit; hard cut $310.77 is ~8% below. Quote 314.45/355.95 = opening-auction feed artifact.
 - **HELD, no buys (core 6/8, 0/8 wk; satellite 0/5, 0/5).** Equity $90,053; cash $5,027 (5.58%, ~$525 above 5% floor). No room to fund an entry: SGOV only $1.7k, SPHY may not fund buys, and the Income trim (23% vs 15% cap) is still waiting on the owner. Also CPI-day open.
 - Lesson for Friday: don't treat one-source pre-market prints (Benzinga movers roundup / extended-hours position mark) as a hard-cut breach. Confirm against the 9:30 live mark before alerting or selling.
+
+### 11 AM Session Note
+- **CRL stopped out (core):** 10% GTC trail filled 10:05 ET @ $331.01 (-$100.90, -0.94%). CPI-day tape: SPY ~-1.7%; all core names red (ALLE -2.3%, MTD -2.0%, V -1.9%, TYL -1.5%). No CRL news. No re-entry (not on approved list).
+- **No buys:** no "### Approved Trades (verified)" list today. Core 5/8, 0/6 wk; satellite 0/5, 0/4. Cash now $15.6k (17.5%), idle until an approved entry - flag for 3pm/next pre-market.
+- **No cuts/tightens:** worst ALLE -4.46% (cut $179.49, ~2.7% below $184.39), MTD -3.15%, TYL -2.91%; best HAS +5.33%. All remaining positions have live GTC trails, none moved down. Thesis: broad macro selloff, no position-specific breaks.
+- Lesson: the 9:30 "false alarm" call was right on data quality, but the stop still fired 30 min later on the macro move - $290 print was noise, the risk was real. ALLE now closest to hard cut; watch at 3pm.
