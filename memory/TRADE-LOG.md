@@ -4244,3 +4244,8 @@ Shares: 32 | Exit: $331.007 (10% GTC trail, trigger $331.94, HWM $368.82, filled
 
 ### 2026-12-11 — PENDING BUY PG (core) — unfilled day limit
 PG 60 sh limit $174.70 (order 7cdd6591, day TIF, ~$10.5k = 11.8% of equity), unfilled as of 14:38 UTC (bid $175.11, above limit; not chased further per midpoint-limit rule). Repriced twice: $173.85 (best observed tight mid, 14:33) -> $174.14 (14:34) -> $174.70 (14:36). **11am run: if filled, place 10% trailing GTC immediately and log the BUY (target +20%, R:R 2:1); else let expire.** Research-outage rule entry: 12-11 Approved Trades (verified); live ~$174-175 > 50-day $163.90 (+6.5%); rel 3M +27.5% / 6M +21.8%; FCF stable (carried); Benzinga: no thesis break. SPY $704-706 at entry (above $703.50 ref, condition met). Quote verdict: feed artifact (polls 0.12%/0.14% spread, later stale $183.63 ask; dv20 $1,545M). Gate: core 6/8 after fill, 1/8 wk; 11.8% <= 25%; cash after fill ~$5.1k (5.8%) >= 5% floor ($4.45k). Staples (defensive).
+
+### 2026-12-11 — BUY PG (core)
+Shares: 60 | Entry: $174.67 (day limit $174.70, filled 14:50:39 UTC, avg $174.673; resolves PENDING entry above) | Stop: 10% trailing GTC ($157.60, hwm $175.115; order 3da77b6b, placed 11am run 16:10 UTC - ~80 min unstopped gap between fill and stop) | Target: $209.61 (+20%) | R:R: 2:1 (vs 10% trail)
+Thesis: 12-11 Approved Trades (verified), research-outage rule entry. Core watchlist rank 40; +6.5% above 50-day ($163.90); rel 3M +27.5% / 6M +21.8%; FCF stable (carried); Benzinga: no thesis break. Defensive staples in risk-off tape (SPY -2.9% 12-10). SPY ~$708 at 11am.
+Core now 6/8 positions, 1 trade this week. Cash $5,139 (5.75%) > 5% floor ($4,470). Equity $89,403.
