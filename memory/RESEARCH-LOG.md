@@ -10966,3 +10966,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - ALLE live ~$184.5 (-4.4%) > $179.49 cut - held. SPY opened green (~+0.1-0.3%) after -2.9% day.
 - Flag for Friday: midpoint-limit rule misses fills on names drifting up at open (ACN 11-17, PG today) - consider limit = mid + small buffer (e.g. 0.25%) on liquid S&P names. Also bars endpoint 403s on same-day end date (use prior-day end).
 
+
+### 11 AM Session Note
+- PG (core) 60 sh day limit FILLED 14:50 UTC @ $174.673 (after 9:30 run ended); 10% GTC trail placed 16:10 UTC ($157.60). Core 6/8, 1/8 wk; cash $5,139 (5.75%) > floor.
+- No cuts: worst ALLE -3.49% (cut $179.49; live ~$186.3, +1.8% day), TYL -3.31%, MTD -3.00%. No tightens (best HAS +5.86%). Analyst +: ALLE Evercore PT $190->$220, MTD Deutsche init Buy $1,950, V EUR500M Paris DC. No thesis breaks. SPY ~$708 (+0.6%).
+- Lesson for Friday: unfilled limits that fill after the 9:30 run leave the position unstopped until the next window (~80 min today) - consider placing the trail as soon as fill confirmed, or having 9:30 poll longer / use mid+buffer to fill inside the run.
