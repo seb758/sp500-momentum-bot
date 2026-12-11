@@ -3106,3 +3106,111 @@ income $20,744 (22.9%), cash $5,027 (5.55%).
 Positive week, beat the S&P by ~0.2pp, every near-cut name recovered, no
 rule breaches - but zero trades with 2 core slots and 23% of equity in an
 over-cap Income sleeve idle for a 4th week.
+
+## Week ending 2026-12-11
+
+### Stats
+| Metric | Value |
+|---|---|
+| Starting portfolio | $90,570.99 (per 12-04 review) |
+| Ending portfolio | $89,007.94 (Alpaca equity, 12-11 post-close) |
+| Week return | -$1,563.05 (-1.73%) |
+| S&P 500 week | ~-2.48% (SPY close 12-04 $728.08 -> 12-11 ~$710.0 closing-quote mid, Alpaca; 12-11 daily bar 403, Gemini 404/429, WebSearch no 12-11 wrap - Fri close = ESTIMATE) |
+| Bot vs S&P | ~+0.75pp |
+| Core trades | 2 (W:0 / L:1 / open:1) - CRL stop-out, PG entry |
+| Satellite trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | 0% (0/1 closed) |
+| Best trade | n/a (no winning close); best open HAS +5.09% (core) |
+| Worst trade | CRL -0.94% (core) |
+| Profit factor | 0.00 (no gains; -$100.90 gross loss) |
+
+Phase P&L: -10.99% vs $100k start. Realized this week: -$100.90.
+
+### Closed Trades
+| Ticker | Sleeve | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|---|
+| CRL | core | $334.16 | $331.01 | -$100.90 (-0.94%) | 10% trail hit 12-10 in CPI-day selloff (HWM $368.82); stop worked, ~$0.93 slippage |
+
+### Open Positions at Week End
+| Ticker | Sleeve | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|---|
+| HAS | core | $113.10 | $118.85 | +$546.85 (+5.09%) | 10% trailing ($108.75) |
+| V | core | $429.72 | $429.40 | -$8.00 (-0.07%) | 10% trailing ($397.34) |
+| PG | core | $174.67 | $173.06 | -$96.78 (-0.92%) | 10% trailing ($157.73) |
+| TYL | core | $428.70 | $413.63 | -$376.75 (-3.52%) | 10% trailing ($393.62); -7% cut $398.69 (~3.6% away) |
+| ALLE | core | $193.00 | $186.15 | -$383.60 (-3.55%) | 10% trailing ($175.89); -7% cut $179.49 (~3.6% away) |
+| MTD | core | $1,732.79 | $1,669.49 | -$379.80 (-3.65%) | 10% trailing ($1,584.00); -7% cut $1,611.49 (~3.5% away) |
+| SPHY | income | $23.36 | $22.16 | -$1,027.20 (-5.14%) | 5% trailing ($21.565, ~2.7% away) |
+| SGOV | income | $100.52 | $100.54 | +$0.38 (+0.02%) | 5% trailing ($95.703, 16 sh covered; order exp 12-24) |
+
+Exposure (equity $89,007.94): core $63,192 (71.0%), satellite $0 (0%),
+income $20,677 (23.2%), cash $5,139 (5.77%).
+
+### Watchlist Refresh
+- Core: 1 added (ICE - rank 41, 9M adj FCF $3.7B vs $3.2B +16%, rev +15%),
+  4 dropped (CRL below 50-day + stopped out; SWK below 50-day, rank 68; MAS
+  rank 65; BBY rank 74). 20 names (was 23). Full re-screen on the live S&P
+  500 CSV (503 symbols); 500 ranked on Alpaca bars through 12-10.
+  Fundamentals: FMP 1/8 (ABBV rating only) -> WebSearch or carried. Not
+  added: SN (rank 2, FCF negative YTD), AMGN (FCF -12%, Hold), NDAQ (FCF
+  data conflicting - unavailable), MSI, CBOE, MA (carried). Guard: MRNA,
+  PTC, OKTA, PLTR (new, 29%), IDXX, CRWD. All 6 held core names stay on.
+- Satellite: 0 added, 0 dropped. **0 tradeable names (3rd week).** Rejected
+  on momentum: MLYS, ANAB, OSS, ELMT, PHAR, VVX. COGT held by
+  pending-catalyst guard (-32% 12-08). DYN and PRAX binary watch only
+  (pre-revenue). See WATCHLIST.md.
+- **Core sector mix (20):** Health Care 7 (REGN, MTD, LH, GILD, BDX, GEHC,
+  LLY = 35.0%), IT 4 (PANW, ACN, TYL, ROP = 20.0%), Industrials 3 (VLTO,
+  ADP, ALLE = 15.0%), Financials 2 (V, ICE = 10.0%), Cons. Staples 2 (DLTR,
+  PG = 10.0%), Cons. Disc. 1 (HAS = 5.0%), Comm. Services 1 (DIS = 5.0%) - 7
+  sectors. Semis/AI-hw 0/20. No sector over the 40% cap.
+
+### What Worked
+- Beat the S&P ~0.75pp in a down week (FOMC + CPI selloff, SPY -2.9% on
+  12-10): defensive HC/Staples/Industrials book lost less than the index.
+- CRL trailing stop did its job: exited -0.94% from a +10% HWM on a broad
+  selloff; no gap-through, ~$0.93 slippage.
+- Research-outage rule worked: PG (core) entered 12-11 on Benzinga + fresh
+  bars with Gemini still down - first new entry in 3 weeks.
+- All stops live GTC; HAS and V ratcheted up; none moved down.
+
+### What Didn't Work
+- PG fill-to-stop gap ~80 min (filled 9:50, trail placed at the 11am run).
+- Three core names (TYL, ALLE, MTD) sit -3.5% to -3.7%, each ~3.5% from the
+  -7% cut - correlated drawdown, not name-specific news.
+- **Income 23.2% vs 15% cap, 5th week running**; SPHY -5.1% is still the
+  account's biggest loser (-$1,027), trail ~2.7% away.
+- Core+Satellite deployment dipped to 59.2% on 12-10 after the CRL exit
+  (below the 60% Patience flag) before PG restored 71%.
+- Satellite pipeline empty 3 weeks running; December biotech catalysts are
+  broken charts or pre-revenue.
+- Infra: Gemini outage wk 8 (2.5-flash retired; 3.5-flash-lite 429 quota);
+  Gmail SMTP blocked from the cloud env (curl 7, 10 days); FMP 402 on 7/8
+  new names; Alpaca 403 on same-day bars.
+
+### Key Lessons
+- The 10% trail on a +10% winner gives back the whole gain (CRL HWM $368.82
+  -> exit $331); the +15% tighten never triggered. Single instance - watch,
+  no rule change yet.
+- Fill-then-stop should happen in the same session, not the next window.
+
+### Adjustments for Next Week
+- No TRADING-STRATEGY.md change (no rule proved for 2+ weeks or failed
+  badly; core risk caps untouched).
+- Daily runs: place the trailing stop in the same session as any fill
+  (poll the order until filled or expired before ending the run).
+- Owner action (repeat, high): authorize the Income trim to the 15% cap
+  (~$7.3k SPHY -> SGOV/cash) to fund core slots 7-8 (candidates on fresh
+  bars: VLTO, LH, ROP, ICE; REGN/PANW on a pullback).
+- Owner action (repeat, high): sync routine prompts to core 8 / 8 / 25%,
+  satellite 5 / 5 / 10% (7.5% binary).
+- Owner action (repeat): switch `scripts/gemini_research.sh` default model
+  (2.5-flash retired; 3.5-flash-lite returned 429 today - check quota/plan);
+  fix Gmail SMTP egress or switch notification channel.
+- Watch: TYL/ALLE/MTD ~3.5% from -7% cuts; SPHY trail ~2.7% away; SGOV stop
+  order expires 12-24; GILD anito-cel PDUFA 12-23 (watchlist, not held).
+
+### Overall Grade: C+
+Beat the S&P in a risk-off week and the stops/outage rule worked as
+designed, but -1.7% absolute, a winner round-tripped to a small loss, three
+names near their cuts, Income over cap wk 5, and satellite empty wk 3.
