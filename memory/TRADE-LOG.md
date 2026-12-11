@@ -4249,3 +4249,20 @@ PG 60 sh limit $174.70 (order 7cdd6591, day TIF, ~$10.5k = 11.8% of equity), unf
 Shares: 60 | Entry: $174.67 (day limit $174.70, filled 14:50:39 UTC, avg $174.673; resolves PENDING entry above) | Stop: 10% trailing GTC ($157.60, hwm $175.115; order 3da77b6b, placed 11am run 16:10 UTC - ~80 min unstopped gap between fill and stop) | Target: $209.61 (+20%) | R:R: 2:1 (vs 10% trail)
 Thesis: 12-11 Approved Trades (verified), research-outage rule entry. Core watchlist rank 40; +6.5% above 50-day ($163.90); rel 3M +27.5% / 6M +21.8%; FCF stable (carried); Benzinga: no thesis break. Defensive staples in risk-off tape (SPY -2.9% 12-10). SPY ~$708 at 11am.
 Core now 6/8 positions, 1 trade this week. Cash $5,139 (5.75%) > 5% floor ($4,470). Equity $89,403.
+
+## Dec 11 — 3pm Snapshot (Day 114, Friday)
+**Portfolio:** $89,245.58 | **Cash:** $5,139.04 (5.76%) | **Day P&L:** +$262.54 (+0.30%, vs Dec 10 3pm) | **Phase P&L:** -$10,754.42 (-10.75%)
+**Core exposure:** $63,429.46 (71.07% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,677.08 (23.17% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| HAS | core | 95 | $113.10 | $119.58 | +1.92% | +$615.86 (+5.73%) | 10% trailing ($108.75) |
+| MTD | core | 6 | $1,732.79 | $1,677.81 | +0.75% | -$329.88 (-3.17%) | 10% trailing ($1,584.00) |
+| ALLE | core | 56 | $193.00 | $186.55 | +1.98% | -$361.20 (-3.34%) | 10% trailing ($175.89) |
+| TYL | core | 25 | $428.70 | $413.20 | -1.30% | -$387.50 (-3.62%) | 10% trailing ($393.62) |
+| V | core | 25 | $429.72 | $430.66 | +0.03% | +$23.50 (+0.22%) | 10% trailing ($397.34) |
+| PG | core | 60 | $174.67 | $174.32 | +0.34% | -$21.18 (-0.20%) | 10% trailing ($157.73) |
+| SGOV | income | 16.989473856 | $100.52 | $100.545 | +0.04% | +$0.42 (+0.02%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.16 | +0.23% | -$1,027.29 (-5.14%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys - the only approved name (PG, core) filled at 9:50 ET and its 10% trail is live (hwm $175.25). Core 6/8 positions, 1/8 trades this week; satellite 0/5, 0/5. Risk sweep found no hard-cut breaches on a modest rebound day (SPY ~$708.8, +0.75%). Worst is TYL -3.62% (-1.3% today, no news; cut $398.69, ~3.5% away), then ALLE -3.34% (+2.0% today on Evercore PT $190->$220) and MTD -3.17% (Deutsche init Buy $1,950). No tightens (no winner >= +15%; best HAS +5.73%). All positions carry live GTC trailing stops, none moved down. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.76% (near floor); Core 71.1% (below 85%); Income 23.17% vs 15% cap (wk 5); SPHY -5.14% (stop ~2.7% away); SGOV stop order expires 12-24; Gemini outage (wk 8). Trades today: PG buy (core). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 10th day running).

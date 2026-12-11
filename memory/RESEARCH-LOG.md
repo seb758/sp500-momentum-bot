@@ -10971,3 +10971,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - PG (core) 60 sh day limit FILLED 14:50 UTC @ $174.673 (after 9:30 run ended); 10% GTC trail placed 16:10 UTC ($157.60). Core 6/8, 1/8 wk; cash $5,139 (5.75%) > floor.
 - No cuts: worst ALLE -3.49% (cut $179.49; live ~$186.3, +1.8% day), TYL -3.31%, MTD -3.00%. No tightens (best HAS +5.86%). Analyst +: ALLE Evercore PT $190->$220, MTD Deutsche init Buy $1,950, V EUR500M Paris DC. No thesis breaks. SPY ~$708 (+0.6%).
 - Lesson for Friday: unfilled limits that fill after the 9:30 run leave the position unstopped until the next window (~80 min today) - consider placing the trail as soon as fill confirmed, or having 9:30 poll longer / use mid+buffer to fill inside the run.
+
+### 3 PM Session Note
+- No new buys: sole approved name PG (core) already filled 14:50 UTC; trail live ($157.73, hwm $175.25). Core 6/8, 1/8 wk; satellite 0/5, 0/5.
+- Risk sweep: no hard-cut breaches - worst TYL -3.62% (-1.3% day, no news; cut $398.69, ~3.5% away), ALLE -3.34% (+2.0% day on Evercore PT $220), MTD -3.17%. No tightens (best HAS +5.73%). All 8 positions carry live GTC stops; none moved down. SPY ~$708.8 (+0.75% vs 12-10 close).
+- Pattern for weekly review: 2 of 6 core names (TYL, MTD) now ~3-4% from -7% cut after the 12-10 selloff; Income still 23.2% vs 15% cap (wk 5) - owner trim decision outstanding; SGOV stop exp 12-24.
+- Risky positions closed today: none.
