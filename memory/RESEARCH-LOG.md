@@ -10960,3 +10960,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: TRADE (conditional) - 1 core entry (PG), else HOLD
 - Buy PG 60 sh (core) at market-open only if all conditions above pass; otherwise HOLD. No satellite. No email (no held position below hard cut pre-market, no catalyst resolution, no geopolitical event).
+
+### 9:30 AM Session Note
+- PG (core) 60 sh day limit placed (feed-artifact quotes, dv20 $1.5B -> limit at mid); conditions passed (live > 50-day, SPY $704+ > $703.50, cash floor OK). Repriced $173.85 -> $174.14 -> $174.70, still unfilled 14:38 UTC as PG ran to ~$175.1; not chased further. 11am: attach 10% trail if filled.
+- ALLE live ~$184.5 (-4.4%) > $179.49 cut - held. SPY opened green (~+0.1-0.3%) after -2.9% day.
+- Flag for Friday: midpoint-limit rule misses fills on names drifting up at open (ACN 11-17, PG today) - consider limit = mid + small buffer (e.g. 0.25%) on liquid S&P names. Also bars endpoint 403s on same-day end date (use prior-day end).
+
