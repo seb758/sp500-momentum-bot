@@ -10977,3 +10977,44 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Risk sweep: no hard-cut breaches - worst TYL -3.62% (-1.3% day, no news; cut $398.69, ~3.5% away), ALLE -3.34% (+2.0% day on Evercore PT $220), MTD -3.17%. No tightens (best HAS +5.73%). All 8 positions carry live GTC stops; none moved down. SPY ~$708.8 (+0.75% vs 12-10 close).
 - Pattern for weekly review: 2 of 6 core names (TYL, MTD) now ~3-4% from -7% cut after the 12-10 selloff; Income still 23.2% vs 15% cap (wk 5) - owner trim decision outstanding; SGOV stop exp 12-24.
 - Risky positions closed today: none.
+
+## 2026-12-12 — Pre-market Research (Saturday, market closed)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-11 (Fri close). No session today; next Mon 2026-12-14.
+
+### Account
+- Equity: $89,008 (last_equity $89,008) | Cash: $5,139 (5.77%; floor 5% = $4,450) - ~$689 above floor.
+- Core: $63,191 (71.00%, 6/8; weekly budget resets Mon) | Satellite: $0 (0%, 0/5) | Income: $20,677 (23.23% vs 15% cap, 6th week above): SGOV $1,708 (+0.03%), SPHY $18,969 (-5.14%).
+- Core 12-11 close vs entry: HAS $118.85 (+5.09%), V $429.40 (-0.07%), PG $173.06 (-0.92%), TYL $413.63 (-3.51%; cut $398.69, ~3.6% below), ALLE $186.15 (-3.55%; cut $179.49, ~3.6% below), MTD $1,669.49 (-3.65%; cut $1,611.49, ~3.5% below; **on 50-day $1,669.29**). None breached.
+- Live GTC trailing stops (8, all "new", none moved down): HAS $108.75, ALLE $175.89, MTD $1,584.00, TYL $393.62, V $397.34, PG $157.73 (hwm $175.25) (10%); SPHY $21.565 (5%; ~2.7% below $22.16), SGOV 16 sh $95.703 (5%, **exp 12-24**). SGOV 0.99 sh unstopped (DRIP residue).
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** gemini-2.5-flash HTTP 404 (retired); one narrowed retry GEMINI_RESEARCH_MODEL=gemini-3.5-flash-lite -> HTTP 429 quota exhausted (exit 4). No Gemini output used. Owner: update script default model + check quota/billing.
+- **Fallback = Benzinga feed (30h) + Alpaca daily bars (thru 12-11) + WebSearch (labelled).** WebSearch found no 12-11 wrap; **12-11 VIX close = DATA GAP** (12-10 VIX 27.10 per single-source WebSearch). Futures: n/a (weekend).
+
+### Market Context
+- SPY (Alpaca, verified): 12-10 $703.50 -> **12-11 $705.29 (+0.25%)**; week $721.14 (12-07) / 12-04 close $728.08 -> $705.29 = **-3.1% wk, 2nd straight losing week**. 3M/6M negative (per 12-11 screen).
+- VIXY (Alpaca): 12-10 $22.01 (+14.3%) -> 12-11 $21.33 (-3.1%) - vol eased slightly, still +14% above 50-day.
+- 12-10 (WebSearch, carried): S&P -2.91% to 7,047, ~9.9% below ATH; VIX 27.10 (+20%). AI-capex financing fears.
+- Week ahead (WebSearch, tentative, single preview + BLS schedule): **PPI Tue 12-15; retail sales + industrial production + flash PMIs + NAHB Wed 12-16; LEI + UMich final; triple witching Fri 12-18.** GILD anito-cel PDUFA 12-23 (following week).
+
+### Overnight news - held / watchlist (Benzinga, 30h)
+- Held: ALLE Evercore PT $190->$220 (+); MTD Deutsche init Buy $1,950 (+); V EUR500M Paris data centre (neutral+). HAS, PG, TYL, SGOV, SPHY: no items. No thesis breaks.
+- Watchlist: **LLY - FDA approves Foundayo (orforglipron) for T2D (12-11 PM, +)**. PANW Jefferies PT -> $550 (+). ACN MS PT $195->$236 (+). ROP BMO PT $462->$499 (+). ICE Wells PT $167->$192 (+). ADP BMO PT $312->$352 (+). DIS MS PT $138->$153 (+); Disneyland Hotel workers authorize strike (minor -). **LH MS PT $388->$444 but rating cut to Neutral (mixed - reverify before entry).** REGN garetosmab positive CHMP (carried +). ROP "Roche" item = mis-tag. GILD, VLTO, DLTR, BDX, GEHC: no items.
+- Satellite watch: **COGT - HC Wainwright PT $68->$47 (12-11)** after -32% 12-08 move; not on tradeable list, 12-30 PDUFA binary-watch only.
+
+### 50-day check (Alpaca bars thru 12-11 close)
+- Above: DIS +12.2%, REGN +16.5% / PANW +16.6% (both extended), DLTR +9.9%, LH +7.2%, ICE +6.8%, ROP +5.3%, VLTO +4.4%, ADP +4.3%, LLY +3.1%, BDX +2.9%, GEHC +1.9%, GILD +1.5%, ACN +0.8%. None below. Held: MTD on 50-day (+0.0%), others +4-7%.
+
+### Core trade ideas
+- None for Mon open on funding: cash ~$689 above floor; SGOV $1.7k too small; SPHY/EDGX not funding sources -> no full-size core entry until owner authorizes Income trim to 15% (excess ~$7.3k) or a stop frees cash.
+- If funded (re-check live > 50-day + quote rule): LLY (rank 43; FDA approval catalyst, +3.1% > 50-day), VLTO (13; +4.4%), ICE (41; Wells PT raise, +6.8%), BDX (31; +2.9%). Risk-off tape -> prefer defensive/low-beta; PANW/REGN extended (pullback only); LH deprioritized (downgrade).
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) binary-watch only; DYN/PRAX watch only.
+
+### Risk factors
+- SPY -3.1% wk, VIX ~27 (12-10, 12-11 unverified); 3 core names (MTD/ALLE/TYL) ~3.5% above -7% cut - Monday gap risk; MTD on 50-day; PPI/retail sales mid-week + triple witching Fri; Income 23.2% vs 15% cap (6th week) blocks redeployment - owner trim decision pending; SPHY ~2.7% above trail; cash at floor; SGOV stop expires 12-24; Gemini outage wk 8; EOD email failing (SMTP unreachable).
+
+### Decision: HOLD
+- Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
