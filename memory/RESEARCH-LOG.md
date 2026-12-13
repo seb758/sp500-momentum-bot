@@ -11018,3 +11018,39 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+## 2026-12-13 — Pre-market Research (Sunday, market closed)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-11 (Fri close) - unchanged vs 12-12 entry. Next session Mon 2026-12-14.
+
+### Account
+- Equity: $89,008 | Cash: $5,139 (5.77%; floor 5% = $4,450) - ~$689 above floor.
+- Core: $63,191 (71.00%, 6/8; weekly 0/8 resets Mon) | Satellite: $0 (0%, 0/5) | Income: $20,677 (23.23% vs 15% cap, 6th week above): SGOV $1,708, SPHY $18,969 (-5.14%).
+- Core vs entry (12-11 close): HAS +5.09%, V -0.07%, PG -0.92%, TYL -3.51% (cut $398.69, ~3.6% below), ALLE -3.55% (cut $179.49, ~3.6% below), MTD -3.65% (cut $1,611.49, ~3.5% below; on 50-day). None breached.
+- Live GTC trailing stops (8, all "new", none moved down) - unchanged: HAS $108.75, ALLE $175.89, MTD $1,584.00, TYL $393.62, V $397.34, PG $157.73 (10%); SPHY $21.565 (5%), SGOV 16 sh $95.703 (5%, **exp 12-24**). SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** gemini-2.5-flash HTTP 404 (retired); one retry on gemini-3.5-flash-lite HTTP 429 quota exhausted (exit 4). No Gemini output used.
+- **Fallback = Benzinga feed (40h) + WebSearch (labelled).** Futures: n/a (weekend; Sunday open after this run). Week-ahead calendar: no fresh Dec-2026 preview found - carried from 12-12 entry (tentative).
+
+### Market Context
+- 12-11 close (WebSearch, single-source figures): S&P ~7,066 (+0.28%), **-3.16% wk, 2nd straight losing week**; Nasdaq led; Dow figure conflicting (unverified). **VIX ~23.4 close** (intraday high ~27.95) - fills 12-11 gap from prior entry; still above normal range.
+- Week ahead (carried, tentative): PPI Tue 12-15; retail sales / industrial production / flash PMIs Wed 12-16; triple witching Fri 12-18. GILD anito-cel PDUFA 12-23.
+- No major weekend geopolitical event found.
+
+### Overnight news - held / watchlist (Benzinga, 40h)
+- Held: HAS, V, PG, TYL, ALLE, MTD, SGOV, SPHY - no new items. No thesis breaks.
+- Watchlist: GILD - Kite anito-cel 18-mo Phase 2 iMMagine-1 data durable (+, ahead of 12-23 PDUFA). LLY - Phase 3 plan for myelofibrosis drug LY5830966 (ASH) (+); Foundayo approval carried (+). DIS - James Cameron exits for Skydance partnership (minor -); hotel strike authorization carried (minor -).
+
+### Core trade ideas
+- Unchanged from 12-12: no funded full-size entry for Mon open (cash ~$689 above floor; SGOV too small; SPHY/EDGX not funding sources) until owner authorizes Income trim to 15% (~$7.3k excess) or a stop frees cash.
+- If funded (re-check live > 50-day + quote rule): LLY (rank 43; FDA approval + pipeline news), VLTO (13), ICE (41), BDX (31). GILD +1.5% > 50-day, PDUFA 12-23 binary -> size note. Prefer defensive/low-beta; PANW/REGN extended.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) binary-watch only.
+
+### Risk factors
+- VIX ~23 after -3.2% week; 3 core names (MTD/ALLE/TYL) ~3.5% above -7% cut - Monday gap risk; MTD on 50-day; PPI/retail sales mid-week + triple witching; Income 23.2% vs 15% cap (6th week) - owner trim decision pending; cash at floor; SGOV stop expires 12-24 (renew by 12-23); Gemini outage wk 8 (script default model retired + quota); EOD email failing (SMTP unreachable).
+
+### Decision: HOLD
+- Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
