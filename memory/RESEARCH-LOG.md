@@ -11054,3 +11054,39 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+## 2026-12-14 — Pre-market Research (Monday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-11; marks below are early pre-market prints (thin - reconfirm at open).
+
+### Account
+- Equity: $89,103 (last_equity $89,008) | Cash: $5,139 (5.77%; floor 5% = $4,455) - ~$684 above floor.
+- Core: $63,287 (71.03%, 6/8; weekly 0/8 - reset today) | Satellite: $0 (0%, 0/5; 0/5 wk) | Income: $20,677 (23.21% vs 15% cap, 6th week above): SGOV $1,708 (+0.04%), SPHY $18,969 (-5.14%).
+- Core pre-mkt vs entry: HAS $118.00 (+4.34%), V $431.21 (+0.35%), PG $173.87 (-0.46%), TYL $416.00 (-2.96%; cut $398.69, ~4.2% below), ALLE $186.15 (-3.55%, no pre-mkt print; cut $179.49, ~3.6% below), MTD $1,673.30 (-3.43%; cut $1,611.49, ~3.7% below). None breached.
+- Live GTC trailing stops (8, all "new", none moved down) - unchanged: HAS $108.75, ALLE $175.89, MTD $1,584.00, TYL $393.62, V $397.34, PG $157.73 (10%); SPHY $21.565 (5%; ~2.7% below), SGOV 16 sh $95.703 (5%, **exp 12-24**). SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired for this key); one narrowed retry on gemini-3.5-flash-lite HTTP 429 quota exhausted (exit 4). No Gemini output used.
+- **Fallback = Benzinga feed (60h) + WebSearch (labelled).** **VIX level = DATA GAP** (not found this morning; 12-11 close ~23.4 carried). Dow futures figure conflicting across sources - not used.
+
+### Market Context
+- Futures (WebSearch, CNBC/Yahoo live, early AM): **S&P +0.59%, Nasdaq-100 +0.39%** - rebound attempt after -3.2% week (2nd straight loss; AI-capex/rate jitters). Brent ~$83, WTI ~$77 (lower).
+- Today: Oracle earnings (AI-debt test - read-through to AI/IT names); White House inquiry committee on Fed Gov. Cook meets (headline risk). One source says Fed **hiked** 12-09 - single-source, UNVERIFIED.
+- Week (WebSearch, tentative): Empire + PPI Tue 12-15; retail sales / IP / flash PMIs / NAHB Wed 12-16; housing starts, Philly Fed, claims + ECB Thu 12-17; LEI, UMich final, **triple witching Fri 12-18**. GILD anito-cel PDUFA 12-23.
+
+### Overnight news - held / watchlist (Benzinga, 60h)
+- Held: HAS, MTD, PG, TYL, ALLE, V, SGOV, SPHY - no new items. No thesis breaks.
+- Watchlist: GILD ex-div 12-15 ($0.82); anito-cel Ph2 durable data (+, carried). ACN AI barometer (neutral). LLY Ph3 myelofibrosis plan (+, carried); Foundayo approval (+, carried). DIS Cameron exit (minor -, carried). ROP items = Roche mis-tags. Others: none.
+
+### Core trade ideas
+- Unchanged: no funded full-size entry for today (cash ~$684 above floor; SGOV $1.7k too small; SPHY/EDGX not funding sources) until owner authorizes Income trim to 15% (~$7.3k excess) or a stop frees cash.
+- If funded (re-check live > 50-day + quote rule): LLY (43), VLTO (13), ICE (41), BDX (31). Prefer defensive/low-beta; PANW/REGN extended; ACN/ROP/PANW exposed to Oracle AI read-through.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) binary-watch only.
+
+### Risk factors
+- Rebound may fade (Oracle print, PPI Tue, retail sales Wed, triple witching Fri); VIX unverified (~23 last); MTD/ALLE/TYL ~3.6-4.2% above -7% cut; Income 23.2% vs 15% cap (6th week) blocks redeployment - owner trim decision pending; SPHY ~2.7% above trail; cash at floor; SGOV stop expires 12-24 (renew by 12-23); Gemini outage wk 8 (script default model retired + quota); EOD email failing (SMTP unreachable).
+
+### Decision: HOLD
+- No new entries (unfunded; patience > activity). No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
