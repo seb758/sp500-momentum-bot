@@ -11100,3 +11100,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no trades. No "### Approved Trades (verified)" list today (pre-market HOLD, unfunded) -> no buys. Core 6/8 (0/8 wk), satellite 0/5 (0/5 wk).
 - Live 16:10 UTC: equity $89,074 (+0.07% vs last_equity). No hard-cut breaches - worst ALLE -4.35% ($184.62; cut $179.49, ~2.8% away; slipped from -3.31% at open, no news), MTD -3.38%, TYL -2.91%, PG -0.72%. No tightens (best HAS +5.06%). All 8 GTC trails live, none moved down. Benzinga (6h, held core): no items -> no thesis breaks; no Gemini call (no sharp unexplained move).
 - Pattern for Friday: ALLE is drifting back toward its -7% cut on no news (-4.35% today vs -3.34% at 12-11 close) - watch at 3pm.
+
+### 3 PM Session Note
+- HELD - no trades. No "### Approved Trades (verified)" list today -> no buys. Core 6/8 (0/8 wk), satellite 0/5 (0/5 wk).
+- Live 19:02 UTC: equity $88,761 (-0.54% vs 12-11 3pm). Risk sweep: no hard-cut breaches - worst ALLE -4.62% ($184.08; cut $179.49, ~2.5% away), TYL -4.03%, MTD -3.95%. No tightens (best HAS +4.44%). All 8 GTC trails live, none moved down; no satellite positions/catalysts. Benzinga (6h, held core): no items -> no thesis breaks.
+- Pattern for Friday: ALLE 5th weak session in 6 with no news, now ~2.5% from -7% cut; Income 23.3% vs 15% cap (wk 6) still blocks redeployment - owner trim decision outstanding.
+- Risky positions closed today: none.
