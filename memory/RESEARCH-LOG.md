@@ -11090,3 +11090,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - No new entries (unfunded; patience > activity). No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+### 9:30 AM Session Note
+- HELD - no trades. Pre-market plan HOLD (unfunded): cash $5,139 (5.76%) only ~$675 above 5% floor ($4,464); SGOV $1.7k too small; SPHY/EDGX not funding sources. Satellite: 0 tradeable names.
+- Live open (14:33 UTC): equity $89,286 (+0.31%). No hard-cut breaches - worst ALLE -3.31% (cut $179.49), MTD -3.12%, TYL -3.04%. No tightens (best HAS +5.74%). All 8 GTC trails live, none moved down.
+- Flag for Friday: Income 23.2% vs 15% cap (6th week) is now the binding constraint on core deployment (core 6/8, 0/8 wk) - owner trim decision still outstanding.
