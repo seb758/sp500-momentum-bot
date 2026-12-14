@@ -11095,3 +11095,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no trades. Pre-market plan HOLD (unfunded): cash $5,139 (5.76%) only ~$675 above 5% floor ($4,464); SGOV $1.7k too small; SPHY/EDGX not funding sources. Satellite: 0 tradeable names.
 - Live open (14:33 UTC): equity $89,286 (+0.31%). No hard-cut breaches - worst ALLE -3.31% (cut $179.49), MTD -3.12%, TYL -3.04%. No tightens (best HAS +5.74%). All 8 GTC trails live, none moved down.
 - Flag for Friday: Income 23.2% vs 15% cap (6th week) is now the binding constraint on core deployment (core 6/8, 0/8 wk) - owner trim decision still outstanding.
+
+### 11 AM Session Note
+- HELD - no trades. No "### Approved Trades (verified)" list today (pre-market HOLD, unfunded) -> no buys. Core 6/8 (0/8 wk), satellite 0/5 (0/5 wk).
+- Live 16:10 UTC: equity $89,074 (+0.07% vs last_equity). No hard-cut breaches - worst ALLE -4.35% ($184.62; cut $179.49, ~2.8% away; slipped from -3.31% at open, no news), MTD -3.38%, TYL -2.91%, PG -0.72%. No tightens (best HAS +5.06%). All 8 GTC trails live, none moved down. Benzinga (6h, held core): no items -> no thesis breaks; no Gemini call (no sharp unexplained move).
+- Pattern for Friday: ALLE is drifting back toward its -7% cut on no news (5 of last 6 sessions red) - watch at 3pm.
