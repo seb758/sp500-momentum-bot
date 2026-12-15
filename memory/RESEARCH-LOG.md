@@ -11106,3 +11106,41 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Live 19:02 UTC: equity $88,761 (-0.54% vs 12-11 3pm). Risk sweep: no hard-cut breaches - worst ALLE -4.62% ($184.08; cut $179.49, ~2.5% away), TYL -4.03%, MTD -3.95%. No tightens (best HAS +4.44%). All 8 GTC trails live, none moved down; no satellite positions/catalysts. Benzinga (6h, held core): no items -> no thesis breaks.
 - Pattern for Friday: ALLE 5th weak session in 6 with no news, now ~2.5% from -7% cut; Income 23.3% vs 15% cap (wk 6) still blocks redeployment - owner trim decision outstanding.
 - Risky positions closed today: none.
+
+## 2026-12-15 — Pre-market Research (Tuesday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-14; marks = 12-14 close (Alpaca pre-market quotes stale/wide 12-14 21:00 prints - not used).
+
+### Account
+- Equity: $88,597 (last_equity $88,536) | Cash: $5,139 (5.80%; floor 5% = $4,430) - ~$709 above floor.
+- Core: $62,807 (70.89%, 6/8; 0/8 wk) | Satellite: $0 (0%, 0/5; 0/5 wk) | Income: $20,652 (23.31% vs 15% cap, 6th week above): SGOV $1,708 (+0.04%), SPHY $18,943 (-5.27%).
+- Core vs entry (12-14 close): HAS $117.73 (+4.10%), V $430.00 (+0.07%), PG $173.20 (-0.84%), MTD $1,663.44 (-4.00%; cut $1,611.49, ~3.1% below), TYL $411.16 (-4.09%; cut $398.69, ~3.0% below), **ALLE $182.51 (-5.43%; cut $179.49, ~1.7% below - closest; 6th weak session in 7, no news)**. None breached.
+- Live GTC trailing stops (8, all "new", none moved down) - unchanged: HAS $108.75, ALLE $175.89, MTD $1,584.00, TYL $393.62, V $397.34, PG $157.73 (10%); SPHY $21.565 (5%; ~2.6% below $22.13), SGOV 16 sh $95.703 (5%, **exp 12-24**). SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired); one narrowed retry on gemini-3.5-flash-lite HTTP 429 quota exhausted (exit 4). No Gemini output used.
+- **Fallback = Benzinga feed (20h) + WebSearch (labelled).** **VIX = DATA GAP** (no 12-14 close found; last ~26 on 12-10, ~23.4 on 12-11, both single-source). Alpaca `bars` returned non-JSON for SPY/VIXY this run - not used.
+
+### Market Context
+- 12-14 close (WebSearch, multi-source, small discrepancies): **S&P -1.1% to -1.2% (~6,985-6,988)**, Nasdaq -1.2%, Dow -1.0% (~48,500). Early rebound faded; tech + banks led losses; only 3/11 sectors green.
+- Oracle FQ2 (after close 12-14): rev $22.1B beat, adj EPS $2.04 vs $1.89; OCI rev +146%; but FCF -$24.4B (capex ~$31B), RPO $638B vs $664B. Shares up AH.
+- Futures (WebSearch, ~4am ET snapshot, sources vary): **S&P ~+0.5%, Nasdaq-100 ~+0.7%, Dow ~+0.5%** on Oracle relief.
+- Today: **Nov PPI 8:30 ET** (consensus figures conflicting across sources - not recorded). Rest of week (carried, tentative): retail sales / IP / flash PMIs / NAHB Wed; Philly Fed, claims, ECB Thu; triple witching Fri 12-18; Micron earnings this week. GILD anito-cel PDUFA 12-23.
+- No major geopolitical event found.
+
+### Overnight news - held / watchlist (Benzinga, 20h)
+- Held: TYL named Leader in 2026 Gartner MQ cloud ERP for local gov (+). V Visa sponsorship/Padel program items (neutral). HAS item = Hays mis-tag. MTD, ALLE, PG, SGOV, SPHY: no items. No thesis breaks.
+- Watchlist: VLTO BMO PT $130->$140 (+). REGN positive Ph2 Ordspono in marginal zone lymphoma (+). LLY Wells PT adjusted (direction n/a). DIS Jefferies PT adjusted (n/a); Coppa Italia rights bid (neutral). LH Acclinate trial-recruitment collab (neutral). ACN cybersecurity report, ICE mortgage monitor (neutral). ROP item = Roche mis-tag; ADP item = Groupe ADP mis-tag. PANW, GILD, DLTR, BDX, GEHC: no items.
+
+### Core trade ideas
+- Unchanged: no funded full-size entry today (cash ~$709 above floor; SGOV $1.7k too small; SPHY/EDGX not funding sources) until owner authorizes Income trim to 15% (~$7.4k excess) or a stop frees cash.
+- If funded (re-check live > 50-day + quote rule): VLTO (13; BMO PT raise), LLY (43), ICE (41), BDX (31). Prefer defensive/low-beta; PANW/REGN extended.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) binary-watch only.
+
+### Risk factors
+- **ALLE ~1.7% above -7% hard cut** - a weak open could trigger the cut at 9:30 (market-open run must check first); MTD/TYL ~3% above cut. PPI 8:30 + Oracle AI-capex/FCF debate; 2 straight losing weeks + Mon -1.2%; VIX unverified (mid-20s last seen); triple witching Fri; Income 23.3% vs 15% cap (wk 6) blocks redeployment - owner trim decision pending; SPHY ~2.6% above trail; cash near floor; SGOV stop expires 12-24 (renew by 12-23); Gemini outage wk 8; EOD email failing (SMTP unreachable).
+
+### Decision: HOLD
+- No new entries (unfunded; patience > activity). No email (no held position below hard cut pre-market; no satellite catalyst resolved; no major geopolitical event found).
