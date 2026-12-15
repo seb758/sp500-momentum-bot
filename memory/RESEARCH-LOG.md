@@ -11144,3 +11144,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - No new entries (unfunded; patience > activity). No email (no held position below hard cut pre-market; no satellite catalyst resolved; no major geopolitical event found).
+
+### 9:30 AM Session Note
+- HELD - no trades. Pre-market plan HOLD (unfunded): cash $5,139 (5.83%) ~$729 above 5% floor ($4,410); no "### Approved Trades (verified)" list. Core 6/8 (0/8 wk), satellite 0/5 (0/5 wk).
+- Live open (14:31-14:33 UTC): equity $88,201 (-0.38% vs last_equity). No hard-cut breaches - **MTD -6.21% ($1,625.20; cut $1,611.49, ~0.8% away - closest, gapped from -4.0%; no Benzinga news)**, ALLE -5.75% ($181.91; cut $179.49, ~1.3% away), TYL -5.29% ($406.02; cut $398.69, ~1.8% away). Opening quotes wide (MTD $1,614/$1,635, ALLE $170/$193, TYL $385.75/$435.75) - feed artifact; marks used, not quotes. No tightens (best HAS +4.51%). All 8 GTC trails live, none moved down.
+- Midday must check MTD/ALLE/TYL -7% cuts first (3 names within 2%; PPI day). Cut frees ~$10k cash -> enables a funded entry from the if-funded list (VLTO/LLY/ICE/BDX).
