@@ -11155,3 +11155,10 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Live 16:10 UTC: equity $87,963 (-0.65% vs last_equity). No hard-cut breaches but 2 names within ~0.6%: **ALLE -6.49% ($180.48; cut $179.49, bid $180.39)**, **MTD -6.26% ($1,624.28; cut $1,611.49, bid $1,622.75)**; TYL -5.53% ($405; cut $398.69, ~1.6% away). V -1.56% (from +0.07%), PG -1.11%. No tightens (best HAS +4.70%). All 8 GTC trails live, none moved down. Benzinga (6h, held core): TYL Nebraska contract renewal (+), HAS AI-studio exec move, V Tap-to-Phone 1B txns / GIDX collab (neutral); ALLE/MTD/PG no items -> no thesis breaks; no Gemini call (broad PPI-day weakness, not idiosyncratic).
 - 3pm must check ALLE/MTD -7% cuts FIRST (both <0.6% away); a cut frees ~$10k cash -> funded entry possible from if-funded list (VLTO/LLY/ICE/BDX) only via next approved list.
 - Pattern for Friday: 3 of 6 core names (ALLE/MTD/TYL) clustered at -5.5% to -6.5% - entry-timing/sector-cluster issue (industrials/tools) for review.
+
+### 3 PM Session Note
+- CLOSED ALLE (core) at the -7% hard cut: 56 @ $179.18 (-$773.92, -7.16%); its last print of $179.28 was below the $179.49 cut. Trail cancelled first, then the position was closed at market. Goldman raised its PT to $216 today, but price-rule cuts override analyst news. No buys because there was no Approved Trades (verified) list.
+- Held MTD (-6.48%, ~0.6% above cut) and TYL (-6.11%, ~1.0% above cut): not breached and no thesis break (TYL Nebraska renewal +). 9:30 tomorrow must check both cuts FIRST. No tightens (best HAS +3.96%). All 7 trails live, none moved down.
+- Cash is now $15.2k (17.3%), but there is no Income sweep (23.6% vs 15% cap). A funded core entry from the if-funded list (VLTO/LLY/ICE/BDX) is now possible but needs tomorrow's pre-market Approved Trades (verified) list.
+- Pattern for Friday: 2nd core loss in 4 sessions (CRL -0.94%, ALLE -7.16%); ALLE/MTD/TYL industrials/tools cluster all entered mid-Nov and bled together. Review entry timing and sector concentration.
+- Risky positions closed today: ALLE.

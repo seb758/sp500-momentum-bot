@@ -4283,3 +4283,22 @@ Core now 6/8 positions, 1 trade this week. Cash $5,139 (5.75%) > 5% floor ($4,47
 | SPHY | income | 856 | $23.36 | $22.15 | -0.05% | -$1,035.76 (-5.18%) | 5% trailing ($21.565) |
 
 **Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today (pre-market HOLD, unfunded). HELD all day. Core 6/8 positions, 0/8 trades this week; satellite 0/5, 0/5. The futures rebound faded into a mild down day. Risk sweep found no hard-cut breaches. Worst is ALLE -4.62% (cut $179.49, ~2.5% away, the closest cut; drifting lower on no news), then TYL -4.03% and MTD -3.95%. No tightens (no winner >= +15%; best HAS +4.44%). All positions carry live GTC trailing stops, none moved down. Benzinga showed no held-name news, so no thesis breaks. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: Cash 5.79% (near floor); Core 70.9% (below 85%); Income 23.29% vs 15% cap (wk 6, owner trim pending); SPHY -5.18% (stop ~2.6% away); SGOV stop order expires 12-24 (renew by 12-23); Gemini outage (wk 8); PPI Tue, retail sales Wed, triple witching Fri. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 11th day running).
+
+### 2026-12-15 — SELL ALLE (core) — -7% hard cut (3pm risk sweep)
+Shares: 56 | Exit: $179.18 (market, filled 19:01:46 UTC; order 3da84e6d; 10% trail b8afa88e cancelled first) | Realized P&L: -$773.92 (-7.16%) vs $193.00 entry | Reason: last print $179.28 below -7% hard cut ($179.49) at the 3pm sweep; 7th weak session in 8 on broad tape weakness (SPY ~$692). Rule-based cut despite Goldman PT $206->$216 today (no thesis break, price rule only). Core now 5/8 positions; 0/8 buys this week; cash $15,173 (17.33%). No Income sweep (Income 23.6% > 15% cap).
+
+## Dec 15 — 3pm Snapshot (Day 116, Tuesday)
+**Portfolio:** $87,541.14 | **Cash:** $15,173.11 (17.33%) | **Day P&L:** -$1,219.99 (-1.37%, vs Dec 14 3pm) | **Phase P&L:** -$12,458.86 (-12.46%)
+**Core exposure:** $51,716.21 (59.08% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,651.83 (23.59% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| HAS | core | 95 | $113.10 | $117.57 | -0.14% | +$424.91 (+3.96%) | 10% trailing ($108.75) |
+| MTD | core | 6 | $1,732.79 | $1,620.51 | -2.58% | -$673.68 (-6.48%) | 10% trailing ($1,584.00) |
+| TYL | core | 25 | $428.70 | $402.52 | -2.10% | -$654.50 (-6.11%) | 10% trailing ($393.62) |
+| V | core | 25 | $429.72 | $418.26 | -2.43% | -$286.41 (-2.67%) | 10% trailing ($397.34) |
+| PG | core | 60 | $174.67 | $171.74 | -0.57% | -$175.98 (-1.68%) | 10% trailing ($157.73) |
+| SGOV | income | 16.989473856 | $100.52 | $100.565 | +0.01% | +$0.76 (+0.05%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.13 | 0.00% | -$1,052.88 (-5.27%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today (pre-market HOLD, unfunded). Risk sweep closed ALLE (core) at the -7% hard cut: sold 56 @ $179.18 (-$773.92, -7.16%) after its last print ($179.28) fell through the $179.49 cut. Core is now 5/8 positions, 0/8 buys this week; satellite 0/5, 0/5. Broad down day (SPY ~$692, PPI day; Oracle relief faded). MTD -6.48% (cut $1,611.49, ~0.6% away) and TYL -6.11% (cut $398.69, ~1.0% away) are not breached, so they are held, but both are at risk on a weak open tomorrow. V fell -2.4% on no news. No thesis breaks: Benzinga shows TYL Nebraska renewal (+), HAS/V neutral items, nothing on MTD/PG. No tightens (best HAS +3.96%). All remaining positions carry live GTC trailing stops, none moved down. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: cash 17.33% idle after the ALLE exit (no sweep, Income 23.59% vs 15% cap, wk 6); Core 59.1% (below 85%; combined deployment <60%, Patience-rule malfunction threshold); SPHY -5.27% (stop ~2.6% away); SGOV stop order expires 12-24 (renew by 12-23); Gemini outage (wk 8). Trades today: ALLE sell (core, hard cut). Risky positions closed: ALLE. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 12th day running).
