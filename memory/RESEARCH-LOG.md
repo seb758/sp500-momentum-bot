@@ -11213,3 +11213,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: TRADE (conditional) - cut MTD/TYL at open if still below cut; 1 core entry (LH), else HOLD
 - Email FAILED (curl 7: smtp.gmail.com:465 unreachable, 13th day) - urgent alert (held positions below hard cut) sent via routine push notification instead.
+
+### 9:30 AM Session Note
+- Cut MTD (6 @ $1,594.66, -7.97%) and TYL (25 @ $394.66, -7.94%) (core) at the -7% hard cut. Both opened still below cut. Realized -$1,679.76. Gap-through slippage (~1% beyond cut) because the 12-15 3pm sweep could not act on the closing move.
+- Bought LH (core) 26 @ $373.40 (limit; IEX open quote 6.6% wide = feed artifact, tightened to 0.41% by 9:40). 10% trail live at $335.40. All conditions met: above 50-day, SPY $692 > $688.57, Barclays PT raise. Core 4/8 positions, 1/8 buys this week.
+- Deployment is now ~47% Core + 0% Satellite, below the 60% Patience-rule threshold, with cash 28.7% idle. Income at 23.7% is over its 15% cap, so no sweep is possible. Midday/3pm should look at ICE/VLTO (alternates) for a 2nd entry. Flag for Friday: 3 core hard cuts in 2 days (ALLE, MTD, TYL), all slow bleeds with no news, in a tape where SPY is ~7% below its 50-day. Consider whether entries need a market-regime filter.
+- Data: Alpaca 1Min bars for the current day are 403 (SIP recency restriction). FMP quote 402s on LH. The IEX quote was the only live price source.
