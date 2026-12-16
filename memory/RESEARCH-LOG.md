@@ -11225,3 +11225,10 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Live 16:10 UTC: equity $87,313 (+0.18% vs last_equity); SPY $688.46 (flat vs $688.57 ref). No hard-cut breaches: V -2.15% (worst; cut $399.64, ~5% away), PG -1.06%, LH +1.27%, HAS +3.12%. No tightens (best HAS +3.1%). All 4 core trails + SPHY/SGOV trails live, none moved down (LH trail hwm $379.11 -> stop $341.20).
 - Benzinga (6h, held): LH Barclays PT $400 (+), PG Piper positive / Jefferies PT $196 (+), V comic (neutral), HAS none -> no thesis breaks; no Gemini call.
 - Cash $24.9k (28.5%) idle; Core ~47.9% + Sat 0% < 60% Patience threshold; Income 23.6% vs 15% cap (wk 6). A 2nd core entry needs tomorrow's pre-market approved list.
+
+### 3 PM Session Note
+- HELD - no buys: approved list = LH only, filled at 9:30 (trail live, hwm $381.67 -> stop $343.50). ICE/VLTO alternates not approved -> not tradeable. Core 4/8 (1/8 wk), satellite 0/5 (0/5 wk).
+- Risk sweep (19:01 UTC, SPY $696.75, +1.2% vs $688.57): no hard-cut breaches - V -2.23% (worst; cut $399.64, ~4.9% away), PG -0.64%, LH +1.83%, HAS +4.04%. All 4 core + SPHY/SGOV trails live, none moved down. No tightens (best HAS +4.0% < +15%). Benzinga (5h): LH Barclays PT $400 (+), PG Piper positive (+) -> no thesis breaks. No satellite positions/catalysts.
+- Pattern for Friday: bounce day after 3 gap-through hard cuts (ALLE/MTD/TYL) - slow-bleed names cut at the lows in a sub-50-day tape; evaluate a market-regime filter (SPY vs 50-day) for entry sizing. Cash 28.5% idle; Income 23.6% vs 15% cap blocks sweep -> owner trim decision still pending (wk 6).
+- Risky positions closed today: MTD, TYL (core, at 9:30 hard cut); none at 3pm.
+

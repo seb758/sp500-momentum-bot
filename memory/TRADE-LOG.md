@@ -4313,3 +4313,18 @@ Shares: 25 | Exit: $394.66 (market, filled 14:34:01 UTC; order 8e269a49; 10% tra
 Shares: 26 | Entry: $373.40 (day limit $374.50, filled 14:41:18 UTC; order 63484a75) | Stop: 10% trailing GTC ($335.40, hwm $372.67; order 910b860d, placed ~1 min after fill) | Target: $448.08 (+20%) | R:R: 2:1 (vs 10% trail)
 Thesis: 12-16 Approved Trades (verified), research-outage rule entry. Core watchlist rank 12; live ~$373 > 50-day $355.14 (+5.1%); rel 3M +29.3% / 6M +47.2%; Q3 FCF $412M vs $281M (carried); no Sell (carried); Barclays PT $380->$400 (Benzinga 14:32 UTC). Defensive Health Care services, low beta, in a risk-off tape. SPY ~$692 at entry (above $688.57 ref, condition met). Quote verdict: feed artifact (S&P 500, dv20 $253M; opening polls 351.50/375.51 = 6.6% wide, later 373.07/374.60 = 0.41%), so limit used instead of market.
 Core now 4/8 positions, 1/8 buys this week. Cash $24,899 (28.65%) > 5% floor ($4,345). Equity $86,896. No Income sweep (Income ~23.7% > 15% cap).
+
+## Dec 16 — 3pm Snapshot (Day 117, Wednesday)
+**Portfolio:** $87,510.94 | **Cash:** $24,898.97 (28.45%) | **Day P&L:** -$30.20 (-0.03%, vs Dec 15 3pm) | **Phase P&L:** -$12,489.06 (-12.49%)
+**Core exposure:** $41,981.40 (47.97% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,630.57 (23.57% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| HAS | core | 95 | $113.10 | $117.67 | +1.33% | +$434.41 (+4.04%) | 10% trailing ($108.75) |
+| LH | core | 26 | $373.40 | $380.25 | +1.66% | +$178.10 (+1.83%) | 10% trailing ($343.50) |
+| PG | core | 60 | $174.67 | $173.55 | +0.99% | -$67.38 (-0.64%) | 10% trailing ($157.73) |
+| V | core | 25 | $429.72 | $420.13 | +0.74% | -$239.75 (-2.23%) | 10% trailing ($397.34) |
+| SGOV | income | 16.989473856 | $100.52 | $100.5737 | +0.00% | +$0.91 (+0.05%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.105 | -0.16% | -$1,074.28 (-5.37%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys - the only approved name (LH, core) filled at 9:30 and its 10% trail is live (hwm $381.67). MTD and TYL (core) were cut at the open at the -7% hard cut after closing through it on 12-15 (realized -$1,679.76 combined, ~1% gap-through slippage). Core 4/8 positions, 1/8 trades this week; satellite 0/5, 0/5. Bounce day (SPY ~$696.75, +1.2%). Risk sweep found no hard-cut breaches: worst V -2.23% (cut $399.64, ~4.9% away), then PG -0.64%. No tightens (best HAS +4.04%). All positions carry live GTC trailing stops, none moved down. Benzinga: LH Barclays PT $400 (+), PG Piper positive (+); no thesis breaks. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: cash 28.45% idle (Income 23.57% vs 15% cap blocks sweep, wk 6, owner trim pending); Core 48.0% + Sat 0% < 60% Patience-rule malfunction threshold; SPHY -5.37% (stop ~2.4% away); SGOV stop order expires 12-24 (renew by 12-23); Gemini outage (wk 8); triple witching Fri. Trades today: MTD sell, TYL sell (hard cuts), LH buy (all core). Risky positions closed: MTD, TYL (9:30). EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 13th day running).
