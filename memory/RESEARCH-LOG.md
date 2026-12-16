@@ -11219,3 +11219,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Bought LH (core) 26 @ $373.40 (limit; IEX open quote 6.6% wide = feed artifact, tightened to 0.41% by 9:40). 10% trail live at $335.40. All conditions met: above 50-day, SPY $692 > $688.57, Barclays PT raise. Core 4/8 positions, 1/8 buys this week.
 - Deployment is now ~47% Core + 0% Satellite, below the 60% Patience-rule threshold, with cash 28.7% idle. Income at 23.7% is over its 15% cap, so no sweep is possible. Midday/3pm should look at ICE/VLTO (alternates) for a 2nd entry. Flag for Friday: 3 core hard cuts in 2 days (ALLE, MTD, TYL), all slow bleeds with no news, in a tape where SPY is ~7% below its 50-day. Consider whether entries need a market-regime filter.
 - Data: Alpaca 1Min bars for the current day are 403 (SIP recency restriction). FMP quote 402s on LH. The IEX quote was the only live price source.
+
+### 11 AM Session Note
+- HELD - no trades. Approved list = LH only, already filled at 9:30 -> no buys. ICE/VLTO alternates are not on the approved list, so they are not tradeable this window. Core 4/8 (1/8 wk), satellite 0/5 (0/5 wk).
+- Live 16:10 UTC: equity $87,313 (+0.18% vs last_equity); SPY $688.46 (flat vs $688.57 ref). No hard-cut breaches: V -2.15% (worst; cut $399.64, ~5% away), PG -1.06%, LH +1.27%, HAS +3.12%. No tightens (best HAS +3.1%). All 4 core trails + SPHY/SGOV trails live, none moved down (LH trail hwm $379.11 -> stop $341.20).
+- Benzinga (6h, held): LH Barclays PT $400 (+), PG Piper positive / Jefferies PT $196 (+), V comic (neutral), HAS none -> no thesis breaks; no Gemini call.
+- Cash $24.9k (28.5%) idle; Core ~47.9% + Sat 0% < 60% Patience threshold; Income 23.6% vs 15% cap (wk 6). A 2nd core entry needs tomorrow's pre-market approved list.
