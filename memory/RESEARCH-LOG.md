@@ -11162,3 +11162,54 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Cash is now $15.2k (17.3%), but there is no Income sweep (23.6% vs 15% cap). A funded core entry from the if-funded list (VLTO/LLY/ICE/BDX) is now possible but needs tomorrow's pre-market Approved Trades (verified) list.
 - Pattern for Friday: 2nd core loss in 4 sessions (CRL -0.94%, ALLE -7.16%); ALLE/MTD/TYL industrials/tools cluster all entered mid-Nov and bled together. Review entry timing and sector concentration.
 - Risky positions closed today: ALLE.
+
+## 2026-12-16 — Pre-market Research (Wednesday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-15; marks = 12-15 close (Alpaca latest quotes stale 12-15 21:00 wide prints - not used). TYL/HAS position marks show after-hours prints ($400 / $115.07).
+
+### Account
+- Equity: $87,102 (last_equity $87,159) | Cash: $15,173 (17.42%; floor 5% = $4,355) - ~$10.8k above floor.
+- Core: $51,269 (58.86%, 5/8; 0/8 wk) | Satellite: $0 (0%, 0/5; 0/5 wk) | Income: $20,661 (23.72% vs 15% cap, 6th week above): SGOV $1,709 (+0.06%), SPHY $18,952 (-5.22%).
+- Combined Core+Satellite 58.9% < 60% (Patience-rule malfunction threshold).
+- Core vs entry (12-15 close): HAS $116.12 (+2.67%), V $417.06 (-2.95%; cut $399.64, ~4.2% below), PG $171.84 (-1.62%), **MTD $1,599.99 (-7.66%; BELOW -7% cut $1,611.49 - closed through it after the 3pm sweep; -3.81% day, no news)**, **TYL $398.28 (-7.10%; BELOW cut $398.69 at close; AH print $400 = -6.70%)**.
+- Live GTC trailing stops (7, all "new", none moved down): HAS $108.75, MTD $1,584.00 (~1.0% below close), TYL $393.62 (~1.2% below), V $397.34, PG $157.73 (10%); SPHY $21.565 (5%; ~2.6% below $22.14), SGOV 16 sh $95.703 (5%, **exp 12-24**). SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired); one narrowed retry on gemini-3.5-flash-lite HTTP 429 quota exhausted (exit 4). No Gemini output used.
+- **Fallback = Benzinga feed (20h) + WebSearch (labelled).** **VIX = DATA GAP** (no 12-15 close found; last seen ~26 on 12-10, single-source). Retail-sales consensus not found - not recorded.
+
+### Market Context
+- 12-15 close (WebSearch; matches Alpaca SPY bar $688.57, -1.27%): **S&P -1.3% to 6,893**, Nasdaq Comp -0.87%. S&P ~+0.7% YTD (near losing 2026 gains). SPY now -7.7% below its 50-day ($745.75).
+- Futures (WebSearch, 1-5am ET, varies by timestamp): **S&P +0.5% to +0.8%, Nasdaq-100 +1.0% to +1.1%** - chip-led bounce.
+- Fed: 25bp hike (2nd this year), more projected for 2027 - now 2 sources (was single-source 12-14).
+- Today: **Nov retail sales 8:30 ET**; IP / flash PMIs / NAHB (carried, tentative). Thu: Philly Fed, claims, ECB; **Fri 12-18 triple witching**. GILD anito-cel PDUFA 12-23.
+- No major geopolitical event found.
+
+### Overnight news - held / watchlist (Benzinga, 20h)
+- Held: HAS Monopoly lottery 20-yr partnership (neutral; Hays mis-tag also). PG GC elected to BBB board (neutral). V Marvel scam-safety comic (neutral). **MTD, TYL: no items - -3.8%/-3.1% drops are tape/sector, no thesis-break news.** SGOV/SPHY: none.
+- Watchlist: LLY MS PT $1,596->$1,795 (+); Hims distribution (+); 340B suit amended (minor -). DIS BofA PT $135->$195 Buy (+). ICE Deutsche PT $192->$203 (+). GILD MS PT $183->$198 (+). REGN MS PT $855->$897 (+). ACN GSX tender done, Indigo acq (neutral). PANW items neutral. BDX Europe president hire (neutral). ROP = Roche mis-tag. LH, VLTO, ADP, DLTR, GEHC: none.
+
+### 50-day check (Alpaca bars, 12-15 close)
+- Above: PANW +16.2% / REGN +11.6% (extended), DIS +9.5%, LH +5.3%, DLTR +4.8%, PG +3.8% (held), ICE +3.5%, HAS +3.3% (held), VLTO +1.9%, V +0.7% (held), TYL +0.6% (held), LLY +0.4%, ADP +0.1%.
+- Below: GILD -6.0%, ACN -4.4%, MTD -4.4% (held), GEHC -1.9%, BDX -0.5%, ROP -0.3% -> ineligible today.
+
+### Core trade ideas
+- **First: market-open must close MTD and TYL (core) at the -7% hard cut if live marks are below cut ($1,611.49 / $398.69)** - both closed through it. Frees ~$19.6k.
+- Deployment 58.9% < 60% + $10.8k cash above floor -> research-outage rule applies. Risk-off tape (SPY -7.7% below 50-day, Fed hike) -> ONE defensive, non-AI entry, mid-size.
+- **LH (core, rank 12):** +5.3% above 50-day ($355.14), held up best on 12-15 (-0.34% vs SPY -1.27%), rel 3M +29.3% / 6M +47.2%, Q3 FCF $412M vs $281M (carried), no Sell (carried). Health Care services, low beta.
+- Alternates (only if LH fails conditions): ICE (+3.5%; Deutsche PT raise; "reverify before entry" -> WebSearch rating check first), VLTO (+1.9%). Skip REGN/PANW (extended), DLTR (rating unverified), LLY/ADP (on 50-day).
+
+### Approved Trades (verified)
+| Ticker | Sleeve | Side | Qty | Ref px (12-15 close) | Est. cost | % equity | Conditions at execution |
+|---|---|---|---|---|---|---|---|
+| LH | core | buy | 26 | $374.04 | ~$9,725 | 11.2% | Live px > 50-day $355.14; SPY not down >1.5% from $688.57 at entry time; quote rule (limit at mid if wide); post-trade cash >= 5% floor ($4,355) - est. $5,448 (6.3%) before cut proceeds; place 10% GTC trail on fill |
+- Gate: core <=6/8 after fill (4/8 if MTD/TYL cut first), 1/8 wk; 11.2% <= 25%; stock; on watchlist; cash covers without SGOV sale. Only ONE core entry today.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) binary-watch only.
+
+### Risk factors
+- **MTD/TYL closed below -7% hard cut** (cut at open; gap could also fill trails at $1,584/$393.62). V ~4.2% above cut. SPY -7.7% below 50-day, Fed hiking, S&P near flat YTD; retail sales today; triple witching Fri; VIX unverified (mid-20s last). Income 23.7% vs 15% cap (wk 6) - owner trim decision pending; SPHY ~2.6% above trail; SGOV stop expires 12-24 (renew by 12-23); Gemini outage wk 8; EOD email failing (SMTP unreachable).
+
+### Decision: TRADE (conditional) - cut MTD/TYL at open if still below cut; 1 core entry (LH), else HOLD
+- Email FAILED (curl 7: smtp.gmail.com:465 unreachable, 13th day) - urgent alert (held positions below hard cut) sent via routine push notification instead.
