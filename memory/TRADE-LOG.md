@@ -4333,3 +4333,19 @@ Core now 4/8 positions, 1/8 buys this week. Cash $24,899 (28.65%) > 5% floor ($4
 Shares: 75 | Entry: $113.93 (day limit $113.96, filled 14:40:49 UTC; order 81f2e3f3; first limit $113.85 afcfff80 unfilled, cancelled) | Stop: 10% trailing GTC ($102.47, hwm $113.86; order 4b5c49e9, placed ~2 min after fill) | Target: $136.72 (+20%) | R:R: 2:1 (vs 10% trail)
 Thesis: 12-17 Approved Trades (verified), research-outage rule entry. Core watchlist rank 13; live ~$113.9 > 50-day $111.88 (+1.8%); rel 3M +30.7% / 6M +44.4%; Q3 FCF $304M +18% YoY (carried); no Sell (carried); BNP Paribas PT $130->$145 (Benzinga 14:32 UTC). Industrials - diversifies Health Care/Staples-heavy book. SPY ~$706-708 at entry (above $696.15 ref, condition met). Quote verdict: feed artifact (S&P 500, dv20 $252M; opening polls 106.59/120.96 = 12.6% wide, intermittent tight prints 113.59/114.08 = 0.43%), so limit at best observed mid used instead of market.
 Core now 5/8 positions, 2/8 buys this week. Cash $16,354 (18.71%) > 5% floor ($4,370). Equity $87,396. No Income sweep (Income ~23.6% > 15% cap).
+
+## Dec 17 — 3pm Snapshot (Day 118, Thursday)
+**Portfolio:** $87,390.31 | **Cash:** $16,353.80 (18.71%) | **Day P&L:** -$120.63 (-0.14%, vs Dec 16 3pm) | **Phase P&L:** -$12,609.69 (-12.61%)
+**Core exposure:** $50,350.11 (57.62% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,686.41 (23.67% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| HAS | core | 95 | $113.10 | $115.615 | -1.94% | +$239.19 (+2.23%) | 10% trailing ($108.75) |
+| LH | core | 26 | $373.40 | $381.23 | +0.40% | +$203.58 (+2.10%) | 10% trailing ($343.58) |
+| PG | core | 60 | $174.67 | $171.57 | -0.70% | -$186.18 (-1.78%) | 10% trailing ($157.73) |
+| V | core | 25 | $429.72 | $421.615 | +0.63% | -$202.63 (-1.89%) | 10% trailing ($397.34) |
+| VLTO | core | 75 | $113.93 | $114.935 | +0.29% | +$75.38 (+0.88%) | 10% trailing ($103.76) |
+| SGOV | income | 16.989473856 | $100.52 | $100.585 | +0.00% | +$1.10 (+0.06%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.17 | +0.14% | -$1,018.64 (-5.09%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys - the only approved name (VLTO, core) filled at 9:30 and its 10% trail is live (hwm $115.29); ICE alternate not used. Core 5/8 positions, 2/8 trades this week; satellite 0/5, 0/5. Strong up tape (SPY ~$716, +2.9% vs 12-16 ref, 3rd up session) but book lagged: HAS -1.94% on no news, PG -0.70%. Risk sweep found no hard-cut breaches: worst V -1.89% (cut $399.64, ~5.2% away), PG -1.78% (cut $162.45, ~5.3% away). No tightens (best HAS +2.23%). All positions carry live GTC trailing stops, none moved down. Benzinga: VLTO BNP PT $145 (+), PG donation (neutral); no thesis breaks. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: cash 18.71% idle (Income 23.67% vs 15% cap blocks sweep, wk 6, owner trim pending); Core 57.6% + Sat 0% < 60% Patience-rule threshold; SPHY -5.09% (stop ~2.7% away); SGOV stop order expires 12-24 (renew by 12-23); Gemini outage (wk 8); MU earnings tonight, triple witching Fri. Trades today: VLTO buy (core). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 14th day running).
