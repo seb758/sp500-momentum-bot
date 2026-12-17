@@ -11232,3 +11232,56 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Pattern for Friday: bounce day after 3 gap-through hard cuts (ALLE/MTD/TYL) - slow-bleed names cut at the lows in a sub-50-day tape; evaluate a market-regime filter (SPY vs 50-day) for entry sizing. Cash 28.5% idle; Income 23.6% vs 15% cap blocks sweep -> owner trim decision still pending (wk 6).
 - Risky positions closed today: MTD, TYL (core, at 9:30 hard cut); none at 3pm.
 
+
+## 2026-12-17 — Pre-market Research (Thursday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-16; marks = 12-16 close.
+
+### Account
+- Equity: $87,447 (last_equity $87,473) | Cash: $24,899 (28.47%; floor 5% = $4,372) - ~$20.5k above floor.
+- Core: $41,887 (47.90%, 4/8; 1/8 wk) | Satellite: $0 (0%, 0/5; 0/5 wk) | Income: $20,661 (23.63% vs 15% cap, 6th week above): SGOV $1,709 (+0.06%), SPHY $18,952 (-5.22%).
+- Combined Core+Satellite 47.9% < 60% (Patience-rule malfunction threshold).
+- Core vs entry (12-16 close): HAS $118.45 (+4.73%), LH $379.70 (+1.69%), PG $171.45 (-1.85%; cut $162.45), V $419.02 (-2.49%; cut $399.64, ~4.6% below). No hard-cut breaches; no tightens (best HAS +4.7% < +15%).
+- Live GTC trailing stops (6, all "new", none moved down): HAS $108.75, LH $343.50, PG $157.73, V $397.34 (10%); SPHY $21.565 (5%; ~2.6% below $22.14), SGOV 16 sh $95.703 (5%, **exp 12-24 - renew by 12-23**). SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired for new users); one narrowed retry on gemini-3.5-flash-lite HTTP 429 quota exhausted (exit 4). No Gemini output used.
+- **Fallback = Benzinga feed (20h) + WebSearch (labelled).** Futures figures vary by timestamp across sources (ranges given). ACN FQ1'27 results flagged released by Benzinga (11:01 UTC) but no figures visible - **DATA GAP**, not recorded.
+
+### Market Context
+- 12-16 close (WebSearch; matches Alpaca SPY bar $696.15, +1.10%): **S&P +1.17% to 6,974**, Nasdaq Comp +1.48%, Dow +0.43% (snapped 5-day losing streak). Chip-led rebound (Trump/Xi chip-sales reports). S&P ~10.8% below 10-06 record. SPY -6.4% below its 50-day ($744.09).
+- **VIX 23.77 close (-6.4%)** (WebSearch, majority of sources; one outlier 23.48). 10Y 4.895%.
+- Futures (WebSearch, overnight-~6am ET): **S&P +0.7% to +0.9%, Nasdaq-100 +1.1% to +1.4%** - 2nd day of tech-led bounce (one outlier source shows S&P +1.5%, not relied on).
+- 12-16 data: Nov retail sales flat 0.0% m/m (in line); Dec flash PMIs missed.
+- Today: **ACN FQ1 earnings (pre-mkt)**, **MU earnings after close**, Lutnick hearing; Philly Fed / claims / ECB (carried, tentative). **Fri 12-18 triple witching.** GILD anito-cel PDUFA 12-23.
+- No major geopolitical event found.
+
+### Overnight news - held / watchlist (Benzinga, 20h)
+- Held: PG to acquire DRMTLGY skincare (neutral/minor +). V Bitget/Reap card, Visa Direct report (neutral). HAS philanthropy release (neutral; Hays mis-tag again). LH, SGOV, SPHY: none. **No thesis breaks.**
+- Watchlist: PANW JPM PT $415->$493 (+), Constellation vendor of year (+). ACN results out today (figures not seen); RBC expected in-line + FY27 guide reaffirm. ROP subsidiary product/partner releases (neutral). GILD Hepcludex Canada pCPA deal (minor +). DIS #1 licensor (neutral). REGN, VLTO, ADP, DLTR, BDX, GEHC, ICE, LLY: none.
+
+### 50-day check (Alpaca bars, 12-16 close)
+- Above: PANW +20.1% / REGN +12.2% (extended), DLTR +7.5%, LH +6.5% (held), DIS +6.1%, HAS +4.4% (held), PG +4.1% (held), VLTO +2.4%, ICE +2.2%, ADP +1.2%, BDX +1.0%, V +0.9% (held).
+- Below: ACN -7.5% (-3.0% day pre-earnings), GILD -5.7%, LLY -1.0%, ROP -0.9%, GEHC -0.6% -> ineligible today.
+
+### Core trade ideas
+- Deployment 47.9% < 60% + $20.5k cash above floor (Income over cap blocks sweep). Tape improving (2-day bounce, VIX <24) but SPY still -6.4% below 50-day and 3 recent gap-through hard cuts -> ONE defensive, non-AI entry, ~10% size.
+- **VLTO (core, rank 13):** +2.4% above 50-day ($111.88), +0.87% on 12-16, rel 3M +30.7% / 6M +44.4%, Q3 FCF $304M +18% YoY (carried), no Sell (carried). Industrials (diversifies from Health Care/Staples-heavy book).
+- Alternate (only if VLTO fails a condition): **ICE** (+2.2% above 50-day; 9M adj FCF +16% WebSearch-verified 12-11; Deutsche PT $192->$203 12-15 = no Sell). Weaker on 12-16 (-1.07% on up day).
+- Skip: PANW/REGN (extended), DLTR (rating unverified, +7.5%), DIS (-2.7% day), ADP/BDX/V-adjacent (barely above 50-day), ACN (below 50-day + earnings today).
+
+### Approved Trades (verified)
+| Ticker | Sleeve | Side | Qty | Ref px (12-16 close) | Est. cost | % equity | Conditions at execution |
+|---|---|---|---|---|---|---|---|
+| VLTO | core | buy | 75 | $114.60 | ~$8,595 | 9.8% | Live px > 50-day $111.88; SPY not down >1.5% from $696.15 at entry; quote rule (limit at mid if wide); post-trade cash >= 5% floor ($4,372) - est. $16,304 (18.6%); place 10% GTC trail on fill |
+| ICE | core | buy | 50 | $173.59 | ~$8,680 | 9.9% | **Alternate - only if VLTO fails a condition.** Live px > 50-day $169.93; same SPY/quote/cash rules; 10% GTC trail on fill |
+- Gate: core <=5/8 after fill, 2/8 wk; <=9.9% <= 25%; stock; on watchlist; cash covers without SGOV sale. Only ONE core entry today.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) binary-watch only.
+
+### Risk factors
+- SPY -6.4% below 50-day, Fed hiking, VIX ~24; MU earnings tonight (AI/semis swing - book has 0 semis); triple witching Fri. V ~4.6% above cut. Income 23.6% vs 15% cap (wk 6) - owner trim decision pending; SPHY -5.2%, ~2.6% above trail; SGOV stop expires 12-24 (renew by 12-23); Gemini outage wk 8; EOD email failing (SMTP unreachable).
+
+### Decision: TRADE (conditional) - 1 core entry (VLTO, else ICE alternate), else HOLD
+- No urgent condition (no hard-cut breach, no satellite positions, no geopolitical event) -> no email.
