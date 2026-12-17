@@ -11285,3 +11285,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: TRADE (conditional) - 1 core entry (VLTO, else ICE alternate), else HOLD
 - No urgent condition (no hard-cut breach, no satellite positions, no geopolitical event) -> no email.
+
+### 9:30 AM Session Note
+- Bought VLTO (core) 75 @ $113.93 (limit; IEX open quote 12.6% wide = feed artifact, S&P 500 dv20 $252M; intermittent 0.43% prints set mid). 10% trail live at $102.47. All conditions met: $113.9 > 50-day $111.88, SPY ~$707 > $696.15, BNP PT $130->$145 (+). ICE alternate not used. Core 5/8 positions, 2/8 buys this week; satellite 0/5, 0/5.
+- No hard-cut breaches at open: V -2.84% (worst; cut $399.64), PG -1.92%. All 5 core + SPHY/SGOV trails live, none moved down. Benzinga: PG Piper upgrade to Overweight (+); V/PG neutral items; no thesis breaks.
+- Deployment ~57.7% Core + 0% Sat, still < 60% Patience threshold; cash 18.7% idle (Income 23.6% vs 15% cap blocks sweep, owner trim pending). Data: `account` no longer returns daytrade_count/pattern_day_trader (null) - equity >$25k so PDT moot, but flag wrapper/API change for Friday.
