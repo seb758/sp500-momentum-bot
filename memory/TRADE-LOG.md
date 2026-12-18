@@ -4357,3 +4357,19 @@ Core now 6/8 positions, 3/8 buys this week. Cash $7,616 (8.75%) > 5% floor ($4,3
 
 ### 2026-12-18 — SELL HAS (core) — 10% trailing stop hit
 Shares: 95 | Exit: $108.54 avg (trailing stop fc350e68, filled 14:44:03 UTC) | Realized P&L: -$433.39 (-4.03%) vs $113.10 entry | Reason: GTC 10% trail ($108.75, hwm ~$120.8) triggered at the open after Seaport Global downgraded HAS Buy->Neutral (Benzinga 12:33 UTC); opened ~-3% and fell through the stop. Not logged by the market-open run; recorded in the 11am run. Core now 5/8 positions (ICE, LH, PG, V, VLTO), 3/8 buys this week. Cash $17,927 (20.46%) > 5% floor ($4,380). Equity $87,608. No replacement buy: the 12-18 approval allowed one core entry (ICE, filled), and the DIS alternate applied only if ICE failed. No Income sweep (Income ~23.7% > 15% cap).
+
+## Dec 18 — 3pm Snapshot (Day 119, Friday)
+**Portfolio:** $87,409.53 | **Cash:** $17,927.41 (20.51%) | **Day P&L:** +$19.22 (+0.02%, vs Dec 17 3pm) | **Phase P&L:** -$12,590.47 (-12.59%)
+**Core exposure:** $48,744.92 (55.77% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,737.20 (23.72% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| ICE | core | 50 | $174.75 | $177.60 | +2.09% | +$142.50 (+1.63%) | 10% trailing ($160.27) |
+| LH | core | 26 | $373.40 | $382.915 | +0.27% | +$247.39 (+2.55%) | 10% trailing ($347.91) |
+| PG | core | 60 | $174.67 | $174.275 | +1.38% | -$23.88 (-0.23%) | 10% trailing ($157.73) |
+| V | core | 25 | $429.72 | $429.355 | +1.35% | -$9.13 (-0.08%) | 10% trailing ($397.34) |
+| VLTO | core | 75 | $113.93 | $116.25 | +0.96% | +$174.00 (+2.04%) | 10% trailing ($105.43) |
+| SGOV | income | 16.989473856 | $100.52 | $100.30 | -0.28% | -$3.74 (-0.22%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.235 | +0.25% | -$963.00 (-4.82%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys. The only approved name (ICE, core) filled at 9:30 and its 10% trail is live (hwm $178.08). The DIS alternate was not used. HAS (core) was stopped out at the open @ $108.54 (-$433.39, -4.03%) after a Seaport downgrade. Core 5/8 positions, 3/8 trades this week; satellite 0/5, 0/5. The triple-witching tape held up and the book is flat to green. Risk sweep found no hard-cut breaches: worst PG -0.23% (cut $162.45, ~6.8% away) and V -0.08% (cut $399.64, ~6.9% away). No tightens (best LH +2.55%). All positions carry live GTC trailing stops and none moved down (today's ratchets: ICE $160.27, VLTO $105.43, LH $347.91). Benzinga: PG BofA PT $205 (+), ICE closed MarketAxess (+). No thesis breaks. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: cash 20.51% idle (Income 23.72% vs 15% cap blocks sweep, wk 6, owner trim pending); Core 55.8% + Sat 0% < 60% Patience-rule threshold (2nd week, malfunction flag for weekly review); SPHY -4.82% (stop ~3.0% away); SGOV stop order expires 12-24 (renew by 12-23); Gemini outage (wk 8). Trades today: ICE buy, HAS sell (stop), both core. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 15th day running).
