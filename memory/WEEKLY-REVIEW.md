@@ -3214,3 +3214,115 @@ income $20,677 (23.2%), cash $5,139 (5.77%).
 Beat the S&P in a risk-off week and the stops/outage rule worked as
 designed, but -1.7% absolute, a winner round-tripped to a small loss, three
 names near their cuts, Income over cap wk 5, and satellite empty wk 3.
+
+## Week ending 2026-12-18
+
+### Stats
+| Metric | Value |
+|---|---|
+| Starting portfolio | $89,007.94 (per 12-11 review) |
+| Ending portfolio | $87,194.64 (Alpaca equity, 12-18 post-close) |
+| Week return | -$1,813.30 (-2.04%) |
+| S&P 500 week | ~+3.1% (IVV 12-11 close $708.49 -> 12-18 closing-quote mid ~$730.14, Alpaca; SPY 12-18 bar 403 / quote one-sided, Gemini 404/429, WebSearch no 12-18 wrap - ESTIMATE) |
+| Bot vs S&P | ~-5.1pp |
+| Core trades | 7 (W:0 / L:4 / open:3) - ALLE/MTD/TYL -7% cuts, HAS stop-out; LH, VLTO, ICE entries |
+| Satellite trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | 0% (0/4 closed) |
+| Best trade | n/a (no winning close); best open LH +1.87% (core) |
+| Worst trade | MTD -7.97% (core) |
+| Profit factor | 0.00 (no gains; -$2,887.07 gross loss) |
+
+Phase P&L: -12.81% vs $100k start. Realized this week: -$2,887.07.
+
+### Closed Trades
+| Ticker | Sleeve | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|---|
+| ALLE | core | $193.00 | $179.18 | -$773.92 (-7.16%) | -7% hard cut, 3pm sweep 12-15; Goldman PT raise same day (price rule only) |
+| MTD | core | $1,732.79 | $1,594.66 | -$828.76 (-7.97%) | -7% cut at 12-16 open after closing through cut 12-15; ~1% gap-through slippage |
+| TYL | core | $428.70 | $394.66 | -$851.00 (-7.94%) | -7% cut at 12-16 open after closing through cut 12-15 |
+| HAS | core | $113.10 | $108.54 | -$433.39 (-4.03%) | 10% trail hit at 12-18 open on Seaport Buy->Neutral downgrade (HWM ~$120.8) |
+
+### Open Positions at Week End
+| Ticker | Sleeve | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|---|
+| LH | core | $373.40 | $380.37 | +$181.22 (+1.87%) | 10% trailing ($347.91) |
+| VLTO | core | $113.93 | $115.45 | +$114.00 (+1.33%) | 10% trailing ($105.43) |
+| ICE | core | $174.75 | $176.31 | +$78.00 (+0.89%) | 10% trailing ($160.27) |
+| PG | core | $174.67 | $174.28 | -$23.58 (-0.22%) | 10% trailing ($157.73) |
+| V | core | $429.72 | $428.21 | -$37.75 (-0.35%) | 10% trailing ($397.34) |
+| SPHY | income | $23.36 | $22.24 | -$958.72 (-4.80%) | 5% trailing ($21.565, ~3.0% away) |
+| SGOV | income | $100.52 | $100.29 | -$3.91 (-0.23%) | 5% trailing ($95.703, 16 sh covered; order exp 12-24) |
+
+Exposure (equity $87,194.64): core $48,526 (55.7%), satellite $0 (0%),
+income $20,741 (23.8%), cash $17,927 (20.6%).
+
+### Watchlist Refresh
+- Core: 3 added (CPAY new - rank 30, Q3 FCF ~$500M, rev +18%; CRL and CTAS
+  re-added on carried fundamentals), 8 dropped (HAS stopped out + below
+  50-day; ACN, MTD, ALLE, ROP, GEHC, LLY below 50-day; GILD rank >90). 15
+  names (was 20). Full re-screen on the live S&P 500 CSV (503 symbols); 500
+  ranked on Alpaca bars through 12-17. Fundamentals: FMP 0/9 (all 402) ->
+  WebSearch or carried. Not added: WAT (FCF deteriorating), EW and CBOE (FCF
+  data unavailable), SN, AMGN, MSI, NDAQ, MA (carried). Guard: MRNA, PTC,
+  OKTA, PLTR, CHTR, IBM, IDXX, HUM, CDW. All 5 held core names stay on.
+- Satellite: 0 added, 0 dropped. **0 tradeable names (4th week).**
+  Rejected: VNDA (catalyst already resolved), SIGA, COGT, APUS (momentum).
+  DYN and CBIO binary watch only (pre-revenue). See WATCHLIST.md.
+- **Core sector mix (15):** Health Care 4 (REGN, CRL, LH, BDX = 26.7%),
+  Financials 3 (CPAY, V, ICE = 20.0%), Industrials 3 (VLTO, ADP, CTAS =
+  20.0%), IT 2 (PANW, TYL = 13.3%), Cons. Staples 2 (DLTR, PG = 13.3%),
+  Comm. Services 1 (DIS = 6.7%) - 6 sectors. Semis/AI-hw 0/15. No sector
+  over the 40% cap.
+
+### What Worked
+- Rules executed mechanically: all 3 -7% cuts and the HAS trail fired as
+  written; no averaging down, no stop moved down.
+- Fill-then-stop fixed: LH, VLTO, ICE each had a 10% trail live within ~1-2
+  min of fill (last week's 80-min gap lesson applied).
+- Research-outage rule kept entries flowing: 3 core buys on Benzinga +
+  fresh bars with Gemini down all week; all 3 are green.
+
+### What Didn't Work
+- **Lagged a +3% S&P week by ~5pp.** The 12-15 low cut ALLE/MTD/TYL at the
+  bottom (SPY $688.57); the index then rallied +6% into Friday, and MTD
+  ($1,660) and TYL ($400) closed 12-17 above their exit prices - classic
+  whipsaw on a correlated drawdown.
+- MTD/TYL closed through their cuts on 12-15 and were sold next open at
+  ~1% worse (3pm sweep only acts on intraday prints).
+- HAS round-trip: +6.8% HWM -> -4.0% exit on a single downgrade gap.
+- **Patience-rule flag:** Core+Satellite 55.7% at week end (below 60%
+  since 12-15). Cash 20.6% ($17.9k) idle - $13.5k above the floor is
+  deployable with 3 core slots open.
+- **Income 23.8% vs 15% cap, 6th week**; SPHY -4.8% still the largest
+  unrealized loss (-$959).
+- Satellite empty 4 weeks running. Infra: Gemini outage wk 9 (404/429);
+  Gmail SMTP blocked (curl 7, 15 days); FMP 402 on every new name; Alpaca
+  403 on same-day bars.
+
+### Key Lessons
+- The -7% cut on low-beta names during a broad tape drawdown sold 3 names
+  at the low. Single instance (first week of 3 correlated cuts) - watch;
+  no rule change on one week's data, and stop widths are deliberate.
+- Deployment is now gated by entry approvals, not config: 3 open slots and
+  $13.5k of free cash going into next week.
+
+### Adjustments for Next Week
+- No TRADING-STRATEGY.md change (no rule proved for 2+ weeks or failed
+  over 2+ weeks; core risk caps untouched).
+- Daily runs: redeploy idle cash into open core slots (5/8 held) - fresh-bar
+  candidates CRL, CPAY, BDX, DIS, CTAS (post-earnings); REGN/PANW on a
+  pullback. If Core+Sat is still <60% at the 12-24 review, formal
+  Patience-rule malfunction.
+- Renew the SGOV stop order before it expires 12-24.
+- Owner action (repeat, high): authorize the Income trim to the 15% cap
+  (~$7.7k SPHY -> SGOV/cash).
+- Owner action (repeat): fix `scripts/gemini_research.sh` model/quota
+  (2.5-flash retired; 3.5-flash-lite 429); fix Gmail SMTP egress or switch
+  notification channel.
+- Watch: SPHY trail ~3.0% away; DYN PDUFA 01-21 (binary watch, not
+  tradeable).
+
+### Overall Grade: D
+-2.0% in a +3% S&P week (~-5pp), 0/4 closed trades, 3 hard cuts at the
+low, Core+Sat back under 60%, satellite empty wk 4 - rules followed, but
+the outcome was poor.

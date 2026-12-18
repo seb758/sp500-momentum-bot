@@ -169,7 +169,90 @@ CRDO/VICR/SEZL/DAVE/PACS/STRL not re-checked this week (already confirmed
 core-ineligible and satellite-sector-mismatched eight refreshes running; no
 new information would change that).
 
-## Current — Week of 2026-12-11
+## Current — Week of 2026-12-18
+
+Twenty-second weekly screen refresh (weekly-review workflow, run 2026-12-18).
+**Full re-screen (fallback-sourced):** Gemini down (404 default
+`gemini-2.5-flash`; 429 quota on `gemini-3.5-flash-lite` override); no
+Gemini output used. Constituent universe = **live S&P 500 table (503
+symbols)** parsed raw from the GitHub `datasets/s-and-p-500-companies` CSV
+(AAPL/MSFT/NVDA/HON/BRK.B/PG spot-checked present). 500 ranked on fresh
+Alpaca bars (through 12-17 close; 12-18 bar 403 on recent window): avg rank
+of 3M and 6M return vs SPY (SPY 3M -5.6%, 6M -3.7%), 50/200-day MA. Skipped
+(short history): FDXF, HONA, VYLR. FMP: 0/9 new names (all 402 on rating)
+-> fundamentals via WebSearch (documented fallback) or carried from prior
+verified lists (labelled).
+
+**Corporate-action guard (HELD off, unverified):** MRNA (177% one-day move
+08-19; 6M +282% - implausible), PTC 33%, OKTA 30%, PLTR 29%, CHTR 25%, IBM
+25%, IDXX 22%, HUM 21%, CDW 20% (CDW also failed FCF, carried).
+
+### Core (S&P 500 momentum + FCF)
+
+| Ticker | Momentum Rank | 3M Rel. Return vs SPY | FCF Trend | Analyst Rating | Notes |
+|---|---|---|---|---|---|
+| REGN | 5 | +36.0% (6M +71.5%) | Stable (carried) | Buy/OW majority (carried) | Health Care. +11.7% above 50-day - extended |
+| PANW | 6 | +33.8% (6M +65.6%) | FQ1'27 adj FCF $1.9B vs $1.7B (carried) | BTIG Buy PT $517 (carried) | IT (cybersecurity). +22.6% above 50-day - prefer pullback entry |
+| CRL | 7 | +28.3% (6M +88.1%) | Improving (carried 12-04) | Buy (carried) | **Re-added.** Health Care. Back above 50-day (+1.9%) |
+| LH | 13 | +24.7% (6M +53.0%) | Q3 FCF $412M vs $281M (carried) | Barclays PT $400 (12-16); no Sell | Health Care. **Held (core)** |
+| DLTR | 20 | +37.3% (6M +35.8%) | Q2 FCF $675M vs ~$170M PY (carried) | Unverified - reverify before entry | Cons. Staples |
+| TYL | 21 | +24.1% (6M +47.1%) | Record Q3 FCF $277M +11.9% (carried) | Buy; BTIG PT $470 (carried) | IT (gov software). Only +0.4% above 50-day - recheck on fresh bars; cut at -7% 12-16 |
+| VLTO | 22 | +27.4% (6M +40.7%) | Q3 FCF $304M +18% YoY (carried) | BNP PT $145 (12-17); no Sell | Industrials. **Held (core)** |
+| BDX | 29 | +20.2% (6M +47.7%) | FY26 FCF $2.9B +42.5% (carried) | n/a, no Sell (carried) | Health Care (medtech). Only +0.6% above 50-day - recheck |
+| CPAY | 30 | +21.9% (6M +37.6%) | Q3 FCF ~$500M; 9M OCF +4% (stable) (WebSearch, Q3 release 11-05) | n/a, no Sell found; reverify before entry | **New.** Financials (payments). Q3 rev +18%, org +11%; FY guide raised |
+| ADP | 34 | +18.6% (6M +44.0%) | ~+10% FY26 (carried) | Hold (carried) | Industrials |
+| DIS | 35 | +28.7% (6M +25.3%) | FY26 FCF $10.6B vs $10.1B (carried) | FMP B; no Sell (carried) | Comm. Services |
+| V | 39 | +20.6% (6M +33.2%) | FY26 FCF $22.1B vs $21.6B (carried) | FMP B (carried) | Financials. **Held (core)** |
+| CTAS | 42 | +19.6% (6M +35.6%) | FQ1 FCF $465M vs $313M (carried 11-13) | Buy (carried) | **Re-added.** Industrials. FQ2 report due ~12-18/19 - check before entry |
+| ICE | 55 | +17.5% (6M +33.6%) | 9M adj FCF $3.7B vs $3.2B +16% (carried) | Deutsche PT $203; no Sell | Financials (exchanges). **Held (core)**, bought 12-18 |
+| PG | 64 | +23.0% (6M +18.0%) | Stable (carried) | BofA PT $205 (12-18); no Sell | Cons. Staples. **Held (core)**; just outside top-60 - kept as held name, drop if rank slips further |
+
+**Sector mix (15 names):** Health Care 4 (REGN, CRL, LH, BDX = 26.7%),
+Financials 3 (CPAY, V, ICE = 20.0%), Industrials 3 (VLTO, ADP, CTAS =
+20.0%), IT 2 (PANW, TYL = 13.3%), Cons. Staples 2 (DLTR, PG = 13.3%), Comm.
+Services 1 (DIS = 6.7%) - 6 sectors. Semis/AI-hardware 0/15 (none in top
+60; ANET rank 63). No sector over the 40% cap.
+
+**Dropped (8):** HAS (stopped out 12-18 @ $108.54 on Seaport downgrade,
+now below 50-day $113.40), ACN (-10.6% below 50-day), MTD (-1.1% below
+50-day; cut 12-16), ALLE (-0.2% below; cut 12-15), ROP (-1.3% below), GEHC
+(-1.5% below), LLY (-1.7% below), GILD (rank >90).
+**Fundamentals not added:** WAT (31; Q3 FCF $68M vs $160M PY, 9M OCF -39% -
+deteriorating), EW (38; rev +10.5%, FCF not found - data unavailable), CBOE
+(8; rev +18%, FCF not verified - data unavailable), SN (2; FCF negative
+YTD, carried), AMGN (15; FCF -12%, carried), MSI (17; FCF declining,
+carried), NDAQ (28; FCF conflicting, carried), MA (41; OCF -6.2%, carried).
+**Failed FCF gate (carried):** BIIB (4), A (19), MCK (25), CDW (11), CAH
+(52). **Not checked (list full / verification budget):** P (9), BR, MRSH,
+STE, AJG, VTRS, DPZ, HCA, COR, CLX, TMO, DG, DGX, CVNA, WTW, VRSK, DHR.
+**Below 50-day:** ULTA, MCK, BAX, EL. **Guard:** see above.
+
+### Satellite (small-cap biotech / industrials)
+
+| Ticker | Sub-sector | YoY Growth | Analyst Rating | Catalyst | Catalyst Date | Max Loss If Catalyst Fails | Notes |
+|---|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — | No tradeable satellite names this week |
+
+**Sourcing:** WebSearch (Gemini down) - Jan 2027 PDUFA trackers
+(biopharmawatch, biocentury, assyro, rttnews), RTTNews Dec 2026 small-cap
+movers, small-cap industrial contract-award search (no Dec 2026 awards
+surfaced); momentum on fresh Alpaca bars (12-17).
+**Rejected:** VNDA (Quimliz PDUFA 12-12 already resolved - pending-catalyst
+guard, +31% 12-10; 6M rel. -8.9%), SIGA (3M -10.3%, 6M -35.2% rel., -10.4%
+below 50-day; $2.4M/day illiquid), COGT (-32% 12-08, -12.4% below 50-day;
+12-30 PDUFA status unverified), APUS (6M rel. -68%, 7 moves >15% in 30
+days - erratic).
+**Binary watch only (NOT tradeable):** DYN (BLA PDUFA 01-21-2027; +11.0%
+above 50-day, 3M rel. +17.1%; pre-revenue - fails growth gate), CBIO
+(Crescent; +45% 11-30 on a rival PD-1/VEGF readout, +49.8% above 50-day;
+pre-revenue, no own catalyst). PRAX (PDUFA 01-29) cap >$3B; Pharming
+(PHAR, 01-30) illiquid ADR.
+**2-strike sub-sector status:** biotech 0 strikes; industrials 0 strikes.
+
+
+## History
+
+### Week of 2026-12-11
 
 Twenty-first weekly screen refresh (weekly-review workflow, run 2026-12-11).
 **Full re-screen (fallback-sourced):** Gemini down (404 default
@@ -256,9 +339,6 @@ Not added.
 12-27 / 01-29; pre-revenue; cap well >$3B at $368). INSM (Arikayce sNDA
 01-28) is large-cap - out of satellite box.
 **2-strike sub-sector status:** biotech 0 strikes; industrials 0 strikes.
-
-
-## History
 
 ### Week of 2026-12-04
 
