@@ -11358,3 +11358,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - TRADED: ICE (core) 50 @ $174.75, 10% GTC trail live (order 43c76db2). All conditions met: px ~$174.5 > 50-day $170.36; SPY ~$716 >= $708.35; cash after fill 8.75% >= 5% floor. DIS alternate not used (one core entry/day).
 - Quote: ICE feed artifact (opening 5-11% wide prints; tight 0.28-0.42% by 14:35) -> limit at mid, repriced once $174.05 -> $174.75 as price drifted up; ~5 min to fill.
 - Flag for weekly review: Alpaca intraday bars (1Min/1Day today) return 403 on free plan - no live last-trade price beyond IEX quotes; 50-day condition verified only via tight quote prints. Open: HAS -3.1% at open (no news), -1.4% vs entry. Cash now 8.75% - near floor; Core ~67.7% after fill.
+
+### 11 AM Session Note
+- HAS (core) STOPPED OUT 14:44 UTC @ $108.54 (-$433.39, -4.03%) on 10% trail after a Seaport downgrade Buy->Neutral (12:33 UTC). Market-open missed it; logged now. Trail worked as designed.
+- NO BUYS: ICE (the only approved core entry) already filled; DIS was the alternate only if ICE failed. Cash now $17.9k (20.5%) idle; Core 55.9% + Sat 0% < 60% Patience-rule threshold; Income 23.7% > cap blocks sweep.
+- Risk sweep (SPY ~$725, +0.8%): no hard cuts. All 5 core positions are green: LH +3.3%, VLTO +2.7%, ICE +1.6%, V +0.3%, PG +0.0%. No tightens (best < +15%). All 5 core trails plus SPHY/SGOV trails are live, none moved down. Benzinga: PG BofA PT $205 (+), ICE closes MarketAxess deal (+); no thesis breaks. SGOV stop expires 12-24 (renew by 12-23).
+- Lesson for Friday review: a sell-side analyst downgrade before the open plus a ~4% cushion over the trail = a gap-through stop. Market-open should check pre-market downgrades on held names against their stop distance.
