@@ -11301,3 +11301,55 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Risk sweep: no hard-cut breaches (worst V -1.89%, cut $399.64, ~5.2% away; PG -1.78%, cut $162.45, ~5.3% away). No tightens (best HAS +2.23%). All 5 core + SPHY/SGOV trails live, none moved down. No satellite positions/catalysts. Benzinga 6h: VLTO BNP PT $145 (+), PG donation (neutral) - no thesis breaks.
 - Pattern for Friday: HAS -1.9% on a strong up tape (SPY ~$716, +2.9% vs $696.15, 3rd up session) with no news - defensive/consumer names lagging the tech-led bounce; HAS gain shrinking (+4.7% -> +2.2%). MU earnings after close + triple witching Fri = gap risk.
 - Risky positions closed today: none.
+
+
+## 2026-12-18 — Pre-market Research (Friday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-17; marks = 12-17 close.
+
+### Account
+- Equity: $87,507 (last_equity $87,458) | Cash: $16,354 (18.69%; floor 5% = $4,375) - ~$12.0k above floor.
+- Core: $50,446 (57.65%, 5/8; 2/8 wk) | Satellite: $0 (0%, 0/5; 0/5 wk) | Income: $20,707 (23.66% vs 15% cap, 6th week above): SGOV $1,704 (-0.21%; mark -0.27% day, possible distribution - unverified), SPHY $19,003 (-4.97%).
+- Combined Core+Satellite 57.65% < 60% (Patience-rule malfunction threshold).
+- Core vs entry (12-17 close): LH $381.89 (+2.27%), HAS $115.05 (+1.73%), VLTO $115.14 (+1.06%), V $424.69 (-1.17%; cut $399.64, ~5.9% away), PG $172.24 (-1.39%; cut $162.45, ~5.7% away). No hard-cut breaches; no tightens (best LH +2.3% < +15%).
+- Live GTC trailing stops (7, all "new", none moved down): HAS $108.75, LH $344.96, PG $157.73, V $397.34, VLTO $103.76 (10%); SPHY $21.565 (5%; ~2.9% below $22.20), SGOV 16 sh $95.703 (5%, **exp 12-24 - renew by 12-23**). SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired); one narrowed retry on gemini-3.5-flash-lite HTTP 429 quota exhausted (exit 4). No Gemini output used.
+- **Fallback = Benzinga feed (20h) + WebSearch (labelled).** **DATA GAP: no 12-17 index recap or VIX close found** - figures below from Alpaca SPY bar + headlines only; VIX not recorded (last verified 23.77 on 12-16).
+
+### Market Context
+- 12-17 close (Alpaca SPY bar): **SPY $719.14, +3.30%** - 3rd up session; still -3.2% below 50-day ($742.93). Headline (heygotrade): "Dow's 1,057-point jump" - consistent, not separately verified.
+- Futures (WebSearch, early 12-18, CNBC data via Yahoo): **S&P -0.43%, Nasdaq-100 -0.93%, Dow -0.11%.** Drivers: **MU FQ1 beat (rev +360% YoY, AI memory sold out 2027, +$36B buyback) but Q2 guide ~$68B vs some $70B+ whisper -> MU down after hours**; **BOJ rate hike** overnight.
+- Today: **record quarterly triple witching** (~$7.6T notional per Citi/Bloomberg; other sources $7.7-9T); Morgan Stanley: equity options gamma most negative since 2010 -> amplified intraday swings. GILD anito-cel PDUFA 12-23.
+- No major geopolitical event found.
+
+### Overnight news - held / watchlist (Benzinga, 20h)
+- Held: V installment credential launch + benefits (+); V says 3rd-party APAC security incident did not touch payment data (neutral). HAS, LH, PG, VLTO, SGOV, SPHY: none. **No thesis breaks.**
+- Watchlist: ACN Jefferies upgrade Hold->Buy PT $260 (+; but -10.6% below 50-day). REGN BofA PT $1,104->$1,242, 2027 top large-cap pick (+); Dupixent Japan pediatric CSU approval (+); Q4 date 01-29. PANW to acquire Clutch Security (neutral/+). ROP Oppenheimer favorable Q4 setup (+). DIS Character.AI license court-approved (neutral), EVP sold 2k sh (minor), Kimmel renewal (neutral). ADP ex-CEO to Ryder board (neutral). GILD, DLTR, BDX, GEHC, ICE, LLY: none.
+
+### 50-day check (Alpaca bars, 12-17 close)
+- Above: PANW +22.6% / REGN +11.7% (extended), DLTR +7.6%, LH +6.7% (held), DIS +5.9%, PG +3.2% (held), VLTO +2.6% (held), ICE +2.1%, V +1.8% (held), HAS +1.5% (held), ADP +1.5%, BDX +0.6%.
+- Below: ACN -10.6%, GILD -6.2%, LLY -1.7%, GEHC -1.5%, ROP -1.3% -> ineligible today.
+
+### Core trade ideas
+- Deployment 57.65% < 60% + $12.0k cash above floor (Income over cap blocks sweep) -> research-outage rule applies. Tape: strong 3-day bounce, but futures red on MU guide/BOJ + record negative-gamma expiry -> ONE defensive, non-semis entry, ~10% size, with a tight SPY condition.
+- **ICE (core, rank 41):** +2.1% above 50-day ($170.36); 9M adj FCF $3.7B vs $3.2B (+16%, WebSearch-verified 12-11); Deutsche PT $192->$203 (12-15) = no Sell ("reverify" satisfied 12-15/12-17). Financials/exchanges - volatility/record-volume beneficiary; 2nd Financials name with V (sector OK).
+- Alternate (only if ICE fails a condition): **DIS** (+5.9% above 50-day; BofA Buy PT $195 12-15; FY26 FCF $10.6B vs $10.1B carried).
+- Skip: PANW/REGN (extended), DLTR (rating unverified), ADP/BDX (barely above 50-day), ACN/GILD/LLY/GEHC/ROP (below 50-day).
+
+### Approved Trades (verified)
+| Ticker | Sleeve | Side | Qty | Ref px (12-17 close) | Est. cost | % equity | Conditions at execution |
+|---|---|---|---|---|---|---|---|
+| ICE | core | buy | 50 | $173.97 | ~$8,699 | 9.9% | Live px > 50-day $170.36; SPY not down >1.5% from $719.14 at entry (i.e. >= $708.35); quote rule (limit at mid if wide); post-trade cash >= 5% floor ($4,375) - est. $7,655 (8.7%); place 10% GTC trail on fill |
+| DIS | core | buy | 70 | $126.37 | ~$8,846 | 10.1% | **Alternate - only if ICE fails a condition.** Live px > 50-day $119.37; same SPY/quote/cash rules; 10% GTC trail on fill |
+- Gate: core <=6/8 after fill, 3/8 wk; <=10.1% <= 25%; stock; on watchlist; cash covers without SGOV sale. Only ONE core entry today.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. COGT (12-30 PDUFA) binary-watch only.
+
+### Risk factors
+- Record triple witching + most-negative gamma since 2010 -> whipsaw risk; MU guide/BOJ hike weigh on open; SPY -3.2% below 50-day, Fed hiking; VIX unverified. V ~5.9% / PG ~5.7% above cut. Income 23.7% vs 15% cap (wk 6) - owner trim decision pending; SPHY -5.0%, ~2.9% above trail; SGOV stop expires 12-24 (renew by 12-23); Gemini outage wk 8; EOD email failing (SMTP unreachable). Weekly review + screen refresh today.
+
+### Decision: TRADE (conditional) - 1 core entry (ICE, else DIS alternate), else HOLD
+- No urgent condition (no hard-cut breach, no satellite positions, no geopolitical event) -> no email.
