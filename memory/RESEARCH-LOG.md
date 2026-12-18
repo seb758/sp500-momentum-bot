@@ -11364,3 +11364,10 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - NO BUYS: ICE (the only approved core entry) already filled; DIS was the alternate only if ICE failed. Cash now $17.9k (20.5%) idle; Core 55.9% + Sat 0% < 60% Patience-rule threshold; Income 23.7% > cap blocks sweep.
 - Risk sweep (SPY ~$725, +0.8%): no hard cuts. All 5 core positions are green: LH +3.3%, VLTO +2.7%, ICE +1.6%, V +0.3%, PG +0.0%. No tightens (best < +15%). All 5 core trails plus SPHY/SGOV trails are live, none moved down. Benzinga: PG BofA PT $205 (+), ICE closes MarketAxess deal (+); no thesis breaks. SGOV stop expires 12-24 (renew by 12-23).
 - Lesson for Friday review: a sell-side analyst downgrade before the open plus a ~4% cushion over the trail = a gap-through stop. Market-open should check pre-market downgrades on held names against their stop distance.
+
+### 3 PM Session Note
+- NO BUYS: the only approved core entry (ICE) filled at 9:30. DIS was the alternate only if ICE failed. Cash $17.9k (20.5%) is idle. Core 55.8% + Sat 0% is below the 60% Patience-rule threshold, and Income at 23.7% (over its cap) blocks a sweep. Flag both for today's weekly review.
+- Risk sweep (~2pm ET): no hard-cut breaches, and every core position is within -0.3% of entry or better: LH +2.55%, VLTO +2.04%, ICE +1.63%, V -0.08%, PG -0.23%. No tightens (best < +15%). All 5 core trails + SPHY/SGOV trails are live and none moved down. Today's ratchets: ICE $160.27, VLTO $105.43, LH $347.91.
+- Benzinga 5h: PG BofA PT $205 (+), ICE closed the MarketAxess deal (+). No thesis breaks. No satellite positions or catalysts.
+- Pattern for review: HAS gapped through its stop on a pre-open downgrade. Add a pre-market downgrade vs stop-distance check for held names.
+- Risky positions closed today: none (HAS exit was a trail hit at the open, not a sweep close).
