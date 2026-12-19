@@ -11371,3 +11371,46 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Benzinga 5h: PG BofA PT $205 (+), ICE closed the MarketAxess deal (+). No thesis breaks. No satellite positions or catalysts.
 - Pattern for review: HAS gapped through its stop on a pre-open downgrade. Add a pre-market downgrade vs stop-distance check for held names.
 - Risky positions closed today: none (HAS exit was a trail hit at the open, not a sweep close).
+
+## 2026-12-19 — Pre-market Research (Saturday, market closed)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-18 (Fri close). No session today; next Mon 2026-12-21.
+
+### Account
+- Equity: $87,194 (last_equity $87,194) | Cash: $17,927 (20.56%; floor 5% = $4,360) - ~$13.6k above floor.
+- Core: $48,526 (55.65%, 5/8; weekly 0/8 resets Mon) | Satellite: $0 (0%, 0/5) | Income: $20,741 (23.79% vs 15% cap, 6th week above): SGOV $1,704 (-0.23%), SPHY $19,037 (-4.79%).
+- Combined Core+Satellite 55.65% < 60% (Patience-rule malfunction threshold, 2nd week).
+- Core 12-18 close vs entry: LH $380.37 (+1.87%), VLTO $115.45 (+1.33%), ICE $176.31 (+0.89%), PG $174.28 (-0.22%; cut $162.45, ~6.8% away), V $428.21 (-0.35%; cut $399.64, ~6.7% away). No hard-cut breaches; no tightens (best < +15%).
+- Live GTC trailing stops (7, all "new", none moved down): ICE $160.27, LH $347.91, PG $157.73, V $397.34, VLTO $105.43 (10%); SPHY $21.565 (5%; ~3.0% below $22.24), SGOV 16 sh $95.703 (5%, **exp 12-24 - renew by 12-23**). SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired); one narrowed retry on gemini-3.5-flash-lite HTTP 429 quota exhausted (exit 4). No Gemini output used.
+- **Fallback = Benzinga feed (30h) + Alpaca daily bars (thru 12-18) + WebSearch (labelled).** **DATA GAP: no 12-18 index recap / VIX close found**; Dec-2026 week-ahead calendar not found (GDP/PCE dates unconfirmed). Futures: n/a (weekend).
+
+### Market Context
+- SPY (Alpaca, verified): 12-17 $719.14 -> **12-18 $727.39 (+1.15%)** - 4th straight up session; week 12-11 $705.29 -> $727.39 = **+3.1% wk** (snapped 2-week losing streak). Triple witching passed without disorder.
+- VIXY (Alpaca): 12-17 $19.46 -> 12-18 $18.45 (-5.2%) - vol easing; VIX close unverified (last verified 23.77 on 12-16).
+- 12-17 (WebSearch, single source): S&P +3.2% to 7,196.60, Nasdaq +4.1% (NVDA-led).
+- Week ahead: holiday-shortened - **Christmas Fri 12-25 market closed; Thu 12-24 likely early close (unverified)**. Thin liquidity. GDP/PCE timing unconfirmed.
+- No major weekend geopolitical event found.
+
+### Overnight news - held / watchlist (Benzinga, 30h)
+- Held: ICE closed MarketAxess ($167/sh cash) (+), EUDR platform accepted (+). PG BofA PT $190->$205 Buy (+); FQ2 earnings 01-22-2027. V installment credential launch (+). LH EPIK pre-IND partner (neutral). VLTO, SGOV, SPHY: none. **No thesis breaks.**
+- Watchlist: **CTAS FQ2'27 reported 12-17 (WebSearch, multi-source): rev $3.07B +9.5% (org +9.3%), adj EPS $1.41 +16.5%, FY27 guide raised (rev $12.24-12.30B, adj EPS $5.55-5.61); one-time PPE sale won't repeat; PTs raised (Citi $186, Deutsche $240 Hold, Bernstein $205)** -> earnings gate cleared; 12-18 close $224.49. TYL Wells PT $430->$500 (+). PANW Wells PT $510->$540, BofA reinstated Buy (+), Clutch Security deal. REGN Dupixent Japan pediatric CSU (+). CRL safety-assessment book-to-bill >1.0 4th qtr, discount cuts 2H27 (+). DIS Shanghai/Ant payments (neutral), "Infinity Vision" criticism (minor -), EU streaming quota review (minor -). DLTR, BDX, CPAY, ADP: none.
+
+### Core trade ideas
+- No order possible today (weekend). For Mon 12-21 (weekly budget 0/8; 5/8 positions; $13.6k above floor -> ~1 full-size entry fundable without SGOV):
+  - **CTAS (rank 42; Industrials):** earnings beat + raise, PTs up. Re-check live > 50-day + quote rule. Note: 2nd Industrials name with VLTO (fine).
+  - **TYL (rank 21):** Wells PT $500; was only +0.4% above 50-day - recheck on fresh bars.
+  - **CPAY (30):** rating reverify before entry. **BDX (29):** recheck 50-day margin.
+  - Skip: PANW/REGN extended (pullback only); DLTR rating unverified.
+- Market-open must re-derive 50-day from fresh bars and set conditions; holiday-thin tape -> prefer limit at mid.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. DYN (PDUFA 01-21) binary-watch only; COGT 12-30 unverified/rejected.
+
+### Risk factors
+- Holiday-thin liquidity (Christmas Fri closed, likely early close Thu); VIX unverified; SPY 4-day +4.5% rally into holidays - snapback risk. PG/V ~6.7-6.8% above cut. Income 23.8% vs 15% cap (wk 6) blocks sweep - owner trim decision pending; cash 20.6% idle; SPHY -4.8%, ~3.0% above trail; **SGOV stop expires 12-24 (renew by 12-23)**; Gemini outage wk 8 (script default model retired + quota); EOD email failing (SMTP unreachable).
+
+### Decision: HOLD
+- Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
