@@ -11414,3 +11414,46 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+## 2026-12-20 — Pre-market Research (Sunday, market closed)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-18 (Fri close) - state identical to 12-19 entry. No session today; next Mon 2026-12-21.
+
+### Account
+- Equity: $87,194 | Cash: $17,927 (20.56%; floor 5% = $4,360) - ~$13.6k above floor.
+- Core: $48,526 (55.65%, 5/8; weekly 0/8 resets Mon) | Satellite: $0 (0%, 0/5) | Income: $20,741 (23.79% vs 15% cap, 6th week above): SGOV $1,704 (-0.23%), SPHY $19,037 (-4.79%).
+- Combined Core+Satellite 55.65% < 60% (Patience-rule malfunction threshold, 2nd week).
+- Core vs entry (12-18 close): LH +1.87%, VLTO +1.33%, ICE +0.89%, PG -0.22% (cut $162.45, ~6.8% away), V -0.35% (cut $399.64, ~6.7% away). No hard-cut breaches; no tightens.
+- Live GTC trailing stops (7, all "new", none moved down): ICE $160.27, LH $347.91, PG $157.73, V $397.34, VLTO $105.43 (10%); SPHY $21.565 (5%, ~3.0% away), SGOV 16 sh $95.703 (5%, **exp 12-24 - renew by 12-23**).
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired); narrowed retry via `GEMINI_RESEARCH_MODEL=gemini-3.5-flash-lite` HTTP 429 quota exhausted (exit 4). No Gemini output used. Note: override var is `GEMINI_RESEARCH_MODEL` (not `GEMINI_MODEL`).
+- **Fallback = Benzinga feed (40-48h) + WebSearch (labelled).** Futures: n/a (weekend, Sunday open not yet). **DATA GAP: 12-18 S&P/VIX exact closes not found; week-ahead GDP/PCE dates not found.**
+
+### Market Context
+- SPY (Alpaca, from 12-19 entry): 12-18 $727.39 (+1.15%), +3.1% wk.
+- WebSearch (fallback): 12-18 intraday S&P ~7,308 (+1.5% at noon); VIX intraday 18.03, lowest close since 10-29 (no numeric close); first weekly win of December for S&P/Dow. S&P "2% from snapping monthly losing streak" (247wallst).
+- WebSearch: Nasdaq-100 annual reconstitution effective Mon 12-21 (index-flow noise, none of our names affected found).
+- Week ahead: holiday-shortened - Christmas Fri 12-25 closed; Thu 12-24 likely early close (unverified). Thin liquidity.
+- No major weekend geopolitical event found.
+
+### Overnight news - held / watchlist (Benzinga, 40-48h)
+- Held: nothing new since 12-18 (ICE MarketAxess close +, PG BofA PT $205 +, LH EPIK neutral). VLTO, V, SGOV, SPHY: none. **No thesis breaks.**
+- Watchlist: PANW multiple AI-security acquisitions (12-19, neutral/+), analyst PT updates; BDX-WuXi Biologics strategic partnership (12-19, neutral/+; China-biotech headline risk minor); DIS "Infinity Vision" criticism (minor -). REGN, CRL, DLTR, TYL, CPAY, ADP, CTAS, DYN: none new.
+
+### Core trade ideas
+- No order possible today (weekend). For Mon 12-21 (unchanged from 12-19; budget 0/8; 5/8 positions; ~1 full-size entry fundable without SGOV):
+  - **CTAS (42):** FQ2 beat + raise cleared earnings gate. Recheck > 50-day + quote rule.
+  - **TYL (21):** recheck 50-day margin on fresh bars.
+  - **CPAY (30):** rating reverify. **BDX (29):** recheck 50-day margin; WuXi partnership neutral.
+  - Skip: PANW/REGN extended; DLTR rating unverified.
+- Holiday-thin tape -> limit at mid.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. DYN (PDUFA 01-21) binary-watch only.
+
+### Risk factors
+- Holiday-thin liquidity; NDX rebalance flows Mon; VIX close unverified; SPY 4-day rally snapback risk. PG/V ~6.7-6.8% above cut. Income 23.8% vs 15% cap (wk 6) - owner trim pending; cash 20.6% idle; SPHY -4.8%, ~3.0% above trail; **SGOV stop expires 12-24 (renew by 12-23)**; Gemini outage wk 8; EOD email failing (SMTP unreachable).
+
+### Decision: HOLD
+- Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
