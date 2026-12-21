@@ -11499,3 +11499,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD (default) - market-open may take ONE core entry (CTAS, else DIS) only if all live conditions verify
 - No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event).
+
+### 9:30 AM Session Note
+- Traded: CTAS (core) 38 @ $225.62, 10% trail GTC $203.01. Passed gate (core 6/8 after fill, 1/8 wk, cost $8,574 = 9.8% equity, cash stays 10.7% > 5% floor). Live px > 50-day $220.71; no overnight thesis break. DIS (secondary, $129.12 > 50-day $119.81, box-office +) not taken - one-entry-max plan.
+- Quote verdicts: CTAS feed artifact (dv20 $563M; IEX bid stuck $213.75 for 10+ min) -> limit, first $225.00 unfilled, re-priced $225.70 to best observed ask. DIS feed artifact (dv20 $1.74B; 10.6% -> 0.75%). No skips.
+- Flags: SGOV stop (7f438f1c) expires 12-24 18:00 UTC - renew by 12-23. SPY 12-18 close $727.39 < its 50-day $742.0 (book buying while index under 50-day; watch). Combined Core+Sat now ~65% (back above 60% Patience threshold).
