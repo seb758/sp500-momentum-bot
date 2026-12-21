@@ -11510,3 +11510,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Risk sweep (~11:10 ET): no hard-cut breaches - worst PG -0.80% (cut $162.45), CTAS -0.37%; best LH +2.16%. No tightens (none >= +15%). All 8 GTC trails live, none moved down. Equity $87,324, cash $9,354 (10.71%) > 5% floor.
 - Benzinga 4h: V PriceSmart renewal + MoonPay card program (+), ICE record Brent options volume (+). No thesis breaks; no sharp unexplained moves -> no Gemini call.
 - Flag (unchanged): SGOV stop 7f438f1c (16 sh, $95.703) expires 12-24 18:00 UTC - renew by 12-23; a fresh 5% trail at ~$100.30 would sit at ~$95.29 (below current $95.703), so renewal needs owner/rule decision on the "never move a stop down" conflict.
+
+### 3 PM Session Note
+- HOLD. No "### Approved Trades (verified)" list today; CTAS (core) already filled at 9:30, 10% trail live (ef9cbf18, stop $203.31, hwm $225.90). Core 6/8 positions, 1/8 wk; satellite 0/5, 0/5.
+- Risk sweep (~2pm ET): no hard-cut breaches - worst CTAS -0.80% (cut $209.83, ~6.3% away), PG -0.75% (cut $162.45, ~6.3% away); best LH +2.01%. No tightens (none >= +15%). All 8 GTC trails live, none moved down. Benzinga 6h: V PriceSmart/MoonPay (+), ICE record Brent options (+); no thesis breaks. No satellite positions/catalysts.
+- Pattern for Friday: Combined Core+Sat 65.5% (back above 60% threshold) but cash 10.72% still idle because Income 23.77% > 15% cap blocks the sweep (wk 7, owner trim pending). SGOV stop 7f438f1c expires 12-24 18:00 UTC - renewal conflicts with "never move a stop down" (fresh 5% trail ~$95.28 < $95.703); needs decision by 12-23.
+- Risky positions closed today: none.
