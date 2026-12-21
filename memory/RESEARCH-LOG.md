@@ -11457,3 +11457,45 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Weekend - no session. No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found).
+
+## 2026-12-21 — Pre-market Research (Monday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-18; marks reflect pre-market quotes (equity $87,043 vs last_equity $87,194).
+
+### Account
+- Equity: $87,043 | Cash: $17,927 (20.60%; floor 5% = $4,352) - ~$13.6k above floor.
+- Core: $48,374 (55.58%, 5/8; weekly 0/8 - reset today) | Satellite: $0 (0%, 0/5; weekly 0/5) | Income: $20,742 (23.83% vs 15% cap, 7th week above): SGOV $1,704 (-0.23%), SPHY $19,038 (-4.79%).
+- Combined Core+Satellite 55.58% < 60% (Patience-rule malfunction threshold, 3rd week).
+- Core vs entry (pre-mkt marks): LH $380.37 (+1.87%), VLTO $114.99 (+0.93%), ICE $175.50 (+0.43%), V $427.60 (-0.49%; cut $399.64, ~6.5% away), PG $173.25 (-0.82%; cut $162.45, ~6.2% away). No hard-cut breaches; no tightens (best < +15%).
+- Live GTC trailing stops (7, all "new", none moved down): ICE $160.27, LH $347.91, PG $157.73, V $397.34, VLTO $105.43 (10%); SPHY $21.565 (5%, ~3.0% below $22.24); SGOV 16 sh $95.703 (5%, **expires 12-24 18:00 UTC - renew by 12-23**). SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired); one narrowed retry `GEMINI_RESEARCH_MODEL=gemini-3.5-flash-lite` HTTP 429 quota exhausted (exit 4). No Gemini output used.
+- **Fallback = Benzinga feed (64h) + WebSearch (labelled).** **DATA GAP: VIX level not found** (last verified 23.77 on 12-16; 12-18 intraday 18.03 per 12-20 WebSearch). `alpaca.sh bars SPY 1Day 5` returned HTTP 400 (arg format: start/end dates, not count) - no fresh bar check this run.
+
+### Market Context
+- Futures (WebSearch, TipRanks 5:30am ET): **S&P +0.39%, NDX +0.68%, Dow +0.06%** - modestly higher; chips/megacaps lead (NVDA +3.1% pre-mkt, Reuters via whtc). Brent ~$89.5.
+- Prior week (WebSearch): S&P +3.3%, Nasdaq +5.5%, Dow +1.2%. SPY 12-18 close $727.39 (Alpaca, from 12-19 entry).
+- Calendar (WebSearch, Trading Economics/Thriveinmarkets): **Wed 12-23: Nov PCE, Q3 GDP final, durable goods, consumer confidence**. Thu 12-24 early close; Fri 12-25 closed. NDX reconstitution effective today (flow noise).
+- No major geopolitical event found.
+
+### Overnight news - held / watchlist (Benzinga, 64h)
+- Held: PG Pepto-Bismol London promo (neutral); LH EPIK pre-IND partner (neutral, 12-18). ICE, V, VLTO, SGOV, SPHY: none. **No thesis breaks; no pre-market downgrades on held names.**
+- Watchlist: **DIS 'Avengers: Doomsday' record N.A. opening $365M (+)**; DIS Brazil HDR-patent injunction (InterDigital, minor -); DIS AI ride maintenance (neutral). PANW 3 AI-security acquisitions (neutral/+). BDX-WuXi partnership (neutral). REGN, CRL, DLTR, TYL, CPAY, ADP, CTAS, DYN: none new.
+
+### Core trade ideas
+- Budget 0/8 wk; 5/8 positions; ~$13.6k above floor -> 1 full-size entry (~10% equity) fundable without SGOV.
+  - **CTAS (42, Industrials):** FQ2 beat + raise (12-17) cleared earnings gate; 12-18 close $224.49. Primary candidate - market-open to verify live px > 50-day on fresh bars + quote rule.
+  - **DIS (35):** record box-office opening (+) - secondary; verify > 50-day $119.37 (12-18 ref) at open; Brazil injunction minor.
+  - TYL (21) / BDX (29): recheck thin 50-day margins. CPAY (30): rating reverify.
+  - Skip: PANW/REGN extended (pullback only); DLTR rating unverified.
+- Holiday-thin tape + PCE Wed -> limit at mid; one entry max today.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalysts within 5 trading days. DYN (PDUFA 01-21) binary-watch only.
+
+### Risk factors
+- Holiday-thin liquidity; NDX rebalance flows today; PCE/GDP Wed; VIX unverified; SPY 4-day rally snapback risk. PG ~6.2% / V ~6.5% above cut. Income 23.8% vs 15% cap (wk 7) blocks sweep - owner trim pending; cash 20.6% idle; SPHY -4.8%, ~3.0% above trail; **SGOV stop expires 12-24 - market-open/midday must renew by 12-23**; Gemini outage wk 8 (script default model retired + quota); EOD email failing (SMTP unreachable).
+
+### Decision: HOLD (default) - market-open may take ONE core entry (CTAS, else DIS) only if all live conditions verify
+- No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event).
