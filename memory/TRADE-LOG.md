@@ -4395,3 +4395,20 @@ Core now 6/8 positions, 1/8 buys this week. Cash $9,354 (10.72%) > 5% floor ($4,
 | SPHY | income | 856 | $23.36 | $22.235 | -0.02% | -$963.00 (-4.82%) | 5% trailing ($21.565) |
 
 **Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today; the only planned entry (CTAS, core) filled at 9:30 @ $225.62 and its 10% trail is live (hwm $225.90). Core 6/8 positions, 1/8 trades this week; satellite 0/5, 0/5. Quiet holiday-week tape; book roughly flat. Risk sweep found no hard-cut breaches: worst CTAS -0.80% (cut $209.83, ~6.3% away) and PG -0.75% (cut $162.45, ~6.3% away). No tightens (best LH +2.01%). All positions carry live GTC trailing stops, none moved down. Benzinga: V PriceSmart renewal + MoonPay cards (+), ICE record Brent options volume (+); no thesis breaks. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: Combined Core+Sat 65.5% (back above 60% Patience threshold); cash 10.72% idle (Income 23.77% vs 15% cap blocks sweep, wk 7, owner trim pending); SPHY -4.82% (stop ~3.0% away); SGOV stop order 7f438f1c expires 12-24 18:00 UTC (renew by 12-23; fresh 5% trail would sit below current stop - owner/rule decision needed); Gemini outage (wk 8); PCE/GDP Wed, early close Thu. Trades today: CTAS buy (core). Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 16th day running).
+
+## Dec 22 — 3pm Snapshot (Day 121, Tuesday)
+**Portfolio:** $87,470.60 | **Cash:** $9,353.61 (10.69%) | **Day P&L:** +$228.06 (+0.26%, vs Dec 21 3pm) | **Phase P&L:** -$12,529.40 (-12.53%)
+**Core exposure:** $57,480.73 (65.71% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,634.57 (23.59% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| CTAS | core | 38 | $225.62 | $224.31 | +0.56% | -$49.78 (-0.58%) | 10% trailing ($204.30) |
+| ICE | core | 50 | $174.75 | $178.765 | +0.71% | +$200.75 (+2.30%) | 10% trailing ($162.09) |
+| LH | core | 26 | $373.40 | $380.25 | -0.06% | +$178.10 (+1.83%) | 10% trailing ($347.91) |
+| PG | core | 60 | $174.67 | $174.42 | +0.79% | -$15.18 (-0.14%) | 10% trailing ($157.73) |
+| V | core | 25 | $429.72 | $437.90 | +1.20% | +$204.50 (+1.90%) | 10% trailing ($397.34) |
+| VLTO | core | 75 | $113.93 | $116.26 | +0.50% | +$174.75 (+2.05%) | 10% trailing ($105.43) |
+| SGOV | income | 16.989473856 | $100.52 | $100.305 | +0.01% | -$3.65 (-0.21%) | 5% trailing ($95.703, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.115 | -0.79% | -$1,065.72 (-5.33%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today; DIS (core) was skipped at 9:30 on the prompt's 6-position cap (rulebook allows 8). Core 6/8 positions, 1 trade this week; satellite 0/5, 0 trades. Book slightly green while SPY slipped to ~$728 (-0.5%). Risk sweep found no hard-cut breaches: worst CTAS -0.58% (cut $209.83, ~6.5% away) and PG -0.14% (cut $162.45, ~6.9% away). No tightens (best ICE +2.30%). All positions carry live GTC trailing stops, none moved down (today's ratchets: CTAS $204.30, ICE $162.09). Benzinga: V holiday spend +5% (+), PG neutral; no thesis breaks. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: cash 10.69% idle (Income 23.59% vs 15% cap blocks sweep, wk 7, owner trim pending); SPHY -5.33% (stop ~2.5% away); SGOV stop order 7f438f1c expires 12-24 18:00 UTC (NOT renewed; owner/rule decision due 12-23); Gemini outage (wk 8); PCE/GDP Wed 8:30 ET, early close Thu. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 17th day running).
