@@ -11557,3 +11557,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD (default) - market-open may take ONE partial core entry (DIS, max ~37 sh) only if live px > 50-day, no news break, quote rule passes, and post-trade cash stays >= 5% floor. Waiting until after Wed PCE is equally valid.
 - No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found, see data gap).
+
+### 9:30 AM Session Note
+- HELD - no trades. DIS (core, only planned entry) SKIPPED: core 6/8 held -> fill = 7, fails prompt gate <=6 positions after fill (rulebook allows 8). Gate not overridden; matches Nov-Dec precedent. Pre-market plan did not account for the prompt gate. Satellite 0/5, no tradeable names.
+- DIS quote (3 polls, 14:31-14:33 UTC): bid stuck $124.69, ask $138.49 -> $132.21 (10.5% -> 5.9% wide); dv20 $1.74B, S&P 500 -> feed artifact, not an illiquidity skip. No DIS news in 6h feed.
+- Book (~9:32 ET): equity $87,773, cash $9,354 (10.66%) > 5% floor. No hard-cut breaches (worst core PG +0.13%, best ICE +3.04%); no tightens. SPHY -5.25%, $22.13 vs stop $21.565 (~2.6% away). All 8 GTC trails live, none moved down (CTAS ratcheted to $204.30, ICE $162.09). Benzinga 6h: PG, V neutral/+; no thesis breaks.
+- Pattern for Friday: stale prompt caps (6 pos / 6 trades / 20%) vs rulebook (8 / 8 / 25%) again blocked an entry - owner sync still pending. SGOV stop 7f438f1c expires 12-24 18:00 UTC, NOT renewed this run (needs cancel/replace; owner/rule decision) - due by 12-23.
