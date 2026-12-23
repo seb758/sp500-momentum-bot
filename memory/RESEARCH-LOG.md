@@ -11625,3 +11625,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - SGOV (income) stop renewed a day before expiry: cancelled 5% trail 7f438f1c ($95.703, exp 12-24), placed fixed GTC stop $95.71 on 16 sh (order 52e9fe80, live, exp 2027-03-23). Fixed instead of trailing because a fresh 5% trail (~$95.30) would move the stop down. It no longer ratchets; 0.99 sh still unstopped.
 - Book (~9:33 ET): equity $87,742, cash $9,354 (10.66%) > 5% floor. No hard-cut breaches (worst core CTAS -0.46%, best ICE +3.00%); no tightens. SPHY -5.24%, $22.135 vs stop $21.565 (~2.6% away). All 8 stops live, none moved down. Benzinga 6h: no thesis breaks. PCE/GDP results not checked this run.
 - Pattern for Friday: 2nd straight session where stale prompt caps (6 pos / 6 trades / 20%) vs rulebook (8 / 8 / 25%) blocked DIS - owner sync still pending.
+
+### 11 AM Session Note
+- HOLD - no trades. No "### Approved Trades (verified)" list today (DIS, core, skipped at 9:30 on the prompt position cap), so no buys. Core 6/8 positions, 1/8 wk; satellite 0/5, 0/5.
+- Risk sweep (~11:20 ET): no hard-cut breaches - worst core CTAS -0.10% (cut $209.83, ~6.9% away), PG +0.29%; best ICE +3.16%. No tightens (none >= +15%). All 8 GTC stops live, none moved down (ratchets: ICE $162.37, PG $158.01, V $397.60; SGOV fixed $95.71). Equity $87,685, cash $9,354 (10.67%) > 5% floor. SPHY (income) -5.30%, $22.12 vs stop $21.565 (~2.5% away).
+- Benzinga/Alpaca 24h: ICE Autonomous PT $205->$207 (+), LH Argus PT $430 (+); none for CTAS, PG, V, VLTO. No thesis breaks; no sharp moves -> no Gemini call.
