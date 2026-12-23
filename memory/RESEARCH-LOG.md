@@ -11618,3 +11618,10 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 ### Decision: HOLD
 - DIS is the only fundable idea and is blocked by the market-open prompt cap; PCE lands before the open. If the cap no longer binds, ONE partial DIS entry is allowed only if live px > 50-day, no news break, quote rule passes, and post-trade cash >= 5% floor.
 - No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found, see data gap).
+
+
+### 9:30 AM Session Note
+- HELD - no buys or sells. DIS (core, only planned entry) SKIPPED: core 6/8 held -> fill = 7, fails prompt gate <=6 positions after fill (rulebook allows 8). Gate not overridden. Satellite 0/5, no tradeable names. DIS quote (3 polls, 14:31-14:33 UTC): 6.8% -> 6.0% -> 0.9% wide, S&P 500 -> feed artifact, not an illiquidity skip; news neutral/+ (Goldman PT $155).
+- SGOV (income) stop renewed a day before expiry: cancelled 5% trail 7f438f1c ($95.703, exp 12-24), placed fixed GTC stop $95.71 on 16 sh (order 52e9fe80, live, exp 2027-03-23). Fixed instead of trailing because a fresh 5% trail (~$95.30) would move the stop down. It no longer ratchets; 0.99 sh still unstopped.
+- Book (~9:33 ET): equity $87,742, cash $9,354 (10.66%) > 5% floor. No hard-cut breaches (worst core CTAS -0.46%, best ICE +3.00%); no tightens. SPHY -5.24%, $22.135 vs stop $21.565 (~2.6% away). All 8 stops live, none moved down. Benzinga 6h: no thesis breaks. PCE/GDP results not checked this run.
+- Pattern for Friday: 2nd straight session where stale prompt caps (6 pos / 6 trades / 20%) vs rulebook (8 / 8 / 25%) blocked DIS - owner sync still pending.
