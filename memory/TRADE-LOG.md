@@ -4416,3 +4416,20 @@ Core now 6/8 positions, 1/8 buys this week. Cash $9,354 (10.72%) > 5% floor ($4,
 
 ### 2026-12-23 — STOP RENEWAL SGOV (income) — no shares traded (market-open)
 Shares covered: 16 of 16.99 | Old: 5% trailing GTC $95.703 (7f438f1c, expiring 12-24 18:00 UTC; cancelled) | New: fixed GTC stop $95.71 (order 52e9fe80, placed 14:33:11 UTC, status new, expires 2027-03-23) | Reason: old order about to expire; a fresh 5% trail at ~$100.32 would sit at ~$95.30, below the prior stop ("never move a stop down"). Fixed stop does not ratchet.
+
+## Dec 23 — 3pm Snapshot (Day 122, Wednesday)
+**Portfolio:** $87,764.81 | **Cash:** $9,353.61 (10.66%) | **Day P&L:** +$294.21 (+0.34%, vs Dec 22 3pm) | **Phase P&L:** -$12,235.19 (-12.24%)
+**Core exposure:** $57,752.76 (65.80% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,658.45 (23.54% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| CTAS | core | 38 | $225.62 | $225.81 | +0.67% | +$7.22 (+0.08%) | 10% trailing ($204.30) |
+| ICE | core | 50 | $174.75 | $180.06 | +0.68% | +$265.50 (+3.04%) | 10% trailing ($162.55) |
+| LH | core | 26 | $373.40 | $380.00 | +0.28% | +$171.60 (+1.77%) | 10% trailing ($347.91) |
+| PG | core | 60 | $174.67 | $175.41 | +0.85% | +$44.22 (+0.42%) | 10% trailing ($158.09) |
+| V | core | 25 | $429.72 | $441.42 | +0.62% | +$292.50 (+2.72%) | 10% trailing ($397.60) |
+| VLTO | core | 75 | $113.93 | $116.385 | +0.39% | +$184.13 (+2.15%) | 10% trailing ($105.43) |
+| SGOV | income | 16.989473856 | $100.52 | $100.32 | +0.02% | -$3.40 (-0.20%) | fixed GTC ($95.71, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.1426 | +0.01% | -$1,042.09 (-5.21%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today; DIS (core) was skipped at 9:30 on the prompt's 6-position cap (rulebook allows 8). Core 6/8 positions, 1 trade this week; satellite 0/5, 0 trades. All six core names are green on the day and vs entry; SPY ~$732.95 (+0.6%). Risk sweep found no hard-cut breaches: closest CTAS +0.08% (cut $209.83, ~7.1% away) and PG +0.42% (cut $162.45, ~7.4% away). No tightens (best ICE +3.04%). All 8 GTC stops live, none moved down (today's ratchets: ICE $162.55, PG $158.09, V $397.60). SGOV stop was renewed at 9:30 as a fixed $95.71 stop (exp 2027-03-23), which closes the expiry flag; 0.99 fractional sh remains unstopped. News feed 28h: ICE PT $207 (+), LH Argus PT $430 (+); no thesis breaks. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: cash 10.66% idle (Income 23.54% vs 15% cap blocks sweep, wk 7, owner trim pending); SPHY -5.21% (stop ~2.6% away); Gemini outage (wk 8); early close Thu 12-24, closed Fri 12-25. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 18th day running).
