@@ -11630,3 +11630,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HOLD - no trades. No "### Approved Trades (verified)" list today (DIS, core, skipped at 9:30 on the prompt position cap), so no buys. Core 6/8 positions, 1/8 wk; satellite 0/5, 0/5.
 - Risk sweep (~11:20 ET): no hard-cut breaches - worst core CTAS -0.10% (cut $209.83, ~6.9% away), PG +0.29%; best ICE +3.16%. No tightens (none >= +15%). All 8 GTC stops live, none moved down (ratchets: ICE $162.37, PG $158.01, V $397.60; SGOV fixed $95.71). Equity $87,685, cash $9,354 (10.67%) > 5% floor. SPHY (income) -5.30%, $22.12 vs stop $21.565 (~2.5% away).
 - Benzinga/Alpaca 24h: ICE Autonomous PT $205->$207 (+), LH Argus PT $430 (+); none for CTAS, PG, V, VLTO. No thesis breaks; no sharp moves -> no Gemini call.
+
+### 3 PM Session Note
+- HOLD - no trades. No "### Approved Trades (verified)" list today, so no buys. Core 6/8 positions, 1 trade this week; satellite 0/5, 0 trades.
+- Risk sweep (~2:01pm ET): no hard-cut breaches - all core green vs entry, lowest CTAS +0.08% (cut $209.83, ~7.1% away); best ICE +3.04%. No tightens (none >= +15%). All 8 GTC stops live, none moved down. SGOV 0.99 fractional sh unstopped (unchanged). SPHY (income) -5.21%, $22.14 vs stop $21.565 (~2.6% away).
+- News feed 28h: ICE PT $207 (+), LH Argus PT $430 (+). No thesis breaks. Friday review: stale prompt caps vs rulebook blocked DIS 2 sessions running; EOD email down 18 days.
+- Risky positions closed today: none.
