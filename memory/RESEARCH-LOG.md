@@ -11636,3 +11636,48 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Risk sweep (~2:01pm ET): no hard-cut breaches - all core green vs entry, lowest CTAS +0.08% (cut $209.83, ~7.1% away); best ICE +3.04%. No tightens (none >= +15%). All 8 GTC stops live, none moved down. SGOV 0.99 fractional sh unstopped (unchanged). SPHY (income) -5.21%, $22.14 vs stop $21.565 (~2.6% away).
 - News feed 28h: ICE PT $207 (+), LH Argus PT $430 (+). No thesis breaks. Friday review: stale prompt caps vs rulebook blocked DIS 2 sessions running; EOD email down 18 days.
 - Risky positions closed today: none.
+
+## 2026-12-24 — Pre-market Research (Thursday, early close 1:00pm ET)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-23; PG, V, SGOV marks are pre-market, the rest still show the 12-23 close (equity $87,796 vs last_equity $87,727).
+
+### Account
+- Equity: $87,796 | Cash: $9,354 (10.65%; floor 5% = $4,390) - ~$4.96k above floor. Buying power $257,054 (margin-inflated; no leverage used). Daytrade count: not in payload.
+- Core: $57,760 (65.79%, 6/8; weekly 1/8) | Satellite: $0 (0%, 0/5; weekly 0/5) | Income: $20,683 (23.56% vs 15% cap, 7th week above): SGOV $1,705 (-0.16%), SPHY $18,978 (-5.09%).
+- Combined Core+Satellite 65.79% (above 60% Patience-rule threshold).
+- Core vs entry: ICE $180.26 (+3.15%), V $442.14 (+2.89%), VLTO $116.32 (+2.10%), LH $379.71 (+1.69%), PG $175.71 (+0.59%; cut $162.45, ~7.5% away), CTAS $225.12 (-0.22%; cut $209.83, ~6.8% away). No hard-cut breaches; no tightens (best < +15%).
+- Live GTC stops (8, all "new", none moved down): 10% trailing CTAS $204.30, ICE $162.55, LH $347.91, PG $158.09, V $397.60, VLTO $105.43; SPHY 5% trailing $21.565 (~2.7% away); SGOV fixed $95.71 on 16 sh (exp 2027-03-23). SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired); narrowed retry on gemini-3.5-flash-lite HTTP 429 (quota). No Gemini output used.
+- **Fallback = Alpaca news feed (24h) + WebSearch (labelled).** Futures/VIX/macro figures come from search summaries; source pages not opened, so not directly verified. **DATA GAPS:** today's economic releases not confirmed (jobless claims timing/consensus not found); SGOV/SPHY returned no feed news.
+
+### Market Context
+- Futures (WebSearch): **S&P modestly higher, ~+0.1% to +0.2%** (BBN Times 7,455 Wed evening; sources disagree on level). **VIX 15.68** (premarketdaily; was ~17.2 on 12-23).
+- Driver (WebSearch): **US-China trade truce extended 6 months** (+); chips rebounded 12-23 after Tuesday's export-control selloff; oil falling.
+- 12-23 (WebSearch): S&P 7,378.44 (+0.82%), Dow back above 50,000. Nov headline PCE 3.8% y/y (cons. 3.7%), **core PCE 3.4% y/y, ~3-year high** (m/m +0.2%, one source +0.3%); Q3 GDP 3rd est. 4.3%, in line.
+- SPY 12-23 close $734.44 (+0.79%, Alpaca), 0.6% below its 50-day $739.20.
+- **Close 1:00pm ET today; closed Fri 12-25.** The 3pm window lands after the close: any risk action must happen at 9:30 or 11am.
+
+### Overnight news - held / watchlist (Alpaca feed, 24h)
+- Held: PG UBS top pick for 2027 (+); V Canada holiday spend +3.5% (+); ICE Autonomous PT $207 (+); LH JPM conference 01-12 (neutral). CTAS, VLTO: none. **No thesis breaks in feed.**
+- Watchlist: PANW to acquire Terra Security (neutral). DIS Needham items conflict (Buy PT $135->$160 vs "Neutral" reiterated) - treat rating as no Sell only. REGN, CRL, DLTR, ADP, TYL, BDX, CPAY: none.
+- 50-day check (Alpaca bars, 12-23 close): PANW +28.2%, DIS $134.94 +11.3%, REGN +11.1%, CPAY +6.3%, DLTR +6.1%, CRL $352.73 +4.2%, ADP +2.4%, BDX +1.3%, TYL +0.2%. Held: V +4.9%, ICE +4.7%, LH +4.6%, PG +4.1%, VLTO +2.3%, CTAS +1.5%.
+
+### Core trade ideas
+- ~$4.96k above floor -> at most ONE partial entry (~5.5% equity). SGOV only $1.7k, so no full-size entry is fundable.
+  - **DIS (35, Comm. Services):** FY26 FCF $10.6B vs $10.1B (carried), no Sell, +11.3% above 50-day $121.27 after +2.1% on 12-23 - now getting extended (REGN is skipped at a similar +11%). Ref ~$134.94, max 36 sh (~$4,858; post-trade cash ~$4,496 > floor). 10% trail ~$121.45, cut $125.49, target $161.93 (+20%), R:R 2:1.
+  - **Gate conflict (3rd session):** routines/market-open.md caps core at 6 positions after fill; rulebook allows 8. Book is at 6, so DIS stays blocked unless a core position closes or the owner syncs the prompt.
+  - Backup watch: CRL (7) - Dec rating still not found; ADP (34) - Hold rating.
+  - Skip: PANW/REGN extended; DLTR and CPAY ratings unverified; TYL/BDX thin 50-day margin.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalyst dates to check. DYN (PDUFA 01-21) binary-watch only.
+
+### Risk factors
+- Half-day, thin liquidity, then a 3-day market closure (gap risk trailing stops do not cover). Core PCE at a ~3-year high; SPY still below 50-day. SPHY ~2.7% above trail - a fill would free ~$18.5k cash. Income 23.6% vs 15% cap (wk 7) - owner trim pending; Gemini outage wk 8; EOD email failing 18 days (per 12-23 log; not re-tested).
+- Friday 12-25 is a holiday: weekly review/screen refresh still needs to run, or the 12-18 watchlist goes stale next week.
+
+### Decision: HOLD
+- DIS is the only fundable idea; it is blocked by the market-open prompt cap, more extended than yesterday, and a half-day before a 3-day closure is a poor entry window.
+- No email (no held position below hard cut; no satellite catalyst resolved; no negative major geopolitical event found).
