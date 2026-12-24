@@ -11681,3 +11681,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 ### Decision: HOLD
 - DIS is the only fundable idea; it is blocked by the market-open prompt cap, more extended than yesterday, and a half-day before a 3-day closure is a poor entry window.
 - No email (no held position below hard cut; no satellite catalyst resolved; no negative major geopolitical event found).
+
+### 9:30 AM Session Note
+- HELD - no trades. DIS (core, only planned idea) SKIPPED: core 6/8 held -> fill = 7, fails prompt gate <=6 positions after fill (rulebook allows 8). Gate not overridden; pre-market decision was HOLD anyway (extended, half-day before 3-day closure). Satellite 0/5, no tradeable names. DIS quote (3 polls, 14:31-14:32 UTC): 7.7% -> 7.7% -> 2.6% wide, S&P 500 -> feed artifact, not an illiquidity skip.
+- Book (~9:32 ET): equity $87,860, cash $9,354 (10.65%) > 5% floor. No hard-cut breaches (all core green vs entry: lowest CTAS +0.16%, best ICE +3.18%); no tightens. SPHY -5.07%, $22.175 vs stop $21.565 (~2.8% away). All 8 GTC stops live, none moved down (V ratcheted to $399.10). Alpaca news 6h: none for held names/DIS.
+- Pattern for Friday: 3rd straight session where stale prompt caps (6 pos / 6 trades / 20%) vs rulebook (8 / 8 / 25%) blocked DIS - owner sync still pending. SPHY stop expires 2027-01-12; a fresh 5% trail (~$21.07) would sit below $21.565 - plan a fixed-stop renewal as done for SGOV.
