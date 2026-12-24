@@ -4433,3 +4433,20 @@ Shares covered: 16 of 16.99 | Old: 5% trailing GTC $95.703 (7f438f1c, expiring 1
 | SPHY | income | 856 | $23.36 | $22.1426 | +0.01% | -$1,042.09 (-5.21%) | 5% trailing ($21.565) |
 
 **Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today; DIS (core) was skipped at 9:30 on the prompt's 6-position cap (rulebook allows 8). Core 6/8 positions, 1 trade this week; satellite 0/5, 0 trades. All six core names are green on the day and vs entry; SPY ~$732.95 (+0.6%). Risk sweep found no hard-cut breaches: closest CTAS +0.08% (cut $209.83, ~7.1% away) and PG +0.42% (cut $162.45, ~7.4% away). No tightens (best ICE +3.04%). All 8 GTC stops live, none moved down (today's ratchets: ICE $162.55, PG $158.09, V $397.60). SGOV stop was renewed at 9:30 as a fixed $95.71 stop (exp 2027-03-23), which closes the expiry flag; 0.99 fractional sh remains unstopped. News feed 28h: ICE PT $207 (+), LH Argus PT $430 (+); no thesis breaks. No satellite positions or catalysts pending. Snapshot ~2pm ET. Flags: cash 10.66% idle (Income 23.54% vs 15% cap blocks sweep, wk 7, owner trim pending); SPHY -5.21% (stop ~2.6% away); Gemini outage (wk 8); early close Thu 12-24, closed Fri 12-25. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 18th day running).
+
+## Dec 24 — 3pm Snapshot (Day 123, Thursday, early close 1:00pm ET)
+**Portfolio:** $88,430.06 | **Cash:** $9,353.61 (10.58%) | **Day P&L:** +$665.25 (+0.76%, vs Dec 23 3pm) | **Phase P&L:** -$11,569.94 (-11.57%)
+**Core exposure:** $58,359.46 (65.99% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,716.99 (23.43% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| CTAS | core | 38 | $225.62 | $228.38 | +1.45% | +$104.88 (+1.22%) | 10% trailing ($205.63) |
+| ICE | core | 50 | $174.75 | $183.16 | +1.61% | +$420.50 (+4.81%) | 10% trailing ($163.66) |
+| LH | core | 26 | $373.40 | $381.27 | +0.41% | +$204.62 (+2.11%) | 10% trailing ($347.91) |
+| PG | core | 60 | $174.67 | $176.45 | +0.75% | +$106.62 (+1.02%) | 10% trailing ($158.75) |
+| V | core | 25 | $429.72 | $447.97 | +1.64% | +$456.25 (+4.25%) | 10% trailing ($402.75) |
+| VLTO | core | 75 | $113.93 | $117.65 | +1.14% | +$279.00 (+3.27%) | 10% trailing ($105.99) |
+| SGOV | income | 16.989473856 | $100.52 | $100.37 | +0.04% | -$2.55 (-0.15%) | fixed GTC ($95.71, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $22.21 | +0.18% | -$984.40 (-4.92%) | 5% trailing ($21.565) |
+
+**Notes:** Market was already closed at this run (early close 1:00pm ET; snapshot ~2:01pm ET), so no trade was possible; none was needed. No "### Approved Trades (verified)" list today. Core 6/8 positions, 1 trade this week; satellite 0/5, 0 trades. All six core names are green on the day and vs entry; SPY $740.08 (+0.8%, IEX). Risk sweep found no hard-cut breaches: closest PG +1.02% (cut $162.45, ~7.9% away) and CTAS +1.22% (cut $209.83, ~8.1% away). No tightens (best ICE +4.81%). All 8 GTC stops live, none moved down; 0.99 fractional SGOV sh remains unstopped. News feed 28h: PG UBS top pick for 2027 (+), V Canada holiday spend (+); no thesis breaks. No satellite positions or catalysts pending. Next open Mon 12-28 9:30 ET: 3-day closure = gap risk the stops do not cover. Flags: cash 10.58% idle (Income 23.43% vs 15% cap blocks sweep, wk 7, owner trim pending); SPHY -4.92% (stop ~2.9% away; order expires 2027-01-12); Gemini outage (wk 8); Friday 12-25 holiday - weekly review/screen refresh still needs to run before Monday. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 19th day running).

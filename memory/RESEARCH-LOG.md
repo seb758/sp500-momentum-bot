@@ -11691,3 +11691,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HOLD - no trades. No "### Approved Trades (verified)" list today, so no buys. Core 6/8 positions, 1/8 wk; satellite 0/5, 0/5.
 - Risk sweep (~11:10 ET, last window before the 1:00pm close): equity $88,107, cash $9,354 (10.62%), core $58,049 (65.88%). All six core names green vs entry: V +3.76%, ICE +3.47%, VLTO +2.86%, LH +1.96%, CTAS +0.71% (cut $209.83, ~7.7% away), PG +0.57% (cut $162.45, ~7.5% away). No cuts, no tightens (best < +15%). SPHY (income) -4.99%, $22.195 vs stop $21.565 (~2.8% away).
 - All 8 GTC stops live, none moved down (ratchets today: V $402.66, ICE $163.55, CTAS $205.17, VLTO $105.68, PG $158.23). Alpaca news 4h: none for held names; no thesis breaks. No satellite positions or catalysts.
+
+### 3 PM Session Note
+- HOLD - no trades. Market already closed (1:00pm ET early close; run at ~2:01pm ET) and no "### Approved Trades (verified)" list today. Core 6/8 positions, 1 trade this week; satellite 0/5, 0 trades.
+- Risk sweep on closing marks: no hard-cut breaches - all core green vs entry, lowest PG +1.02% (cut $162.45, ~7.9% away); best ICE +4.81%. No tightens (none >= +15%). All 8 GTC stops live, none moved down. SGOV 0.99 fractional sh unstopped (unchanged). SPHY (income) -4.92%, $22.21 vs stop $21.565 (~2.9% away).
+- News feed 28h: PG UBS top pick (+), V Canada spend (+). No thesis breaks. For the weekly review: on early-close days the 3pm window cannot trade, so 11am is the last risk window; stale prompt caps vs rulebook blocked DIS 3 sessions; EOD email down 19 days.
+- Risky positions closed today: none.
