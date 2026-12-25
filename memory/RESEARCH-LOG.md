@@ -11734,3 +11734,7 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 
 ### Decision: HOLD
 - Market closed. No email (no held position below hard cut; no satellite catalyst; no major geopolitical event found, but 12-25 news coverage was a data gap).
+
+### 9:30 AM Session Note
+- HELD - no trades. US market closed (Christmas); pre-market decision was HOLD with no planned tickers, so no quotes or gate checks were run. Next open Mon 12-28 9:30 ET.
+- Book unchanged from the 12-24 close (~14:32 UTC): equity $88,352, cash $9,354 (10.59%). Core 6/8, 1 trade this week; satellite 0/5, 0 trades. All 8 GTC stops live, no fills, none moved down.
