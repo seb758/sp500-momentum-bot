@@ -11738,3 +11738,7 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 ### 9:30 AM Session Note
 - HELD - no trades. US market closed (Christmas); pre-market decision was HOLD with no planned tickers, so no quotes or gate checks were run. Next open Mon 12-28 9:30 ET.
 - Book unchanged from the 12-24 close (~14:32 UTC): equity $88,352, cash $9,354 (10.59%). Core 6/8, 1 trade this week; satellite 0/5, 0 trades. All 8 GTC stops live, no fills, none moved down.
+
+### 11 AM Session Note
+- HOLD - no trades. US market closed (Christmas) and no "### Approved Trades (verified)" list today. Core 6/8 positions, 1 trade this week; satellite 0/5, 0 trades.
+- Risk sweep on 12-24 closing marks (~11:10 ET): equity $88,352, cash $9,354 (10.59%), unchanged. No cuts (all core green vs entry, lowest PG +1.04%); no tightens (best V +4.12%). All 8 GTC stops live, none moved down. SPHY (income) -4.92%, $22.21 vs stop $21.565 (~2.9% away). Alpaca news 24h: none for held names; no thesis breaks.
