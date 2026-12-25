@@ -169,7 +169,103 @@ CRDO/VICR/SEZL/DAVE/PACS/STRL not re-checked this week (already confirmed
 core-ineligible and satellite-sector-mismatched eight refreshes running; no
 new information would change that).
 
-## Current — Week of 2026-12-18
+## Current — Week of 2026-12-25
+
+Twenty-third weekly screen refresh (weekly-review workflow, run 2026-12-25,
+market closed). **Full re-screen (fallback-sourced):** Gemini down (404
+default `gemini-2.5-flash`; 429 quota on `gemini-3.5-flash-lite` override);
+no Gemini output used. Constituent universe = **S&P 500 table (503
+symbols)** parsed raw from the GitHub `datasets/s-and-p-500-companies` CSV
+(AAPL/MSFT/NVDA/HON/BRK.B/PG spot-checked present). 500 ranked on Alpaca
+bars through the 12-24 close: avg rank of 3M and 6M return vs SPY (SPY 3M
+-4.0%, 6M +1.5%), 50/200-day MA. Skipped (short history): FDXF, HONA, VYLR.
+FMP: cashflow 402 on all 17 names tried; rating worked for CSCO, DIS, HCA
+only -> fundamentals via WebSearch summaries (source pages not opened -
+network policy) or carried from prior verified lists (labelled).
+
+**Corporate-action guard (HELD off, unverified):** MRNA (177% one-day move
+08-19; 6M +271%), PTC 33%, OKTA 29%, PLTR 29%, IDXX 22%, APP 31%. FTNT -20%
+10-29 verified as a real earnings reaction (see not added).
+
+### Core (S&P 500 momentum + FCF)
+
+| Ticker | Momentum Rank | 3M Rel. Return vs SPY | FCF Trend | Analyst Rating | Notes |
+|---|---|---|---|---|---|
+| PANW | 4 | +37.7% (6M +63.1%) | FQ1'27 adj FCF $1.9B vs $1.7B (carried) | Wells PT $540, Citizens Buy PT $525 (12-18/21) | IT (cybersecurity). +28.5% above 50-day - prefer pullback entry |
+| REGN | 5 | +37.2% (6M +64.3%) | Stable (carried) | Buy/OW majority (carried); BofA 2027 pick | Health Care. +11.1% above 50-day - extended |
+| GEN | 11 | +55.8% (6M +32.7%) | FY27 YTD FCF $753M, +47% (WebSearch, FQ2 release 10-28) | Hold consensus; Evercore PT $39 (12-18) | **New.** IT (consumer security). FY27 guide raised; +11.4% above 50-day |
+| CRL | 12 | +27.1% (6M +65.4%) | Improving (carried 12-04) | **Rating verified:** Wells init Overweight (12-09), BofA PT $400 (12-15) | Health Care. +6.0% above 50-day. Reverify flag cleared |
+| DIS | 14 | +32.4% (6M +36.4%) | FY26 FCF $10.6B vs $10.1B (carried) | FMP B; Goldman PT $155, no Sell | Comm. Services. +11.9% above 50-day - extended |
+| TYL | 18 | +29.7% (6M +37.5%) | Record Q3 FCF $277M +11.9% (carried) | KeyBanc init Overweight (12-16), Wells PT $500 | IT (gov software). Only +1.0% above 50-day - recheck on fresh bars; cut at -7% 12-16 |
+| LH | 20 | +27.2% (6M +38.9%) | Q3 FCF $412M vs $281M (carried) | Argus Buy PT $430 (12-23) | Health Care. **Held (core)** |
+| BR | 23 | +25.1% (6M +42.2%) | FQ1'27 FCF $76M vs $13M (WebSearch, 11-03 release) | BofA init Buy (12-07), Needham PT raise | **New.** Industrials (data processing). GAAP EPS fell on a non-cash crypto mark |
+| ADP | 25 | +24.5% (6M +40.5%) | ~+10% FY26 (carried) | Hold; JPM upgrade to Neutral (12-09) | Industrials. FQ2 report 01-27 |
+| ICE | 26 | +21.9% (6M +45.3%) | 9M adj FCF $3.7B vs $3.2B +16% (carried) | Autonomous PT $207; no Sell | Financials (exchanges). **Held (core)** |
+| FOXA | 27 | +21.6% (6M +46.4%) | FQ1'27 FCF $503M vs -$234M (WebSearch; World Cup timing helps) | 11 Buy / 5 Hold / 1 Sell; Goldman init Buy PT $85 | **New.** Comm. Services. +8.3% this week, +10.1% above 50-day |
+| CPAY | 30 | +22.3% (6M +40.1%) | Q3 FCF ~$500M; 9M OCF +4% (carried) | **Rating verified:** BMO init Outperform, Piper Overweight PT $549, Redburn Buy PT $586 (12-08/16) | Financials (payments). Reverify flag cleared, but check the reported BILL Holdings bid with TPG and the new CFO before entry |
+| V | 31 | +25.8% (6M +31.5%) | FY26 FCF $22.1B vs $21.6B (carried) | Truist Buy (12-18, FMP) | Financials. **Held (core)** |
+| WTW | 32 | +25.0% (6M +32.5%) | 9M FCF $1.1B vs $838M (WebSearch, Q3 release) | PTs raised Dec (Jefferies $436, TD Cowen $459); no Sell found | **New.** Financials (insurance broker). Q3 rev +8% |
+| DLTR | 35 | +33.2% (6M +17.4%) | Q3 FCF $122M vs -$57M (WebSearch, 11-24 release) | **Rating verified:** mixed - JPM OW $177, Truist Buy $169, BMO Underperform $112 | Cons. Staples. -2.5% this week; reverify flag cleared |
+| VLTO | 37 | +25.1% (6M +29.6%) | Q3 FCF $304M +18% YoY (carried) | BNP PT $145; no Sell | Industrials. **Held (core)** |
+| BDX | 46 | +19.6% (6M +34.7%) | FY26 FCF $2.9B +42.5% (carried) | BTIG init Buy PT $250 (12-04) | Health Care (medtech). +2.0% above 50-day - recheck |
+| CSCO | 49 | +28.9% (6M +15.6%) | FQ1'27 OCF $4.4B vs $3.2B, +36% (WebSearch; capex not found) | FMP B+; Evercore Outperform, Rosenblatt Buy (Nov) | **New.** IT (networking). +23.7% above 50-day - prefer pullback entry |
+| PG | 58 | +24.7% (6M +16.9%) | Stable (carried) | UBS top pick 2027; no Sell | Cons. Staples. **Held (core)** |
+| CTAS | 62 | +18.2% (6M +31.3%) | FQ1 FCF $465M vs $313M (carried) | Truist Buy PT $240 (12-21) | Industrials. **Held (core)**, bought 12-21; just outside top-60 - kept as held name |
+
+**Sector mix (20 names):** Health Care 4 (REGN, CRL, LH, BDX = 20%), IT 4
+(PANW, GEN, TYL, CSCO = 20%), Industrials 4 (BR, ADP, VLTO, CTAS = 20%),
+Financials 4 (ICE, CPAY, V, WTW = 20%), Cons. Staples 2 (DLTR, PG = 10%),
+Comm. Services 2 (DIS, FOXA = 10%) - 6 sectors. Semis 0/20 (AMD rank 420,
+NVDA 482, MU 484); CSCO is the only AI-hardware-adjacent name. No sector
+over the 40% cap.
+
+**Dropped (0).** All 15 prior names still pass momentum and the 50-day gate.
+**Fundamentals not added:** CBOE (3; 9M OCF $2.27B but no prior-year
+comparison found - data unavailable), CME (19; FCF not found - data
+unavailable), VRSN (38; Q3 OCF $268M vs $308M), HCA (42; 9M OCF $8.8B vs
+$10.3B), FTNT (50; Q3 FCF +52% but split ratings incl. Wells Underweight,
+BofA downgrade, +29.6% above 50-day), GEHC (55; Citi downgrade to Sell
+12-09, only +0.7% above 50-day), SN (2; FCF negative YTD, carried), NDAQ
+(15; FCF conflicting, carried), MSI (17; FCF declining, carried), MA (28;
+OCF -6.2%, carried), AMGN (60; FCF -12%, carried).
+**Failed FCF gate (carried):** BIIB (10), CDW (8), MCK (13), CAH (43).
+**Not checked (list full / verification budget):** CHTR (9; +31.5% above
+50-day), DPZ, CVNA, MRSH, AJG, ROIV, VRSK, CMCSA, ANET, LNG, COR, OMC, LMT,
+P, EW, ABNB, CCI. **Below 50-day:** ACN, ROP, HAS, ALLE.
+
+### Satellite (small-cap biotech / industrials)
+
+| Ticker | Sub-sector | YoY Growth | Analyst Rating | Catalyst | Catalyst Date | Max Loss If Catalyst Fails | Notes |
+|---|---|---|---|---|---|---|---|
+| ETON | Biotech (specialty/rare disease pharma) | Q3 rev $57.9M, +158%; FY26 guide raised to >=$175M | 4 Buy / 0 Hold / 0 Sell; PTs $80-82 | FDA decisions: Libervant ages 6-11 NDA; Khindivi label expansion | PDUFA 2027-03-29; 2027-05-28 | Assumed -25% gap: -$1,657 (1.9% of equity) at 7.5% cap; -$1,104 at 5% | Cap $2.0B; 3M +24.1%, 6M +92.5%, +14.3% above 50-day; $46M/day. +44% 08-14 verified (Q2 beat + raise). -6.4% this week; heavy insider sales |
+| HRMY | Biotech | Q3 WAKIX rev $268.9M, +12.3%; 9M +19.4% | Moderate Buy (6 Buy / 3 Hold / 1 Sell); Oppenheimer PT $80 | Pitolisant GR FDA decision; Neurelis ($585M cash) deal close, HSR pending | PDUFA 2027-04-01; close Q1 2027 | Assumed -30% gap: -$1,988 (2.3% of equity) at 7.5% cap; -$1,325 at 5% | Cap $2.4B; 3M +4.1%, 6M +14.8%, +14.5% above 50-day; 2.3x volume 12-18. Q3 EPS missed ($0.81 vs $1.00) |
+| IRWD | Biotech (GI pharma) | Q3 rev $133.0M vs $122.1M, +9% | Jefferies Buy PT $7 (12-02), Oppenheimer init Outperform (12-15) | Price jump with volume: +14% on 2.3x volume on the Jefferies upgrade; FY26 guide raised to $485-510M | Resolved 12-02 | No dated binary; 15% trail = -$1,325 at 10% cap | Cap $1.05B; 3M +57.5%, 6M +52.0%, +29.6% above 50-day - extended, only ~10% below the $7 PT; prefer pullback |
+| CDRE | Industrials (defense/safety) | Q3 sales $202.9M, +30% (10% organic ex-Distribution) | Buy (5 Buy); avg PT $44.40 | Contract awards: ~$25M RCMP shields, third BMO order; FY26 guide low end raised | Resolved (cited with 11-04 results) | No dated binary; 15% trail = -$1,325 at 10% cap | Cap $1.4B; 3M +27.1%, 6M +14.4%, +4.1% above 50-day; $15M/day. Director Kanders sold 1.417M sh (reported 12-02). Lowest conviction - catalyst is 7 weeks old, needs fresh confirmation |
+
+Max-loss gap sizes are planning assumptions, not forecasts; equity $88,352.
+Position cap is 7.5% if held through a listed PDUFA date, else 10%.
+Satellite entries still need the catalyst re-confirmed on the day.
+
+**Sourcing:** Alpaca momentum scan of ~170 small-cap biotech/industrial
+tickers (hand-built list, not a full-universe screen), then FMP profile for
+market cap/sector, Alpaca news feed and WebSearch for catalyst, growth and
+ratings (Gemini down).
+**Rejected:** FEIM ($19M space contract award 12-16, FQ2 rev +35%, cap
+$1.1B - FMP classes it Technology, so outside the biotech/industrials box;
+also +39.5% above 50-day), XNCR (Q3 rev $116.5M vs $21.0M, cap $2.8B - no
+near-term dated catalyst; next data 1H27/2H27), VSTS (rev flat; Teamsters
+strike 12-17), ADMA (cap at the $3B limit; no dated catalyst), AMPH (rev
++8%; no dated catalyst), ANIP (6M rel. -8.5%; Barclays downgrade 12-07),
+NVRI (Q3 growth not found), MNKD (no catalyst found). Out of cap range:
+XERS, VRDN, AXGN, KNSA, VCEL, TARS, AMTM, TPC, LOAR (estimated).
+**Binary watch only (NOT tradeable):** DYN (PDUFA 01-21-2027; pre-revenue -
+fails growth gate; 3M +18.1%, 6M -14.2%, +4.8% above 50-day).
+**2-strike sub-sector status:** biotech 0 strikes; industrials 0 strikes.
+
+
+## History
+
+### Week of 2026-12-18
 
 Twenty-second weekly screen refresh (weekly-review workflow, run 2026-12-18).
 **Full re-screen (fallback-sourced):** Gemini down (404 default
@@ -248,9 +344,6 @@ above 50-day, 3M rel. +17.1%; pre-revenue - fails growth gate), CBIO
 pre-revenue, no own catalyst). PRAX (PDUFA 01-29) cap >$3B; Pharming
 (PHAR, 01-30) illiquid ADR.
 **2-strike sub-sector status:** biotech 0 strikes; industrials 0 strikes.
-
-
-## History
 
 ### Week of 2026-12-11
 
