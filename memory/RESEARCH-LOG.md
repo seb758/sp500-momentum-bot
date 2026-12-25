@@ -11697,3 +11697,40 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Risk sweep on closing marks: no hard-cut breaches - all core green vs entry, lowest PG +1.02% (cut $162.45, ~7.9% away); best ICE +4.81%. No tightens (none >= +15%). All 8 GTC stops live, none moved down. SGOV 0.99 fractional sh unstopped (unchanged). SPHY (income) -4.92%, $22.21 vs stop $21.565 (~2.9% away).
 - News feed 28h: PG UBS top pick (+), V Canada spend (+). No thesis breaks. For the weekly review: on early-close days the 3pm window cannot trade, so 11am is the last risk window; stale prompt caps vs rulebook blocked DIS 3 sessions; EOD email down 19 days.
 - Risky positions closed today: none.
+
+## 2026-12-25 — Pre-market Research (Friday, Christmas - market CLOSED)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-24; all marks = 12-24 close. No trade windows today; next open Mon 12-28 9:30 ET.
+
+### Account
+- Equity: $88,352 | Cash: $9,354 (10.59%; floor 5% = $4,418) - ~$4.94k above floor. Buying power $258,610 (margin-inflated; no leverage used). Daytrade count: not in payload.
+- Core: $58,282 (65.97%, 6/8; 1 trade this week) | Satellite: $0 (0%, 0/5; 0 trades) | Income: $20,717 (23.45% vs 15% cap, still above): SGOV $1,705 (-0.15%), SPHY $19,012 (-4.92%).
+- Core vs entry: V $447.41 (+4.12%), ICE $181.88 (+4.08%), VLTO $117.65 (+3.27%), LH $381.27 (+2.11%), CTAS $228.32 (+1.20%; cut $209.83, ~8.1% away), PG $176.49 (+1.04%; cut $162.45, ~8.0% away). No hard-cut breaches; no tightens (best < +15%).
+- Live GTC stops (8, all "new", none moved down): 10% trailing CTAS $205.63, ICE $163.66, LH $347.91, PG $158.75, V $402.75, VLTO $105.99; SPHY 5% trailing $21.565 (~2.9% away; exp 2027-01-12); SGOV fixed $95.71 on 16 sh. SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED (week 8):** default gemini-2.5-flash HTTP 404 (retired); narrowed retry on gemini-3.5-flash-lite HTTP 429 (quota). No Gemini output used.
+- **Fallback = Alpaca news feed + Alpaca bars + WebSearch (labelled).** WebSearch returned no 12-24 recap, no 12-25 headlines and no 12-24 company news. **DATA GAPS (not fabricated): futures, 12-24 VIX close, 12-25 world news.** Last VIX in log: 15.68 (12-24 pre-market, WebSearch).
+
+### Market Context
+- SPY 12-24 close $740.23 (+0.79%, Alpaca) - **back above its 50-day** ($738.61, +0.2%); it was below on 12-23.
+- US equity markets closed today; no releases confirmed. Next week (WebSearch, one thin preview page, dates unverified): FOMC minutes and China PMI; markets closed Fri 01-01. Thin year-end liquidity.
+
+### Overnight news - held / watchlist (Alpaca feed)
+- Last 28h: zero items for any held or watchlist name. 48h window shows only items already logged 12-23/12-24 (PG UBS top pick, V Canada spend, ICE PT $207, LH JPM conference, PANW/Terra, DIS Needham). **No thesis breaks in feed;** the feed is quiet for the holiday, so re-check Monday.
+- 50-day check (Alpaca bars, 12-24 close): PANW +28.5%, DIS $136.27 +11.9%, REGN +11.1%, CPAY +7.1%, CRL $360.28 +6.0%, DLTR +5.2%, ADP $317.59 +3.8%, BDX +2.0%, TYL +1.0%. Held: V +6.2%, ICE +5.3%, LH +4.6%, PG +4.6%, VLTO +3.1%, CTAS +2.7%.
+
+### Core trade ideas
+- None (market closed). For Monday: ~$4.94k above floor -> at most ONE partial entry (~5.5% equity); SGOV only $1.7k, SPHY not a funding source.
+  - DIS (35): more extended (+11.9%) and blocked by the market-open prompt cap (6 positions; rulebook 8). CRL (7): Dec rating still not found. ADP (34): Hold rating.
+  - Any Monday entry needs fresh research and the refreshed watchlist, not this entry.
+
+### Satellite trade ideas
+- None - 0 tradeable satellite names on current watchlist; no catalyst dates to check. DYN (PDUFA 01-21) binary-watch only.
+
+### Risk factors
+- 3-day closure: gap risk Monday that trailing stops do not cover. Futures/VIX unknown. SPHY ~2.9% above trail - a fill would free ~$18.5k cash. Income 23.4% vs 15% cap - owner trim pending; Gemini outage wk 8; EOD email failing 19 days (per 12-24 log; not re-tested).
+- **Weekly review/screen refresh is due today despite the holiday;** without it Monday trades off the 12-18 watchlist.
+
+### Decision: HOLD
+- Market closed. No email (no held position below hard cut; no satellite catalyst; no major geopolitical event found, but 12-25 news coverage was a data gap).
