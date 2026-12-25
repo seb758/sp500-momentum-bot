@@ -3326,3 +3326,111 @@ income $20,741 (23.8%), cash $17,927 (20.6%).
 -2.0% in a +3% S&P week (~-5pp), 0/4 closed trades, 3 hard cuts at the
 low, Core+Sat back under 60%, satellite empty wk 4 - rules followed, but
 the outcome was poor.
+
+## Week ending 2026-12-25
+
+_(Holiday week: early close Thu 12-24, closed Fri 12-25. Marks = 12-24 close.)_
+
+### Stats
+| Metric | Value |
+|---|---|
+| Starting portfolio | $87,194.64 (per 12-18 review) |
+| Ending portfolio | $88,352.18 (Alpaca equity, 12-24 close) |
+| Week return | +$1,157.54 (+1.33%) |
+| S&P 500 week | +1.77% (SPY close 12-18 $727.39 -> 12-24 $740.23, Alpaca bars; Gemini 404/429) |
+| Bot vs S&P | -0.44pp |
+| Core trades | 1 (W:0 / L:0 / open:1) - CTAS entry |
+| Satellite trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | n/a (no closed trades) |
+| Best trade | n/a (no closes); best open V +4.12% (core) |
+| Worst trade | n/a (no closes); worst open SPHY -4.92% (income) |
+| Profit factor | n/a (no closed trades) |
+
+Phase P&L: -11.65% vs $100k start. Realized this week: $0.
+
+### Closed Trades
+| Ticker | Sleeve | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|---|
+| — | — | — | — | — | No closed trades this week |
+
+### Open Positions at Week End
+| Ticker | Sleeve | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|---|
+| V | core | $429.72 | $447.41 | +$442.25 (+4.12%) | 10% trailing ($402.75) |
+| ICE | core | $174.75 | $181.88 | +$356.50 (+4.08%) | 10% trailing ($163.66) |
+| VLTO | core | $113.93 | $117.65 | +$279.00 (+3.27%) | 10% trailing ($105.99) |
+| LH | core | $373.40 | $381.27 | +$204.62 (+2.11%) | 10% trailing ($347.91) |
+| CTAS | core | $225.62 | $228.32 | +$102.60 (+1.20%) | 10% trailing ($205.63) |
+| PG | core | $174.67 | $176.49 | +$109.02 (+1.04%) | 10% trailing ($158.75) |
+| SPHY | income | $23.36 | $22.21 | -$984.40 (-4.92%) | 5% trailing ($21.565, ~2.9% away; order exp 01-12) |
+| SGOV | income | $100.52 | $100.37 | -$2.55 (-0.15%) | fixed GTC ($95.71, 16 of 16.99 sh; exp 03-23) |
+
+Exposure (equity $88,352.18): core $58,282 (66.0%), satellite $0 (0%),
+income $20,717 (23.4%), cash $9,354 (10.6%).
+
+### Watchlist Refresh
+- Core: 5 added (GEN - YTD FCF +47%; BR - FQ1 FCF $76M vs $13M; FOXA - FQ1
+  FCF $503M vs -$234M; WTW - 9M FCF $1.1B vs $838M; CSCO - FQ1 OCF +36%), 0
+  dropped. 20 names (was 15). 500 of 503 symbols ranked on Alpaca bars
+  through 12-24. Fundamentals: FMP cashflow 0/17 -> WebSearch or carried.
+  Rating flags cleared for CRL, CPAY, DLTR. Not added: CBOE and CME (FCF
+  data unavailable), VRSN and HCA (OCF down), FTNT (split ratings), GEHC
+  (Citi Sell). All 6 held core names stay on.
+- Satellite: 4 added (ETON, HRMY, IRWD biotech; CDRE industrials), 0
+  dropped. **First tradeable names in 5 weeks**, found by scanning ~170
+  small caps on price first, then checking catalysts. Rejected: FEIM (FMP:
+  Technology), XNCR (no near-term catalyst), VSTS, ADMA, AMPH, ANIP, NVRI,
+  MNKD. DYN binary watch only. See WATCHLIST.md.
+- **Core sector mix (20):** Health Care 4 (REGN, CRL, LH, BDX = 20%), IT 4
+  (PANW, GEN, TYL, CSCO = 20%), Industrials 4 (BR, ADP, VLTO, CTAS = 20%),
+  Financials 4 (ICE, CPAY, V, WTW = 20%), Cons. Staples 2 (DLTR, PG = 10%),
+  Comm. Services 2 (DIS, FOXA = 10%) - 6 sectors. Semis 0/20. No sector over
+  the 40% cap.
+
+### What Worked
+- All 6 core positions green vs entry; no hard cuts or stop-outs.
+- CTAS (core) filled at $225.62 with its 10% trail live ~1 min later - second
+  week of same-session stops.
+- Core+Satellite deployment 66.0%, back above the 60% Patience flag.
+- SGOV stop renewed a day before expiry as a fixed $95.71 stop, so it did not
+  move down.
+
+### What Didn't Work
+- Lagged the S&P by 0.44pp: 34% of equity sat in Income and cash.
+- **Stale prompt caps blocked DIS (core) 3 sessions running** (prompt 6
+  positions vs rulebook 8). DIS rose from the $130.73 planned reference to
+  $136.27 (+4.2%), about $205 missed on 37 sh.
+- **Income 23.4% vs 15% cap, 7th week**; SPHY -$984 is the only material
+  loser and its trail is ~2.9% away.
+- Satellite empty all week (5th week); prior screens searched catalyst
+  calendars first and missed names with revenue and momentum.
+- Infra: Gemini outage continues (404/429); Gmail SMTP blocked 20 days; FMP
+  402 on most names.
+
+### Key Lessons
+- For satellite, screen price first, then look for the catalyst. One week of
+  evidence - use again next Friday before writing it into the rulebook.
+- Early-close days have no 3pm trade window; 11am is the last risk window.
+
+### Adjustments for Next Week
+- No TRADING-STRATEGY.md change (no rule proved or failed over 2+ weeks;
+  core risk caps untouched).
+- Only ~$4.9k is free above the 5% floor and SGOV holds $1.7k, so expect at
+  most one partial entry. Core candidates on fresh bars: CRL, WTW, BR, CPAY.
+  Satellite: ETON or HRMY, catalyst re-confirmed on the day.
+- Renew the SPHY stop before 01-12 as a fixed GTC stop >= $21.57 (a fresh 5%
+  trail would sit lower).
+- Owner action (repeat, high): sync routine prompts to the rulebook caps
+  (core 8 positions / 8 trades / 25%; satellite 5 / 5 / 10%, 7.5% binary).
+  At 6 held, every new core entry is blocked until this is done.
+- Owner action (repeat, high): authorize the Income trim to the 15% cap
+  (~$7.5k SPHY -> SGOV/cash) to fund core slots 7-8.
+- Owner action (repeat): fix `scripts/gemini_research.sh` model/quota; fix
+  Gmail SMTP egress or switch notification channel.
+- Watch: markets closed Fri 01-01; DYN PDUFA 01-21 (not tradeable); ADP
+  report 01-27.
+
+### Overall Grade: B-
++1.3% with every core name green and stops handled cleanly, but it lagged
+the S&P, a valid entry was blocked three times by stale prompt caps, and
+Income stayed over its cap for a 7th week.
