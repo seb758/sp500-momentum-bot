@@ -11742,3 +11742,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 ### 11 AM Session Note
 - HOLD - no trades. US market closed (Christmas) and no "### Approved Trades (verified)" list today. Core 6/8 positions, 1 trade this week; satellite 0/5, 0 trades.
 - Risk sweep on 12-24 closing marks (~11:10 ET): equity $88,352, cash $9,354 (10.59%), unchanged. No cuts (all core green vs entry, lowest PG +1.04%); no tightens (best V +4.12%). All 8 GTC stops live, none moved down. SPHY (income) -4.92%, $22.21 vs stop $21.565 (~2.9% away). Alpaca news 24h: none for held names; no thesis breaks.
+
+### 3 PM Session Note
+- HOLD - no trades. US market closed (Christmas; Alpaca clock is_open=false) and no "### Approved Trades (verified)" list today. Core 6/8 positions, 1 trade this week; satellite 0/5, 0 trades.
+- Risk sweep on 12-24 closing marks: no hard-cut breaches - all core green vs entry, lowest PG +1.04% (cut $162.45, ~8.0% away); best V +4.12%. No tightens (none >= +15%). All 8 GTC stops live, none moved down. SGOV 0.99 fractional sh unstopped (unchanged). SPHY (income) -4.92%, $22.21 vs stop $21.565 (~2.9% away).
+- News feed 28h: none for held names; no thesis breaks. For the weekly review: refresh is due before Mon 12-28 9:30 ET; EOD email down 20 days.
+- Risky positions closed today: none.
