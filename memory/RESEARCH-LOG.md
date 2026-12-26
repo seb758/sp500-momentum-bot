@@ -11748,3 +11748,47 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Risk sweep on 12-24 closing marks: no hard-cut breaches - all core green vs entry, lowest PG +1.04% (cut $162.45, ~8.0% away); best V +4.12%. No tightens (none >= +15%). All 8 GTC stops live, none moved down. SGOV 0.99 fractional sh unstopped (unchanged). SPHY (income) -4.92%, $22.21 vs stop $21.565 (~2.9% away).
 - News feed 28h: none for held names; no thesis breaks. For the weekly review: refresh is due before Mon 12-28 9:30 ET; EOD email down 20 days.
 - Risky positions closed today: none.
+
+## 2026-12-26 — Pre-market Research (Saturday, market closed)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-25; all marks = 12-24 close. No trade windows today; next open Mon 12-28 9:30 ET.
+
+### Account
+- Equity: $88,352 | Cash: $9,354 (10.59%; floor 5% = $4,418) - ~$4.94k above floor. Buying power $258,610 (margin-inflated; no leverage used). Daytrade count: not in payload.
+- Core: $58,282 (65.97%, 6/8) | Satellite: $0 (0%, 0/5) | Income: $20,717 (23.45% vs 15% cap, still above): SGOV $1,705 (-0.15%), SPHY $19,012 (-4.92%). Weekly trade counts reset Monday.
+- Core vs entry: V $447.41 (+4.12%), ICE $181.88 (+4.08%), VLTO $117.65 (+3.27%), LH $381.27 (+2.11%), CTAS $228.32 (+1.20%; cut $209.83, ~8.1% away), PG $176.49 (+1.04%; cut $162.45, ~8.0% away). No hard-cut breaches; no tightens (best < +15%).
+- Live GTC stops (8, all "new", unchanged): 10% trailing CTAS $205.63, ICE $163.66, LH $347.91, PG $158.75, V $402.75, VLTO $105.99; SPHY 5% trailing $21.565 (~2.9% away; exp 2027-01-12); SGOV fixed $95.71 on 16 sh. SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED:** default gemini-2.5-flash HTTP 404 (retired); narrowed retry on gemini-3.5-flash-lite HTTP 429 (quota). No Gemini output used.
+- **Fallback = Alpaca news feed (48h) + Alpaca bars + WebSearch (labelled).** WebSearch figures come from search summaries; source pages not opened. **DATA GAPS:** no 12-25/12-26 world news found; no December news found for IRWD or CDRE. Futures: n/a (weekend).
+
+### Market Context
+- 12-24 close (WebSearch: TheStreet, Benzinga): **S&P 500 7,431 (+0.7%)**, highest close since 11-13. **VIX 14.83** (TheStreet; Benzinga says 14.95). Fills the 12-24 VIX gap in the 12-25 entry. SPY $740.23, +0.2% above its 50-day $738.61 (Alpaca).
+- Week ahead (WebSearch, Newsquawk; entries conflict, dates tentative): FOMC minutes Wed 12-30 14:00 ET; jobless claims Thu 12-31; markets closed Fri 01-01.
+
+### Overnight news - held / watchlist (Alpaca feed, 48h)
+- Held: zero items. **No thesis breaks in feed;** holiday-quiet, so re-check Monday.
+- Watchlist: CSCO five-year Etisalat UAE agreement, 12-24 (+). All others: none.
+- WebSearch: ETON reported to have acquired US HEMANGEOL rights (12-20 headline, one low-quality source, unverified). HRMY/Neurelis $585M deal still expected to close Q1 2027.
+- 50-day check (Alpaca bars, 12-24 close): all 24 watchlist names above. Under +7%: WTW +5.5%, BR +6.2%, CRL +6.0%, DLTR +5.2%, ADP +3.8%, BDX +2.0%, TYL +1.0%. Held: V +6.2%, ICE +5.3%, LH +4.6%, PG +4.6%, VLTO +3.1%, CTAS +2.7%.
+
+### Core trade ideas (Monday planning only - not approved)
+- ~$4.94k above floor -> at most ONE partial entry across both sleeves; SGOV only $1.7k, SPHY not a funding source.
+  - **CRL (12, Health Care):** ref $360.28, max 13 sh (~$4,684). 10% trail ~$324.25, cut $335.06, target $432.34 (+20%), R:R 2:1. Rating now verified (Wells Overweight, BofA PT $400). Adds to Health Care alongside LH.
+  - **WTW (32, Financials):** ref $355.69, max 13 sh (~$4,624). Trail ~$320.12, cut $330.79, target $426.83, R:R 2:1. Would be a 3rd Financial with V and ICE.
+  - **BR (23, Industrials):** ref $198.30, max 24 sh (~$4,759). Trail ~$178.47, cut $184.42, target $237.96, R:R 2:1. Would be a 3rd Industrial with CTAS and VLTO.
+  - **Gate conflict persists:** routines/market-open.md caps core at 6 positions after fill; rulebook allows 8. Core is at 6, so any new core entry stays blocked until the owner syncs the prompt.
+  - Skip on extension: PANW, CSCO, DIS, REGN, GEN, FOXA (all +10% or more above 50-day).
+
+### Satellite trade ideas (Monday planning only - not approved)
+- Catalyst dates: **none within 5 trading days** - ETON PDUFA 2027-03-29, HRMY PDUFA 2027-04-01; IRWD and CDRE catalysts already resolved, no dated binary.
+  - **ETON (biotech):** ref $69.28, max 63 sh (~$4,365, 4.9% of equity). 15% trail/cut ~$58.89, target $90.06 (+30%), R:R 2:1. Assumed -25% gap = -$1,091 (1.2% of equity). Needs catalyst and HEMANGEOL confirmed on the day; +14.3% above 50-day.
+  - HRMY: backup, same re-confirmation. IRWD extended (+29.6%); CDRE catalyst stale.
+
+### Risk factors
+- Weekend gap risk Monday that trailing stops do not cover; thin year-end liquidity. SPHY ~2.9% above trail - a fill would free ~$18.5k cash; renew before 01-12 as a fixed stop >= $21.57. Income 23.4% vs 15% cap - owner trim pending; Gemini still down; EOD email failing 20 days (per 12-25 log; not re-tested).
+
+### Decision: HOLD
+- Market closed. Monday needs fresh bars, quotes and news before any entry.
+- No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found, though weekend news coverage was a data gap).
