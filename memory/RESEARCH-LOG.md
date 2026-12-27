@@ -11792,3 +11792,46 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 ### Decision: HOLD
 - Market closed. Monday needs fresh bars, quotes and news before any entry.
 - No email (no held position below hard cut; no satellite catalyst resolved; no major geopolitical event found, though weekend news coverage was a data gap).
+
+## 2026-12-27 — Pre-market Research (Sunday, market closed)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 12-25; all marks = 12-24 close. No trade windows today; next open Mon 12-28 9:30 ET.
+
+### Account
+- Equity: $88,352 | Cash: $9,354 (10.59%; floor 5% = $4,418) - ~$4.94k above floor. Buying power $258,610 (margin-inflated; no leverage used). Daytrade count: not in payload.
+- Core: $58,282 (65.97%, 6/8) | Satellite: $0 (0%, 0/5) | Income: $20,717 (23.45% vs 15% cap, still above): SGOV $1,705 (-0.15%), SPHY $19,012 (-4.92%). Weekly trade counts reset Monday.
+- Core vs entry: V $447.41 (+4.12%), ICE $181.88 (+4.08%), VLTO $117.65 (+3.27%), LH $381.27 (+2.11%), CTAS $228.32 (+1.20%; cut $209.83, ~8.1% away), PG $176.49 (+1.04%; cut $162.45, ~8.0% away). No hard-cut breaches; no tightens (best < +15%).
+- Live GTC stops (8, all "new", unchanged): 10% trailing CTAS $205.63, ICE $163.66, LH $347.91, PG $158.75, V $402.75, VLTO $105.99; SPHY 5% trailing $21.565 (~2.9% away; exp 2027-01-12); SGOV fixed $95.71 on 16 sh. SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED:** default gemini-2.5-flash HTTP 404 (retired); narrowed retry on gemini-3.5-flash-lite HTTP 429 (quota). No Gemini output used.
+- **Fallback = Alpaca news feed (72h) + WebSearch (labelled).** WebSearch figures come from search summaries; source pages not opened (two fetches blocked by network policy). **DATA GAPS:** no Sunday-evening futures yet; no fresh VIX (search figures undated and conflicting). Last VIX in log: 14.83 (12-24 close).
+- **Correction to 12-26 entry (ETON):** the US HEMANGEOL rights deal is not December news. It was announced 2026-03-02, effective 05-01 (WebSearch: Finviz, RTTNews). Not a fresh catalyst.
+
+### Market Context
+- **Strait of Hormuz - new weekend tanker incidents (WebSearch: Al Jazeera, Gulf News, Pakistan Today):** Iran says at least four tankers caught fire after hitting mines (counts conflict across reports: 4, 6, 11 over two days). US disputes it (Bessent: false; CENTCOM: recognized lanes cleared). Not independently confirmed. Al Jazeera also reports a commercial vessel hit by a projectile off Saudi Arabia (12-27).
+- Iraq reported attacks on 10+ tankers off its southern coast in recent days (Times of Israel liveblog, 12-26). Iran FM: no substantive ceasefire talks underway with the US.
+- Oil: Brent ~$90.80, WTI ~$80.93 (WebSearch, newsletter source, 12-26); full trading resumes Monday. Weekend equity reaction unknown.
+- Week ahead: no scheduled US releases found for Mon 12-28 (WebSearch, one calendar page); FOMC minutes Wed 12-30 tentative (12-26 entry); markets closed Fri 01-01.
+
+### Overnight news - held / watchlist (Alpaca feed, 72h)
+- Held: zero items. **No thesis breaks in feed.** Oil shock read-through is indirect: a risk-off open would press SPHY (high yield) first.
+- REGN: feed item 12-27 on an FDA database recall entry for Libtayo. WebSearch: one-lot Class II recall (21,353 vials, sterility assurance), initiated 07-28, classified 08-24 - appears to be old news, but no December update could be confirmed.
+- CSCO: Etisalat UAE agreement (12-24, already logged). All other watchlist names: none.
+- 50-day check: no new bars since the 12-24 close; 12-26 figures stand.
+
+### Core trade ideas (Monday planning only - not approved)
+- Unchanged from 12-26 (same prices): CRL ref $360.28 max 13 sh, cut $335.06; WTW ref $355.69 max 13 sh, cut $330.79; BR ref $198.30 max 24 sh, cut $184.42. Target +20%, R:R 2:1. ~$4.94k above floor -> at most ONE partial entry across both sleeves.
+- **Gate conflict persists:** routines/market-open.md caps core at 6 positions after fill; rulebook allows 8. Core is at 6, so any new core entry stays blocked until the owner syncs the prompt.
+- Oil headlines argue for waiting for the open to settle before any entry.
+
+### Satellite trade ideas (Monday planning only - not approved)
+- Catalyst dates: **none within 5 trading days** - ETON PDUFA 2027-03-29, HRMY PDUFA 2027-04-01; IRWD and CDRE catalysts already resolved, no dated binary.
+- ETON: ref $69.28, max 63 sh (~$4,365, 4.9% of equity), 15% trail/cut ~$58.89, target $90.06, R:R 2:1; assumed -25% gap = -$1,091 (1.2% of equity). Rests on the PDUFA dates only (see correction); re-confirm on the day. HRMY: backup, same re-confirmation.
+
+### Risk factors
+- Monday gap risk that trailing stops do not cover: Hormuz headlines after a closure since Thu 1pm ET, thin year-end liquidity. SPHY ~2.9% above trail - a fill would free ~$18.5k cash; renew before 01-12 as a fixed stop >= $21.57. Income 23.4% vs 15% cap - owner trim pending; Gemini still down.
+
+### Decision: HOLD
+- Market closed. Monday needs futures, VIX, oil and fresh quotes before any entry.
+- Urgent email attempted for the Hormuz escalation (disputed) - **FAILED** (curl 7: smtp.gmail.com:465 unreachable from sandbox).
