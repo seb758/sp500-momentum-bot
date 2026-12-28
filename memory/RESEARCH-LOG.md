@@ -11879,3 +11879,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pul
 ### Decision: HOLD
 - Fresh geopolitical shock, softer futures, SPY sitting on its 50-day, and core entries blocked by the 6-position prompt cap. No Approved Trades today.
 - Urgent email attempted (Cuba strike) - **FAILED** (curl 7: smtp.gmail.com:465 unreachable from sandbox); push notification requested instead.
+
+### 9:30 AM Session Note
+- HELD - no trades. Pre-market decision was HOLD with no Approved Trades. Planning ideas (CRL, WTW, BR core) also fail the prompt gate: core 6/8 held -> fill = 7 > 6 (rulebook allows 8); gate not overridden. ETON (satellite) not approved today; catalyst not re-confirmed. One quote poll only (14:31 UTC, wide opening prints: CRL 6%, WTW 12%, BR 13%, ETON 31%), so no spread verdicts.
+- Book (~9:32 ET): equity $88,438, cash $9,354 (10.58%) > 5% floor. SPY ~$737.2 (-0.4% vs 12-24 close), just below its 50-day ($738.61 as of 12-24). No hard-cut breaches (all core green vs entry: lowest PG +1.23%, best V +4.14%); no tightens. SPHY -4.97%, $22.20 vs stop $21.565 (~2.9% away). All 8 GTC stops live, none moved down (small ratchets: CTAS, ICE, PG, V, VLTO). Alpaca news 20h: none for held names/ideas.
+- Pattern for Friday: 4th straight trading session where stale prompt caps (6 pos / 6 trades / 20%) vs rulebook (8 / 8 / 25%) would block any new core entry - owner sync still pending.
