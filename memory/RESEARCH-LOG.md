@@ -11889,3 +11889,10 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pul
 - HELD - no buys, cuts or tightens. No "### Approved Trades (verified)" list today, so no buy source; weekly counts stay core 0/8, satellite 0/5.
 - Book (~11:10 ET): equity $88,503, cash $9,354 (10.57%) > 5% floor. SPY ~$735.93 (-0.6% vs 12-24 close), still below its 50-day ($738.61 as of 12-24); 5 of 6 core names green on the day (PG -0.25%). Core vs entry: ICE +4.31%, V +4.17%, VLTO +3.90%, LH +2.61%, CTAS +1.91%, PG +0.79% (cut $162.45, ~7.7% away). None near -7% or +15%.
 - Thesis check: all 6 core names are on the 12-25 watchlist; Alpaca news 24h: none for held names. No satellite positions. SPHY -4.99%, $22.195 vs stop $21.565 (~2.8% away). All 8 GTC stops live, none moved down (ratchets since 9:30 include CTAS $207.26, V $403.77, VLTO $106.68, ICE $164.54).
+
+### 3 PM Session Note
+- HELD - no buys, cuts or tightens. No "### Approved Trades (verified)" list today, so no buy source; weekly counts stay core 0/8, satellite 0/5.
+- Book (~2:02 ET): equity $88,447, cash $9,354 (10.58%) > 5% floor. SPY ~$737.93 (-0.3% vs 12-24 close), still just below its 50-day ($738.61 as of 12-24). Core vs entry: ICE +4.32%, V +4.06%, VLTO +3.66%, LH +2.57%, CTAS +2.01%, PG +0.61% (cut $162.45, ~7.6% away). None near -7% or +15%.
+- Thesis check: Alpaca news 30h: none for held names; no thesis breaks. No satellite positions or catalyst dates. SPHY -5.04%, $22.18 vs stop $21.565 (~2.8% away). All 8 GTC stops live, none moved down.
+- Pattern for Friday: this window now runs at ~2pm ET (19:00 UTC schedule, not adjusted for winter time), so "3pm" snapshots are ~2 hours before the close; prompt caps still lag the rulebook.
+- Risky positions closed today: none.
