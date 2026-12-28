@@ -11835,3 +11835,47 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 ### Decision: HOLD
 - Market closed. Monday needs futures, VIX, oil and fresh quotes before any entry.
 - Urgent email attempted for the Hormuz escalation (disputed) - **FAILED** (curl 7: smtp.gmail.com:465 unreachable from sandbox).
+
+## 2026-12-28 — Pre-market Research (Monday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pulled ~6:35am ET; balance_asof 12-25; marks mix thin pre-market prints with 12-24 closes (LH, VLTO, SGOV not yet marked).
+
+### Account
+- Equity: $88,378 | Cash: $9,354 (10.58%; floor 5% = $4,419) - ~$4.93k above floor. Buying power $258,682 (margin-inflated; no leverage used). Daytrade count: not in payload.
+- Core: $58,316 (65.98%, 6/8; weekly 0/8 - reset today) | Satellite: $0 (0%, 0/5; weekly 0/5) | Income: $20,708 (23.43% vs 15% cap, still above): SGOV $1,705 (-0.15%), SPHY $19,003 (-4.97%).
+- Core vs entry: V $447.33 (+4.10%), VLTO $117.65 (+3.27%), ICE $180.25 (+3.15%), LH $381.27 (+2.11%), CTAS $229.88 (+1.89%; cut $209.83, ~8.7% away), PG $177.46 (+1.60%; cut $162.45, ~8.5% away). No hard-cut breaches; no tightens (best < +15%).
+- Live GTC stops (8, all "new", unchanged): 10% trailing CTAS $205.63, ICE $163.66, LH $347.91, PG $158.75, V $402.75, VLTO $105.99; SPHY 5% trailing $21.565 (~2.9% away; exp 2027-01-12); SGOV fixed $95.71 on 16 sh. SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED:** default gemini-2.5-flash HTTP 404 (retired); narrowed retry on gemini-3.5-flash-lite HTTP 429 (quota). No Gemini output used.
+- **Fallback = Alpaca news feed (72h held / 48h watchlist) + Alpaca bars + WebSearch (labelled).** WebSearch figures come from search summaries; source pages not opened (one fetch blocked by network policy). **DATA GAP: no Monday VIX reading found** (last: 14.82-14.83, 12-24 close). Futures figures differ by source. Alpaca quotes still show the 12-24 close - no live spreads yet.
+
+### Market Context
+- **US struck Cuba (WebSearch: CBS, ABC, CNBC, Fox):** Trump announced a "precision strike" on a military facility/naval shipyard in Havana's port (drone and missile program). Officials told CBS it was limited, with no further strikes planned; Trump threatened a far larger attack if Cuba retaliates. Early reports; details may change.
+- Futures (WebSearch): **S&P about -0.3% to -0.6%, NDX -0.5% to -0.9%, Dow -0.3%.** Second driver: bill curbing China access to advanced AI chips, reported as becoming law. ORCL -3.6% pre-market on an OpenAI targets report.
+- Oil (WebSearch): Brent ~$90.7, about flat vs $90.80 Thursday settle; WTI ~$81.2-81.4. Hormuz tanker incidents (12-27 entry) did not spike crude; the Iranian mine claims remain unconfirmed.
+- SPY 12-24 close $740.23, only +0.2% above its 50-day $738.61 (Alpaca) - a -0.3% or larger open puts it back below.
+- Calendar: no scheduled US releases confirmed for today; FOMC minutes Wed 12-30 (~14:00 ET, Newsquawk); markets closed Fri 01-01.
+
+### Overnight news - held / watchlist (Alpaca feed)
+- Held: zero items; WebSearch found nothing dated today. **No thesis breaks found.**
+- DIS: 'Avengers: Doomsday' led the holiday box office again, $118M (+). REGN: Libtayo recall listing (12-27, already logged as likely old). All other watchlist names: none.
+- 50-day check (12-24 close; no newer bars): held ICE +5.3%, V +6.2%, LH +4.6%, PG +4.6%, VLTO +3.1%, CTAS +2.7%; candidates CRL +6.0%, BR +6.2%, WTW +5.5%, ETON +14.3%.
+
+### Core trade ideas (not approved today)
+- ~$4.93k above floor -> at most ONE partial entry across both sleeves (refs = 12-24 close). Target +20%, R:R 2:1:
+  - **CRL (12, Health Care):** ref $360.28, max 13 sh, 10% trail ~$324.25, cut $335.06, target $432.34.
+  - **WTW (32, Financials):** ref $355.69, max 13 sh, trail ~$320.12, cut $330.79, target $426.83.
+  - **BR (23, Industrials):** ref $198.30, max 24 sh, trail ~$178.47, cut $184.42, target $237.96.
+- **Gate conflict persists:** routines/market-open.md caps core at 6 positions after fill; rulebook allows 8. Core is at 6, so any new core entry stays blocked until the owner syncs the prompt.
+
+### Satellite trade ideas (not approved today)
+- Catalyst dates: **none within 5 trading days** - ETON PDUFA 2027-03-29, HRMY PDUFA 2027-04-01; IRWD and CDRE catalysts already resolved, no dated binary.
+- **ETON (biotech):** ref $69.28, max 63 sh (~$4,365, 4.9% of equity), 15% trail/cut ~$58.89, target $90.06, R:R 2:1; assumed -25% gap = -$1,091 (1.2% of equity). WebSearch again shows the Libervant decision due 2027-03-29; no news today. +14.3% above 50-day - extended into a risk-off open. HRMY: backup.
+
+### Risk factors
+- Cuba retaliation/escalation headlines plus Hormuz; gap risk at 9:30 that trailing stops do not cover; thin year-end liquidity. SPHY ~2.9% above trail - a fill would free ~$18.5k cash; renew before 01-12 as a fixed stop >= $21.57. Income 23.4% vs 15% cap - owner trim pending; Gemini still down.
+
+### Decision: HOLD
+- Fresh geopolitical shock, softer futures, SPY sitting on its 50-day, and core entries blocked by the 6-position prompt cap. No Approved Trades today.
+- Urgent email attempted (Cuba strike) - **FAILED** (curl 7: smtp.gmail.com:465 unreachable from sandbox); push notification requested instead.
