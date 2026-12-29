@@ -11940,3 +11940,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pul
 ### Decision: HOLD
 - Core entries blocked by the 6-position prompt cap; the only satellite idea (ETON) is falling without explanation; SPY sits on its 50-day. Core+Satellite 66% is above the 60% malfunction line. No Approved Trades today.
 - No urgent trigger (no cut breach, no failed catalyst, no new geopolitical shock) - no email sent.
+
+### 9:30 AM Session Note
+- HELD - no trades. Pre-market decision was HOLD with no Approved Trades. Planning ideas (CRL, WTW, BR core) also fail the prompt gate: core 6/8 held -> fill = 7 > 6 (rulebook allows 8); gate not overridden. ETON (satellite) not approved; Monday's drop still unexplained. One quote poll only (14:31 UTC, wide opening prints: CRL 12%, WTW 13%, BR 11%, ETON 32%), so no spread verdicts.
+- Book (~9:32 ET): equity $88,241, cash $9,354 (10.60%) > 5% floor. SPY ~$738.27 (flat vs 12-28 close), on its 50-day ($737.95 as of 12-28). Core vs entry: ICE +4.30%, V +4.11%, VLTO +3.36%, LH +2.13%, CTAS +1.46%, PG -0.15% (cut $162.45, ~6.9% away). No hard-cut breaches; no tightens. SPHY -5.12%, $22.165 vs stop $21.565 (~2.7% away). All 8 GTC stops live, none moved down.
+- Alpaca news 20h: BR PT raised to $260 from $230 (Raymond James, +); V and PG items immaterial; no thesis breaks.
+- Pattern for Friday: 5th straight trading session where stale prompt caps (6 pos / 6 trades / 20%) vs rulebook (8 / 8 / 25%) would block any new core entry - owner sync still pending.
