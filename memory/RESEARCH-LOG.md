@@ -11896,3 +11896,47 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pul
 - Thesis check: Alpaca news 30h: none for held names; no thesis breaks. No satellite positions or catalyst dates. SPHY -5.04%, $22.18 vs stop $21.565 (~2.8% away). All 8 GTC stops live, none moved down.
 - Pattern for Friday: this window now runs at ~2pm ET (19:00 UTC schedule, not adjusted for winter time), so "3pm" snapshots are ~2 hours before the close; prompt caps still lag the rulebook.
 - Risky positions closed today: none.
+
+## 2026-12-29 — Pre-market Research (Tuesday)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pulled ~6:35am ET; balance_asof 12-28; marks mix thin pre-market prints (LH, PG, V, SGOV) with 12-28 closes.
+
+### Account
+- Equity: $88,339 | Cash: $9,354 (10.59%; floor 5% = $4,417) - ~$4.94k above floor. Buying power $258,573 (margin-inflated; no leverage used). Daytrade count: not in payload.
+- Core: $58,285 (65.98%, 6/8; weekly 0/8) | Satellite: $0 (0%, 0/5; weekly 0/5) | Income: $20,700 (23.43% vs 15% cap, still above): SGOV $1,705 (-0.13%), SPHY $18,995 (-5.01%).
+- Core vs entry: ICE $182.04 (+4.17%), V $446.51 (+3.91%), VLTO $117.88 (+3.47%), LH $383.00 (+2.57%), CTAS $229.50 (+1.72%; cut $209.83, ~8.6% away), PG $175.01 (+0.19%; cut $162.45, ~7.2% away). No hard-cut breaches; no tightens (best < +15%).
+- Live GTC stops (8, all "new"): 10% trailing CTAS $207.44, ICE $164.54, LH $347.91, PG $159.31, V $403.77, VLTO $106.70; SPHY 5% trailing $21.565 (~2.8% away; exp 2027-01-12); SGOV fixed $95.71 on 16 sh. None moved down. SGOV 0.99 sh unstopped.
+
+### Data-quality notes
+- **Gemini FAILED:** default gemini-2.5-flash HTTP 404 (retired); narrowed retry on gemini-3.5-flash-lite HTTP 429 (quota). No Gemini output used.
+- **Fallback = Alpaca news feed (40h held / 24h watchlist) + Alpaca bars + WebSearch (labelled).** WebSearch figures come from search summaries; source pages not opened. No pre-market VIX print found (12-28 close only). Held-name WebSearch returned nothing usable for ICE, LH, VLTO, V.
+
+### Market Context
+- Futures (WebSearch): **about flat** - S&P -0.07% to -0.12% (Seeking Alpha, others); XTB says +0.1% to +0.2%. Sources disagree on direction.
+- 12-28 close (WebSearch): S&P 500 7,418.97 (-0.16%), Nasdaq -0.38%; **VIX 15.43** (+4%, intraday high 17.29). Cuba strike and China AI-chip curbs largely shrugged off.
+- SPY 12-28 close $738.58, +0.1% above its 50-day $737.95 (Alpaca) - no cushion.
+- Hormuz (WebSearch: CNBC, Iran International/Reuters): two tankers struck Monday near Oman (UKMTO); US says it destroyed an Iranian sea drone suspected of minelaying; no US-Iran talks. Brent ~$90.6-91.3 (settled $90.15 Mon), WTI ~$80.95. Continuation, not a new shock.
+- Calendar: Conference Board consumer confidence listed for 10:00 ET today, date **not confirmed**; Case-Shiller and Chicago PMI due this week, day unconfirmed. FOMC minutes Wed 12-30; markets closed Fri 01-01.
+
+### Overnight news - held / watchlist (Alpaca feed)
+- Held: V (Kazakhstan bank awards) and PG (AI field study) - immaterial. **No thesis breaks found.**
+- DIS: media reports of a possible DAZN partnership or acquisition (unconfirmed; watch capital outlay). IRWD: Ted Myles named COO/CFO effective 01-01. BDX: JPM conference in January. CSCO: community PR. All other watchlist names: none.
+- 50-day check (12-28 close): held V +5.9%, ICE +5.2%, LH +4.6%, PG +3.7%, CTAS +3.1%, VLTO +3.0%; candidates CRL +6.0%, BR +5.4%, WTW +5.3%, ETON +9.7%, HRMY +12.3%, IRWD +28.0%, CDRE +3.0%.
+
+### Core trade ideas (not approved today)
+- ~$4.94k above floor -> at most ONE partial entry across both sleeves (refs = 12-28 close). Target +20%, R:R 2:1 to trail:
+  - **CRL (12, Health Care):** ref $361.40, max 13 sh, 10% trail ~$325.26, cut $336.10, target $433.68.
+  - **WTW (32, Financials):** ref $356.28, max 13 sh, trail ~$320.65, cut $331.34, target $427.54.
+  - **BR (23, Industrials):** ref $197.42, max 25 sh, trail ~$177.68, cut $183.60, target $236.90.
+- **Gate conflict persists:** routines/market-open.md caps core at 6 positions after fill; rulebook allows 8. Core is at 6, so any new core entry stays blocked until the owner syncs the prompt.
+
+### Satellite trade ideas (not approved today)
+- Catalyst dates: **none within 5 trading days** - ETON PDUFA 2027-03-29, HRMY PDUFA 2027-04-01; IRWD and CDRE catalysts already resolved, no dated binary.
+- **ETON (biotech):** ref $66.83 (-3.5% Mon), max 65 sh (~$4,344, 4.9% of equity), 15% trail/cut ~$56.81, target $86.88, R:R 2:1; assumed -25% gap = -$1,086 (1.2% of equity). WebSearch again shows the Libervant decision due 2027-03-29; no news found for Monday's drop. Wait for it to stabilise. HRMY (-1.8% Mon): backup.
+
+### Risk factors
+- Hormuz/Cuba headlines; gaps that trailing stops do not cover; thin year-end liquidity; FOMC minutes tomorrow. SPHY ~2.8% above trail - a fill would free ~$18.5k cash; renew before 01-12 as a fixed stop >= $21.57. Income 23.4% vs 15% cap - owner trim pending; Gemini still down.
+
+### Decision: HOLD
+- Core entries blocked by the 6-position prompt cap; the only satellite idea (ETON) is falling without explanation; SPY sits on its 50-day. Core+Satellite 66% is above the 60% malfunction line. No Approved Trades today.
+- No urgent trigger (no cut breach, no failed catalyst, no new geopolitical shock) - no email sent.
