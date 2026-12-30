@@ -12014,3 +12014,11 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pul
 - HELD - no buys, cuts or tightens. No "### Approved Trades (verified)" list today, so no buy source; weekly counts stay core 0/8, satellite 0/5.
 - Book (~11:10 ET): equity $88,277, cash $9,354 (10.60%) > 5% floor. SPY ~$732.61 (-0.5% vs 12-29 close), further below its 50-day ($737.41 as of 12-29). Core vs entry: V +3.86%, ICE +3.82%, VLTO +3.26%, LH +2.54%, CTAS +2.28%, PG +0.01% (cut $162.45, ~7.0% away). None near -7% or +15%.
 - Thesis check: all 6 core names are on the 12-25 watchlist and above their 50-day; Alpaca news 20h: PG acquired skincare brand Drmtlgy (immaterial), CTAS Argus PT $255 (already logged); no thesis breaks. No satellite positions. SPHY -5.18%, $22.15 vs stop $21.565 (~2.6% away). All 8 GTC stops live, none moved down (ICE ratcheted to $164.83).
+
+### 3 PM Session Note
+- HELD - no buys, cuts or tightens. No "### Approved Trades (verified)" list today, so no buy source; weekly counts stay core 0/8, satellite 0/5.
+- Book (~2:02 ET): equity $88,047, cash $9,354 (10.62%) > 5% floor. SPY ~$729.07 (-1.0% vs 12-29 close), ~1.1% below its 50-day ($737.41 as of 12-29). All 6 core names red on the day. Core vs entry: ICE +3.46%, V +3.30%, VLTO +3.09%, LH +2.55%, CTAS +1.45%, PG -0.39% (cut $162.45, ~6.6% away). None near -7% or +15%.
+- FOMC minutes were due 14:00 ET, minutes before this pull; one WebSearch found no coverage yet, so content and reaction are NOT assessed here - check at pre-market.
+- Thesis check: Alpaca news 28h: PG/Drmtlgy and CTAS Argus PT only (both logged); all 6 above their 50-day (12-29 close averages); no thesis breaks. No satellite positions or catalyst dates. SPHY -5.24%, $22.135 vs stop $21.565 (~2.6% away). All 8 GTC stops live, none moved down.
+- Pattern for Friday: stale prompt caps (core 6) still block new core entries vs rulebook 8; EOD email has now failed 23 days running.
+- Risky positions closed today: none.
