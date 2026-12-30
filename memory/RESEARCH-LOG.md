@@ -12003,3 +12003,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pul
 ### Decision: HOLD
 - FOMC minutes this afternoon with SPY just below its 50-day; core entries blocked by the 6-position prompt cap; ETON not yet stabilised. Core+Satellite 66% is above the 60% malfunction line. No Approved Trades today.
 - No urgent email trigger (no cut breach, no failed catalyst, no new geopolitical shock) - no email sent. LH finding and standing blockers sent to owner by push notification.
+
+### 9:30 AM Session Note
+- HELD - no trades. Pre-market decision was HOLD with no Approved Trades (FOMC minutes 14:00 ET). Planning ideas (CRL, WTW, BR core) also fail the prompt gate: core 6/8 held -> fill = 7 > 6 (rulebook allows 8); gate not overridden. ETON (satellite) not approved. One quote poll only (14:31 UTC, wide opening prints: CRL 12%, WTW 12%, BR 12%, ETON 31%), so no spread verdicts.
+- Book (~9:31 ET): equity $88,446, cash $9,354 (10.58%) > 5% floor. SPY ~$736.41 mid (flat vs 12-29 close), just below its 50-day ($737.41 as of 12-29). Core vs entry: ICE +4.16%, V +4.07%, VLTO +3.33%, LH +2.98%, CTAS +2.39%, PG +0.33% (cut $162.45, ~7.3% away). No hard-cut breaches; no tightens. SPHY -5.05%, $22.18 vs stop $21.565 (~2.8% away). All 8 GTC stops live, none moved down.
+- Alpaca news 20h: only the CTAS Argus PT $255 raise (already logged); no thesis breaks.
+- Pattern for Friday: 6th straight trading session where stale prompt caps (6 pos / 6 trades / 20%) vs rulebook (8 / 8 / 25%) would block any new core entry - owner sync still pending.
