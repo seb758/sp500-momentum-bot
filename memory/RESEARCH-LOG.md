@@ -12084,3 +12084,10 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pul
 - Book (~11:10 ET): equity $87,343, cash $9,354 (10.71%) > 5% floor. SPY ~$722.4 (-1.0% vs 12-30 close), ~1.9% below its 50-day ($736.67 as of 12-30). All 6 core names red on the day: V -1.7%, VLTO -1.1%, CTAS -1.0%, PG -0.8%, ICE -0.5%, LH -0.5%. Core vs entry: ICE +3.02%, VLTO +1.82%, LH +1.75%, V +1.39%, CTAS +0.43%, PG -1.31% (cut $162.45, ~5.8% away). None near -7% or +15%.
 - Thesis check: all 6 still above their 50-day (12-30 averages; tightest VLTO +0.8%); Alpaca news 22h: LH PT $442 and ICE dollar-index only (both logged); no thesis breaks. V drop: no cause found in the feed. One WebSearch returned no same-day coverage, so Iran status and the cause of the SPY drop are NOT assessed. No satellite positions.
 - SPHY -5.67%, $22.035 vs stop $21.565 (~2.1% away, was ~2.6% Wed). All 8 GTC stops live, none moved down. Closed Fri: 3-day gap risk the stops do not cover.
+
+### 3 PM Session Note
+- HELD - no buys, cuts or tightens. No "### Approved Trades (verified)" list today, so no buy source; weekly counts stay core 0/8, satellite 0/5.
+- Book (~2:02 ET): equity $87,198 (-0.96% day), cash $9,354 (10.73%) > 5% floor. SPY ~$720.78 (-1.2% vs 12-30 close), ~2.2% below its 50-day ($736.67 as of 12-30). WebSearch summaries tie the drop to reports of possible US strikes on Iran (oil up ~6%); no decision reported. V -1.9%: no company-specific cause found. Core vs entry: ICE +2.69%, LH +1.77%, VLTO +1.62%, V +1.19%, CTAS -0.15%, PG -1.32% (cut $162.45, ~5.8% away). None near -7% or +15%.
+- Thesis check: all 6 still above their 50-day (12-30 averages; tightest VLTO +0.6%, CTAS +0.9%); no new held-name news; no thesis breaks. No satellite positions. SPHY -5.84%, $21.995 vs stop $21.565 (~2.0% away). All 8 GTC stops live, none moved down. Closed Fri: 3-day gap risk the stops do not cover.
+- Pattern for Friday: stale prompt caps (core 6) still block new core entries vs rulebook 8; EOD email has now failed 24 days running.
+- Risky positions closed today: none.
