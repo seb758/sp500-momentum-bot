@@ -12072,3 +12072,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pul
 
 ### Pre-market Session Note
 - Alert email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox); the same alert was requested as a push notification instead.
+
+### 9:30 AM Session Note
+- HELD - no trades. Pre-market decision was HOLD with no Approved Trades (Iran strike risk into the 3-day closure, SPY below its 50-day). Planning ideas (CRL, WTW, BR core) also fail the prompt gate: core 6/8 held -> fill = 7 > 6 (rulebook allows 8); gate not overridden. ETON (satellite) not approved. One quote poll only (wide opening prints: CRL 11%, WTW 12%, BR 12%, ETON 29%), so no spread verdicts.
+- Book (~9:31 ET): equity $87,801, cash $9,354 (10.65%) > 5% floor. SPY ~$728.20 mid (-0.2% vs 12-30 close), ~1.1% below its 50-day ($736.67 as of 12-30). Core vs entry: ICE +3.61%, VLTO +2.71%, V +2.62%, LH +2.19%, CTAS +1.38%, PG -0.93% (cut $162.45, ~6.1% away). No hard-cut breaches; no tightens. SPHY -5.52%, $22.07 vs stop $21.565 (~2.3% away). All 8 GTC stops live, none moved down.
+- Alpaca news 20h: LH Leerink PT $442 and ICE dollar-index item only (both already logged); no thesis breaks. Iran headlines NOT rechecked since pre-market.
+- Pattern for Friday: 7th straight trading session where stale prompt caps (6 pos / 6 trades / 20%) vs rulebook (8 / 8 / 25%) would block any new core entry - owner sync still pending.
