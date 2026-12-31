@@ -12078,3 +12078,9 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). Pul
 - Book (~9:31 ET): equity $87,801, cash $9,354 (10.65%) > 5% floor. SPY ~$728.20 mid (-0.2% vs 12-30 close), ~1.1% below its 50-day ($736.67 as of 12-30). Core vs entry: ICE +3.61%, VLTO +2.71%, V +2.62%, LH +2.19%, CTAS +1.38%, PG -0.93% (cut $162.45, ~6.1% away). No hard-cut breaches; no tightens. SPHY -5.52%, $22.07 vs stop $21.565 (~2.3% away). All 8 GTC stops live, none moved down.
 - Alpaca news 20h: LH Leerink PT $442 and ICE dollar-index item only (both already logged); no thesis breaks. Iran headlines NOT rechecked since pre-market.
 - Pattern for Friday: 7th straight trading session where stale prompt caps (6 pos / 6 trades / 20%) vs rulebook (8 / 8 / 25%) would block any new core entry - owner sync still pending.
+
+### 11 AM Session Note
+- HELD - no buys, cuts or tightens. No "### Approved Trades (verified)" list today, so no buy source; weekly counts stay core 0/8, satellite 0/5.
+- Book (~11:10 ET): equity $87,343, cash $9,354 (10.71%) > 5% floor. SPY ~$722.4 (-1.0% vs 12-30 close), ~1.9% below its 50-day ($736.67 as of 12-30). All 6 core names red on the day: V -1.7%, VLTO -1.1%, CTAS -1.0%, PG -0.8%, ICE -0.5%, LH -0.5%. Core vs entry: ICE +3.02%, VLTO +1.82%, LH +1.75%, V +1.39%, CTAS +0.43%, PG -1.31% (cut $162.45, ~5.8% away). None near -7% or +15%.
+- Thesis check: all 6 still above their 50-day (12-30 averages; tightest VLTO +0.8%); Alpaca news 22h: LH PT $442 and ICE dollar-index only (both logged); no thesis breaks. V drop: no cause found in the feed. One WebSearch returned no same-day coverage, so Iran status and the cause of the SPY drop are NOT assessed. No satellite positions.
+- SPHY -5.67%, $22.035 vs stop $21.565 (~2.1% away, was ~2.6% Wed). All 8 GTC stops live, none moved down. Closed Fri: 3-day gap risk the stops do not cover.
