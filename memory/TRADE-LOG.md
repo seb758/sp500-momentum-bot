@@ -4518,3 +4518,20 @@ Shares covered: 16 of 16.99 | Old: 5% trailing GTC $95.703 (7f438f1c, expiring 1
 | SPHY | income | 856 | $23.36 | $22.135 | -0.25% | -$1,048.60 (-5.24%) | 5% trailing ($21.565) |
 
 **Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today (pre-market HOLD). Core 6/8 positions, 0 trades this week; satellite 0/5, 0 trades. All 6 core names slipped, with SPY down more at ~$729.07 (-1.0%), ~1.1% below its 50-day ($737.41 as of 12-29). FOMC minutes were due 14:00 ET, just before this ~2:02pm ET snapshot; content and reaction not assessed. Risk sweep found no hard-cut breaches: closest PG -0.39% (cut $162.45, ~6.6% away) and CTAS +1.45% (cut $209.83, ~8.3% away). No tightens (best ICE +3.46%). All 8 GTC stops live, none moved down; 0.99 fractional SGOV sh remains unstopped. News feed 28h: PG and CTAS items already logged; no thesis breaks. No satellite positions or catalysts pending. Flags: LH data-breach claim to recheck Friday; cash 10.62% idle (Income 23.46% vs 15% cap blocks sweep, owner trim pending); SPHY -5.24% (stop ~2.6% away; order expires 2027-01-12); routine prompt caps (core 6) block new core entries vs rulebook 8, owner sync pending; Gemini outage; closed Fri 01-01. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 23rd day running).
+
+## Dec 31 — 3pm Snapshot (Day 127, Thursday)
+**Portfolio:** $87,197.92 | **Cash:** $9,353.61 (10.73%) | **Day P&L:** -$848.93 (-0.96%, vs Dec 30 3pm) | **Phase P&L:** -$12,802.08 (-12.80%)
+**Core exposure:** $57,309.83 (65.72% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,534.48 (23.55% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| CTAS | core | 38 | $225.62 | $225.285 | -1.60% | -$12.73 (-0.15%) | 10% trailing ($208.79) |
+| ICE | core | 50 | $174.75 | $179.455 | -0.83% | +$235.25 (+2.69%) | 10% trailing ($164.83) |
+| LH | core | 26 | $373.40 | $380.00 | -0.46% | +$171.60 (+1.77%) | 10% trailing ($347.91) |
+| PG | core | 60 | $174.67 | $172.375 | -0.85% | -$137.88 (-1.32%) | 10% trailing ($159.31) |
+| V | core | 25 | $429.72 | $434.84 | -1.87% | +$128.00 (+1.19%) | 10% trailing ($403.77) |
+| VLTO | core | 75 | $113.93 | $115.77 | -1.26% | +$138.00 (+1.62%) | 10% trailing ($106.70) |
+| SGOV | income | 16.989473856 | $100.52 | $100.46 | +0.06% | -$1.02 (-0.06%) | fixed GTC ($95.71, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $21.995 | -0.66% | -$1,168.44 (-5.84%) | 5% trailing ($21.565) |
+
+**Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today (pre-market HOLD). Core 6/8 positions, 0 trades this week; satellite 0/5, 0 trades. All 6 core names fell with SPY at ~$720.78 (-1.2%), ~2.2% below its 50-day ($736.67 as of 12-30). WebSearch attributes the drop to reports the US is weighing new Iran strikes (oil up ~6%); no decision reported in the results. Risk sweep found no hard-cut breaches: closest PG -1.32% (cut $162.45, ~5.8% away) and CTAS -0.15% (cut $209.83, ~6.9% away). No tightens (best ICE +2.69%). All 8 GTC stops live, none moved down; 0.99 fractional SGOV sh remains unstopped. News feed 28h: LH, ICE, PG items already logged; no thesis breaks. No satellite positions or catalysts pending. Snapshot ~2:02pm ET. Next open Mon 01-04 9:30 ET: 3-day closure = gap risk the stops do not cover. Flags: SPHY -5.84% (stop ~2.0% away; order expires 2027-01-12); LH data-breach claim to recheck Friday; cash 10.73% idle (Income 23.55% vs 15% cap blocks sweep, owner trim pending); routine prompt caps (core 6) block new core entries vs rulebook 8, owner sync pending; Gemini outage; weekly review/screen refresh due before Monday. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 24th day running).
