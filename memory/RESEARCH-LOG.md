@@ -12142,3 +12142,8 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 ### 9:30 AM Session Note
 - HELD - no trades. US market closed (New Year's Day; Alpaca clock is_open=false); pre-market decision was HOLD with no Approved Trades, so no quotes or gate checks were run. Next open Mon 01-04 9:30 ET.
 - Book unchanged from the 12-31 close: equity $87,258, cash $9,354 (10.72%). Core 6/8, 0 trades this week; satellite 0/5, 0 trades. No hard-cut breaches, no tightens. All 8 GTC stops live, no fills, none moved down. SPHY -5.91%, $21.98 vs stop $21.565 (~1.9% away).
+
+### 11 AM Session Note
+- HELD - no buys, cuts or tightens. US market closed (New Year's Day; Alpaca clock is_open=false, next open Mon 01-04 9:30 ET) and no "### Approved Trades (verified)" list today. No quotes or gate checks run.
+- Book unchanged from the 12-31 close: equity $87,258, cash $9,354 (10.72%). Core vs entry: ICE +2.84%, LH +2.09%, VLTO +1.78%, V +1.05%, CTAS +0.01%, PG -1.17%; none near -7% or +15%. No satellite positions. All 8 GTC stops live, no fills, none moved down.
+- Thesis check: Alpaca news 4h for held names: none. SPHY -5.91%, $21.98 vs stop $21.565 (~1.9% away; order expires 2027-01-12).
