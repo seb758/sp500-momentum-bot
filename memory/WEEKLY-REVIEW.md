@@ -3434,3 +3434,110 @@ income $20,717 (23.4%), cash $9,354 (10.6%).
 +1.3% with every core name green and stops handled cleanly, but it lagged
 the S&P, a valid entry was blocked three times by stale prompt caps, and
 Income stayed over its cap for a 7th week.
+
+## Week ending 2027-01-01
+
+_(Holiday week: 4 sessions, closed Fri 01-01. Marks = 12-31 close.)_
+
+### Stats
+| Metric | Value |
+|---|---|
+| Starting portfolio | $88,352.18 (per 12-25 review) |
+| Ending portfolio | $87,257.95 (Alpaca equity, 12-31 close) |
+| Week return | -$1,094.23 (-1.24%) |
+| S&P 500 week | -2.27% (SPY close 12-24 $740.23 -> 12-31 $723.41, Alpaca bars; Gemini 404/429) |
+| Bot vs S&P | +1.03pp |
+| Core trades | 0 (W:0 / L:0 / open:0) |
+| Satellite trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | n/a (no closed trades) |
+| Best trade | n/a (no closes); best open ICE +2.84% (core) |
+| Worst trade | n/a (no closes); worst open SPHY -5.91% (income) |
+| Profit factor | n/a (no closed trades) |
+
+Phase P&L: -12.74% vs $100k start. Realized this week: $0.
+
+### Closed Trades
+| Ticker | Sleeve | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|---|
+| — | — | — | — | — | No closed trades this week |
+
+### Open Positions at Week End
+| Ticker | Sleeve | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|---|
+| ICE | core | $174.75 | $179.72 | +$248.50 (+2.84%) | 10% trailing ($164.83) |
+| LH | core | $373.40 | $381.20 | +$202.80 (+2.09%) | 10% trailing ($347.91) |
+| VLTO | core | $113.93 | $115.96 | +$152.25 (+1.78%) | 10% trailing ($106.70) |
+| V | core | $429.72 | $434.24 | +$113.00 (+1.05%) | 10% trailing ($403.77) |
+| CTAS | core | $225.62 | $225.65 | +$1.14 (+0.01%) | 10% trailing ($208.79) |
+| PG | core | $174.67 | $172.63 | -$122.58 (-1.17%) | 10% trailing ($159.31) |
+| SPHY | income | $23.36 | $21.98 | -$1,181.28 (-5.91%) | 5% trailing ($21.565, ~1.9% away; order exp 01-12) |
+| SGOV | income | $100.52 | $100.46 | -$1.02 (-0.06%) | fixed GTC ($95.71, 16 of 16.99 sh; exp 03-23) |
+
+Exposure (equity $87,257.95): core $57,383 (65.8%), satellite $0 (0%),
+income $20,522 (23.5%), cash $9,354 (10.7%).
+
+### Watchlist Refresh
+- Core: 1 added (DRI - H1 OCF +23%, four Dec Buy/Outperform PT raises), 0
+  dropped. 21 names (was 20). 500 of 503 symbols ranked on Alpaca bars
+  through 12-31. FMP cashflow 0/16 -> WebSearch or carried; FCF for the 20
+  prior names is carried, not re-checked. Not added: DPZ, VRSK, MRSH (cash
+  flow down), CBOE (data unavailable), DGX (confirmed breach, capex gap). All
+  6 held core names stay on.
+- Satellite: 1 added (SWBI industrials - FQ2 sales +22%, raised outlook;
+  rating thin), 1 dropped (CDRE - below 50-day, stale catalyst). 4 names:
+  ETON, HRMY, IRWD, SWBI. 322 tickers price-scanned. DYN and PVLA binary
+  watch only. See WATCHLIST.md.
+- **Core sector mix (21):** Health Care 4 (REGN, CRL, LH, BDX = 19.0%), IT 4
+  (PANW, GEN, TYL, CSCO = 19.0%), Industrials 4 (BR, ADP, VLTO, CTAS =
+  19.0%), Financials 4 (ICE, CPAY, WTW, V = 19.0%), Cons. Staples 2 (DLTR, PG
+  = 9.5%), Comm. Services 2 (DIS, FOXA = 9.5%), Cons. Discretionary 1 (DRI =
+  4.8%) - 7 sectors. Semis 0/21. No sector over the 40% cap.
+
+### What Worked
+- Beat the S&P by 1.03pp in a down week, helped by ~34% of equity sitting in
+  Income and cash.
+- No hard cuts or stop-outs; 5 of 6 core names still at or above entry.
+- Holding back helped this time: the planned CRL, WTW and BR entries all
+  closed 12-31 below their 12-28 reference prices (-0.5%, -1.2%, -1.1%).
+
+### What Didn't Work
+- Zero trades, satellite empty for a 6th week, cash 10.7% vs the 5% floor.
+- **Stale prompt caps blocked every new core entry all week** (prompt 6
+  positions vs rulebook 8; 7 straight sessions as of 12-31).
+- **Income 23.5% vs 15% cap, 8th week.** SPHY cost ~$197 this week,
+  third-largest position loss after V (-$329) and PG (-$232).
+- The LH breach claim predated our 12-16 entry and was missed then.
+- Infra: Gemini outage continues (404/429); Gmail SMTP blocked 25 days; FMP
+  402 on most names; the "3pm" window runs at ~2pm ET since the clock change.
+
+### Key Lessons
+- Scanning satellite prices first worked a 2nd week for finding names, but
+  none has been traded, so there is no return evidence yet - keep using it,
+  not a rule.
+- Check breach/litigation news by name at entry; the Alpaca feed did not
+  carry the LH item.
+
+### Adjustments for Next Week
+- No TRADING-STRATEGY.md change (no rule proved or failed over 2+ weeks; core
+  risk caps untouched).
+- Monday: check Iran status, futures and VIX before any entry. ~$4.99k is free
+  above the floor, so at most one partial entry. Core candidates on fresh
+  bars: CRL, WTW, BR. Satellite: ETON or HRMY only once the slide stops.
+- SPHY is ~1.9% above its stop. A fill frees ~$18.5k and fixes the Income
+  overweight; sweep only back to the 15% cap (SGOV first).
+- Renew the SPHY stop before 01-12 as a fixed GTC stop >= $21.57.
+- LH: breach claim unverified, no 8-K found - hold, do not add.
+- Owner action (repeat, high): sync routine prompts to the rulebook caps (core
+  8 positions / 8 trades / 25%; satellite 5 / 5 / 10%, 7.5% binary).
+- Owner action (repeat, high): authorize the Income trim to the 15% cap
+  (~$7.4k SPHY -> cash).
+- Owner action (repeat): fix `scripts/gemini_research.sh` model/quota; fix
+  Gmail SMTP egress or switch channel. New: shift the routine schedules one
+  hour later in UTC for winter time.
+- Watch: jobs report Fri 01-08 (unconfirmed); Valtoco exclusivity end 01-10;
+  DYN PDUFA 01-21 (not tradeable); ADP report 01-27.
+
+### Overall Grade: B-
+Beat the S&P by 1pp with stops intact, but it was a passive win: no trades,
+-1.2% absolute, core entries blocked by stale prompts, Income over cap for an
+8th week.
