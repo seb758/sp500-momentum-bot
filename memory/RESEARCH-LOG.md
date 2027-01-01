@@ -12138,3 +12138,7 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 ### Decision: HOLD
 - Market closed. Monday needs Iran status, futures, VIX and fresh quotes before any entry. No Approved Trades today.
 - No email: no held position below its hard cut, no failed catalyst, and the Iran risk was already alerted 12-31 with no escalation found since.
+
+### 9:30 AM Session Note
+- HELD - no trades. US market closed (New Year's Day; Alpaca clock is_open=false); pre-market decision was HOLD with no Approved Trades, so no quotes or gate checks were run. Next open Mon 01-04 9:30 ET.
+- Book unchanged from the 12-31 close: equity $87,258, cash $9,354 (10.72%). Core 6/8, 0 trades this week; satellite 0/5, 0 trades. No hard-cut breaches, no tightens. All 8 GTC stops live, no fills, none moved down. SPHY -5.91%, $21.98 vs stop $21.565 (~1.9% away).
