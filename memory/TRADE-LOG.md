@@ -4535,3 +4535,20 @@ Shares covered: 16 of 16.99 | Old: 5% trailing GTC $95.703 (7f438f1c, expiring 1
 | SPHY | income | 856 | $23.36 | $21.995 | -0.66% | -$1,168.44 (-5.84%) | 5% trailing ($21.565) |
 
 **Notes:** No 3pm buys because there was no "### Approved Trades (verified)" list today (pre-market HOLD). Core 6/8 positions, 0 trades this week; satellite 0/5, 0 trades. All 6 core names fell with SPY at ~$720.78 (-1.2%), ~2.2% below its 50-day ($736.67 as of 12-30). WebSearch attributes the drop to reports the US is weighing new Iran strikes (oil up ~6%); no decision reported in the results. Risk sweep found no hard-cut breaches: closest PG -1.32% (cut $162.45, ~5.8% away) and CTAS -0.15% (cut $209.83, ~6.9% away). No tightens (best ICE +2.69%). All 8 GTC stops live, none moved down; 0.99 fractional SGOV sh remains unstopped. News feed 28h: LH, ICE, PG items already logged; no thesis breaks. No satellite positions or catalysts pending. Snapshot ~2:02pm ET. Next open Mon 01-04 9:30 ET: 3-day closure = gap risk the stops do not cover. Flags: SPHY -5.84% (stop ~2.0% away; order expires 2027-01-12); LH data-breach claim to recheck Friday; cash 10.73% idle (Income 23.55% vs 15% cap blocks sweep, owner trim pending); routine prompt caps (core 6) block new core entries vs rulebook 8, owner sync pending; Gemini outage; weekly review/screen refresh due before Monday. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 24th day running).
+
+## Jan 1 — 3pm Snapshot (Friday, New Year's Day - market CLOSED; no trading day, Day 127 carried)
+**Portfolio:** $87,257.95 | **Cash:** $9,353.61 (10.72%) | **Day P&L:** +$60.03 (+0.07%, vs Dec 31 3pm) | **Phase P&L:** -$12,742.05 (-12.74%)
+**Core exposure:** $57,382.70 (65.76% of equity) | **Satellite exposure:** $0.00 (0.00% of equity) | **Income exposure:** $20,521.64 (23.52% of equity)
+
+| Ticker | Sleeve | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|---|
+| CTAS | core | 38 | $225.62 | $225.65 | +0.00% | +$1.14 (+0.01%) | 10% trailing ($208.79) |
+| ICE | core | 50 | $174.75 | $179.72 | +0.00% | +$248.50 (+2.84%) | 10% trailing ($164.83) |
+| LH | core | 26 | $373.40 | $381.20 | +0.00% | +$202.80 (+2.09%) | 10% trailing ($347.91) |
+| PG | core | 60 | $174.67 | $172.63 | +0.00% | -$122.58 (-1.17%) | 10% trailing ($159.31) |
+| V | core | 25 | $429.72 | $434.24 | +0.00% | +$113.00 (+1.05%) | 10% trailing ($403.77) |
+| VLTO | core | 75 | $113.93 | $115.96 | +0.00% | +$152.25 (+1.78%) | 10% trailing ($106.70) |
+| SGOV | income | 16.989473856 | $100.52 | $100.46 | +0.00% | -$1.02 (-0.06%) | fixed GTC ($95.71, 16 sh covered) |
+| SPHY | income | 856 | $23.36 | $21.98 | +0.00% | -$1,181.28 (-5.91%) | 5% trailing ($21.565) |
+
+**Notes:** Market closed all day, so no trade was possible; no "### Approved Trades (verified)" list either. The +$60.03 is not a trading gain today: it is the 12-31 marks settling after yesterday's ~2pm snapshot. Core 6/8 positions, 0 trades this week; satellite 0/5, 0 trades. Risk sweep on 12-31 closing marks found no hard-cut breaches: closest PG -1.17% (cut $162.45, ~5.9% away) and CTAS +0.01% (cut $209.83, ~7.0% away). No tightens (best ICE +2.84%). All 8 GTC stops live, none moved down; 0.99 fractional SGOV sh remains unstopped. News feed 28h: none for held names; no thesis breaks. No satellite positions or catalysts pending. Iran (WebSearch summary, 01-01): Trump says "nothing imminent", no decision made; no strike reported. Next open Mon 01-04 9:30 ET: weekend gap risk the stops do not cover. Flags: SPHY -5.91% (stop ~1.9% away; order expires 2027-01-12); weekly review/screen refresh needed before Monday; LH data-breach claim unverified; cash 10.72% idle (Income 23.52% vs 15% cap blocks sweep, owner trim pending); routine prompt caps (core 6) block new core entries vs rulebook 8, owner sync pending; Gemini outage. Trades today: none. Risky positions closed: none. EOD email FAILED (curl 7: smtp.gmail.com:465 unreachable from sandbox, 25th day running).

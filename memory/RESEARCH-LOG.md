@@ -12147,3 +12147,10 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - HELD - no buys, cuts or tightens. US market closed (New Year's Day; Alpaca clock is_open=false, next open Mon 01-04 9:30 ET) and no "### Approved Trades (verified)" list today. No quotes or gate checks run.
 - Book unchanged from the 12-31 close: equity $87,258, cash $9,354 (10.72%). Core vs entry: ICE +2.84%, LH +2.09%, VLTO +1.78%, V +1.05%, CTAS +0.01%, PG -1.17%; none near -7% or +15%. No satellite positions. All 8 GTC stops live, no fills, none moved down.
 - Thesis check: Alpaca news 4h for held names: none. SPHY -5.91%, $21.98 vs stop $21.565 (~1.9% away; order expires 2027-01-12).
+
+### 3 PM Session Note
+- HELD - no buys, closes or tightens. US market closed (New Year's Day; Alpaca clock is_open=false, next open Mon 01-04 9:30 ET) and no "### Approved Trades (verified)" list today.
+- Risk sweep on 12-31 closing marks: closest to cut PG -1.17% (~5.9% above $162.45); best ICE +2.84%, no tighten due. All 8 GTC stops live, no fills. Alpaca news 28h for held names: none.
+- Iran (WebSearch summary): "nothing imminent", no decision made, no strike reported. Weekend gap risk carries into Monday; SPHY ~1.9% above its stop.
+- For review: EOD email blocked 25 days running (SMTP port unreachable from the sandbox).
+- Risky positions closed today: none
