@@ -12154,3 +12154,53 @@ Env vars all present. `account`/`positions`/`orders` clean (no auth errors). bal
 - Iran (WebSearch summary): "nothing imminent", no decision made, no strike reported. Weekend gap risk carries into Monday; SPHY ~1.9% above its stop.
 - For review: EOD email blocked 25 days running (SMTP port unreachable from the sandbox).
 - Risky positions closed today: none
+
+## 2027-01-02 — Pre-market Research (Saturday, market closed)
+
+Env vars all present. `account`/`positions`/`orders` clean (no auth errors). balance_asof 01-01; all marks = 12-31 close. No trade windows today; next open Mon 01-04 9:30 ET.
+
+**URGENT: US/Israel strikes on Iran reported launched Fri-Sat (see Market Context). Monday gap risk.**
+
+### Account
+- Equity: $87,258 | Cash: $9,354 (10.72%; floor 5% = $4,363) - ~$4.99k above floor. Buying power $255,547 (margin-inflated; no leverage used). Daytrade count: not in payload.
+- Core: $57,383 (65.76%, 6/8) | Satellite: $0 (0%, 0/5) | Income: $20,522 (23.52% vs 15% cap, still above): SGOV $1,707 (-0.06%), SPHY $18,815 (-5.91%). Weekly trade counts reset Monday.
+- Core vs entry: ICE $179.72 (+2.84%), LH $381.20 (+2.09%), VLTO $115.96 (+1.78%), V $434.24 (+1.05%), CTAS $225.65 (+0.01%; cut $209.83, ~7.0% away), PG $172.63 (-1.17%; cut $162.45, ~5.9% away). No hard-cut breaches; no tightens (best < +15%).
+- Live GTC stops (8, all "new", unchanged): 10% trailing CTAS $208.79, ICE $164.83, LH $347.91, PG $159.31, V $403.77, VLTO $106.70; SPHY 5% trailing $21.565 (**~1.9% away**; exp 2027-01-12); SGOV fixed $95.71 on 16 sh. SGOV 0.99 sh unstopped.
+- If every core stop and SPHY filled exactly at its stop: ~-$4,860 (-5.6% of equity). A gap through the stops would be worse.
+
+### Data-quality notes
+- **Gemini FAILED:** default gemini-2.5-flash HTTP 404 (retired); narrowed retry on gemini-3.5-flash-lite HTTP 429 (quota). No Gemini output used.
+- **Fallback = Alpaca news feed (40h) + Alpaca bars + WebSearch (labelled).** WebSearch figures come from search summaries; opening PBS, Iran International and Yahoo pages failed (hosts not reachable from this session). **DATA GAPS:** no equity-futures reading (weekend); no January news found for HRMY or SWBI, IRWD not searched beyond the Alpaca feed.
+
+### Market Context
+- **Iran (WebSearch; AP/ABC-sourced live coverage, FXStreet, Business Standard, Daily Sabah, dated 01-01/01-02):** US and Israel launched new strikes, reported to have begun Fri 01-01; expected to last several days (per lawmakers' briefing). Iran reported retaliating against Israel and US sites in the region. Supersedes the 01-01 "nothing imminent" reading. https://www.fxstreet.com/news/breaking-us-israel-launch-new-attacks-against-iran-crude-oil-perps-rally-more-than-8-202701020957 | https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran
+- Less certain, single reports: Qatar port operations suspended, US Hormuz transit support halted, US embassy in Riyadh hit. Not independently confirmed.
+- Oil: 12-31 settle Brent $90.33, WTI $80.87. Weekend perpetuals (Hyperliquid, thin): WTI ~$87.85 (+8.9%), Brent ~$97. Not official futures prices.
+- 12-31 close: S&P 500 7,265.61 (-0.90%), VIX 17.69 (carried from 01-01 entry) - both **pre-strike, so stale as a risk gauge.** SPY $723.41, -1.7% below its 50-day $735.76 (Alpaca).
+- Week ahead (WebSearch, tentative; calendars conflict on ISM): Mon S&P manufacturing PMI, construction spending; Tue ISM and JOLTS; Fri 01-08 December jobs report.
+
+### Overnight news - held / watchlist
+- Held (Alpaca, 40h): zero items. **No company-specific thesis breaks found.**
+- LH breach claim (WebSearch): still no Labcorp confirmation found (coverage as of 12-17). Hold, do not add.
+- Watchlist (Alpaca, 40h): CSCO 2026 acquisitions recap, DIS JioStar channel sale (both immaterial). Others: none.
+- 50-day check (12-31 close, no new bar): all 21 core names above; tightest VLTO +0.5%, BDX +0.6%, CTAS +1.0%, TYL +1.6%, PG +1.6%. Satellite: IRWD +18.1%, HRMY +6.3%, SWBI +3.8%, ETON +2.9%.
+
+### Core trade ideas (Monday planning only - not approved)
+- ~$4.99k above floor -> at most ONE partial entry. Refs = 12-31 close and **likely stale after the strikes; re-price Monday.** Target +20%, R:R 2:1 to trail:
+  - **CRL (Health Care):** ref $358.59, max 13 sh, 10% trail ~$322.73, cut $333.49, target $430.31.
+  - **WTW (Financials):** ref $351.32, max 14 sh, trail ~$316.19, cut $326.73, target $421.58.
+  - **BR (Industrials):** ref $196.21, max 25 sh, trail ~$176.59, cut $182.48, target $235.45.
+- **Gate conflict persists:** routines/market-open.md caps core at 6 positions after fill; rulebook allows 8. Core is at 6, so new core entries stay blocked until the owner syncs the prompt.
+
+### Satellite trade ideas (Monday planning only - not approved)
+- PDUFA dates: **none within 5 trading days** - ETON 2027-03-29 (re-seen via WebSearch), HRMY 2027-04-01 (re-seen); IRWD and SWBI catalysts already resolved, no dated binary. ETON: Valtoco exclusivity ends Sun 01-10 (not an FDA decision).
+- **ETON (biotech):** ref $63.58, -6.1% over 5 sessions, no base yet. Max 68 sh (~$4,323, 5.0% of equity), 15% trail/cut ~$54.04, target $82.65, R:R 2:1; assumed -25% gap = -$1,081 (1.2% of equity).
+- HRMY: -7.0% over 5 sessions, backup only. IRWD: extended. SWBI: rating needs reverifying; do not chase a war-headline move.
+
+### Risk factors
+- Strikes ongoing through Monday's open: trailing stops do not cover gaps, on 66% core exposure. Oil spike adds inflation/yield pressure on SPHY (~1.9% above trail); a fill would free ~$18.5k cash - sweep only back to the 15% Income cap, SGOV first. If not filled, renew before 01-12 as a fixed stop >= $21.57.
+- Income 23.5% vs 15% cap - owner trim pending; Gemini still down.
+
+### Decision: HOLD
+- Market closed. **Monday: no new entries at the open** until futures, VIX and Iran status are read and the gap is known; first job is the -7% cut check (PG $162.45, CTAS $209.83 closest) and SPHY stop status.
+- Urgent alert (major geopolitical event): email FAILED (smtp.gmail.com:465 unreachable); push notification requested instead.
